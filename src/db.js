@@ -1,0 +1,200 @@
+const fs = require('fs');
+const path = require('path');
+const { DatabaseSync } = require('node:sqlite');
+const { DB_PATH } = require('./config');
+
+fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
+
+const db = new DatabaseSync(DB_PATH);
+db.exec('PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 5000;');
+
+db.exec(`
+CREATE TABLE IF NOT EXISTS settings (
+  key   TEXT PRIMARY KEY,
+  value TEXT
+);
+
+CREATE TABLE IF NOT EXISTS users (
+  id          INTEGER PRIMARY KEY,
+  username    TEXT,
+  first_name  TEXT,
+  last_name   TEXT,
+  tg_lang     TEXT,
+  lang        TEXT,
+  lang_manual INTEGER NOT NULL DEFAULT 0,
+  invited     INTEGER NOT NULL DEFAULT 0,
+  banned      INTEGER NOT NULL DEFAULT 0,
+  blocked_bot INTEGER NOT NULL DEFAULT 0,
+  state       TEXT,
+  created_at  INTEGER NOT NULL,
+  last_seen   INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_users_username ON users(username COLLATE NOCASE);
+CREATE INDEX IF NOT EXISTS idx_users_created ON users(created_at);
+
+CREATE TABLE IF NOT EXISTS admins (
+  user_id    INTEGER PRIMARY KEY,
+  added_by   INTEGER,
+  commission REAL,
+  active     INTEGER NOT NULL DEFAULT 1,
+  wallet     TEXT,
+  created_at INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS channels (
+  id             INTEGER PRIMARY KEY AUTOINCREMENT,
+  chat_id        INTEGER NOT NULL UNIQUE,
+  owner_id       INTEGER NOT NULL,
+  title          TEXT,
+  username       TEXT,
+  type           TEXT,
+  invite_link    TEXT,
+  media_type     TEXT,
+  media_id       TEXT,
+  captions       TEXT NOT NULL DEFAULT '{}',
+  ref_enabled    INTEGER NOT NULL DEFAULT 1,
+  ref_required   INTEGER NOT NULL DEFAULT 3,
+  ref_days       INTEGER NOT NULL DEFAULT 7,
+  stars_enabled  INTEGER NOT NULL DEFAULT 1,
+  crypto_enabled INTEGER NOT NULL DEFAULT 1,
+  active         INTEGER NOT NULL DEFAULT 1,
+  bot_ok         INTEGER NOT NULL DEFAULT 0,
+  can_ban        INTEGER NOT NULL DEFAULT 0,
+  removed        INTEGER NOT NULL DEFAULT 0,
+  created_at     INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_channels_owner ON channels(owner_id);
+
+CREATE TABLE IF NOT EXISTS plans (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  channel_id INTEGER NOT NULL REFERENCES channels(id),
+  days       INTEGER NOT NULL,
+  stars      INTEGER NOT NULL DEFAULT 0,
+  usd        REAL NOT NULL DEFAULT 0,
+  active     INTEGER NOT NULL DEFAULT 1,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_plans_channel ON plans(channel_id);
+
+CREATE TABLE IF NOT EXISTS join_requests (
+  channel_id INTEGER NOT NULL,
+  user_id    INTEGER NOT NULL,
+  status     TEXT NOT NULL,
+  created_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL,
+  PRIMARY KEY (channel_id, user_id)
+);
+
+CREATE TABLE IF NOT EXISTS subscriptions (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id    INTEGER NOT NULL,
+  channel_id INTEGER NOT NULL,
+  source     TEXT NOT NULL,
+  plan_id    INTEGER,
+  starts_at  INTEGER NOT NULL,
+  expires_at INTEGER,
+  status     TEXT NOT NULL DEFAULT 'active',
+  reminded   INTEGER NOT NULL DEFAULT 0,
+  created_at INTEGER NOT NULL,
+  updated_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_subs_user ON subscriptions(user_id, channel_id);
+CREATE INDEX IF NOT EXISTS idx_subs_status ON subscriptions(status, expires_at);
+
+CREATE TABLE IF NOT EXISTS payments (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  user_id     INTEGER NOT NULL,
+  channel_id  INTEGER NOT NULL,
+  plan_id     INTEGER NOT NULL,
+  method      TEXT NOT NULL,
+  amount      REAL NOT NULL,
+  currency    TEXT NOT NULL,
+  usd         REAL NOT NULL,
+  days        INTEGER NOT NULL,
+  status      TEXT NOT NULL DEFAULT 'pending',
+  external_id TEXT,
+  url         TEXT,
+  asset       TEXT,
+  created_at  INTEGER NOT NULL,
+  paid_at     INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_payments_status ON payments(status, method);
+CREATE INDEX IF NOT EXISTS idx_payments_channel ON payments(channel_id);
+
+CREATE TABLE IF NOT EXISTS earnings (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  admin_id   INTEGER NOT NULL,
+  channel_id INTEGER NOT NULL,
+  payment_id INTEGER NOT NULL UNIQUE,
+  gross      REAL NOT NULL,
+  commission REAL NOT NULL,
+  net        REAL NOT NULL,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_earnings_admin ON earnings(admin_id);
+
+CREATE TABLE IF NOT EXISTS withdrawals (
+  id           INTEGER PRIMARY KEY AUTOINCREMENT,
+  admin_id     INTEGER NOT NULL,
+  amount       REAL NOT NULL,
+  wallet       TEXT NOT NULL,
+  status       TEXT NOT NULL DEFAULT 'pending',
+  tx           TEXT,
+  note         TEXT,
+  created_at   INTEGER NOT NULL,
+  processed_at INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_withdrawals_admin ON withdrawals(admin_id, status);
+
+CREATE TABLE IF NOT EXISTS referrals (
+  invitee_id INTEGER PRIMARY KEY,
+  inviter_id INTEGER NOT NULL,
+  channel_id INTEGER NOT NULL,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_referrals_inviter ON referrals(inviter_id, channel_id);
+
+CREATE TABLE IF NOT EXISTS ref_rewards (
+  inviter_id INTEGER NOT NULL,
+  channel_id INTEGER NOT NULL,
+  used       INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (inviter_id, channel_id)
+);
+
+CREATE TABLE IF NOT EXISTS access_requests (
+  user_id    INTEGER PRIMARY KEY,
+  created_at INTEGER NOT NULL
+);
+`);
+
+const cache = new Map();
+function stmt(sql) {
+  let s = cache.get(sql);
+  if (!s) {
+    s = db.prepare(sql);
+    cache.set(sql, s);
+  }
+  return s;
+}
+
+const get = (sql, ...p) => stmt(sql).get(...p);
+const all = (sql, ...p) => stmt(sql).all(...p);
+const run = (sql, ...p) => stmt(sql).run(...p);
+const val = (sql, ...p) => {
+  const row = get(sql, ...p);
+  return row ? Object.values(row)[0] : undefined;
+};
+
+function tx(fn) {
+  db.exec('BEGIN IMMEDIATE');
+  try {
+    const result = fn();
+    db.exec('COMMIT');
+    return result;
+  } catch (e) {
+    db.exec('ROLLBACK');
+    throw e;
+  }
+}
+
+module.exports = { db, get, all, run, val, tx };

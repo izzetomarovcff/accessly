@@ -1,1 +1,88 @@
-# accessly
+# Accessly
+
+Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf + SQLite).
+
+## Nə edir
+
+- **Qoşulma istəkləri:** istifadəçi kanala qoşulma istəyi göndərən kimi bot ona media, mətn və düymələr olan bir təklif göndərir:
+  - 🎁 **Pulsuz:** N dost dəvət et və qoşul (say və müddət ayarlanır)
+  - ⭐ **Telegram Stars** (XTR) ilə ödəniş
+  - 💎 **Crypto Bot** (Crypto Pay: USDT, TON, BTC və s.) ilə ödəniş
+- Ödənişdən sonra istək **avtomatik təsdiqlənir**. İstək artıq yoxdursa, istifadəçiyə birdəfəlik dəvət linki verilir.
+- **Müddətli abunəlik:** bitməsinə bir neçə gün qalmış xatırlatma göndərilir. Müddət bitəndə istifadəçi kanaldan çıxarılır və ona "Yenilə" düyməsi göndərilir.
+- **Çox adminli sistem:**
+  - Owner (super admin) bot almış adamları admin edir.
+  - Adminlər öz kanallarını qoşur və planlarını, qiymətlərini, mətnlərini özləri idarə edir.
+  - Bütün pul ownerdə toplanır. Admin öz qazancını (owner komissiyası çıxılmaqla) balansında görür.
+  - Admin **TON** ilə çıxarış istəyir. Owner pulu əllə göndərir və istəyi botda "Ödənildi" kimi təsdiqləyir.
+- **Dəvət olunmamış istifadəçi:** botu açan və ya yazan hər kəsə botu almaq təklif olunur. Orada "Owner ilə əlaqə" və "Müraciət göndər" düymələri var. Müraciət ownerə gəlir və bir düymə ilə həmin adamı admin etmək olur.
+- **32 dil:** bütün rəsmi Telegram interfeys dilləri, üstəlik az və hi. İstifadəçi ilk dəfə yazanda dil Telegram interfeysinə görə seçilir. O dil aktiv deyilsə, default dil götürülür. Owner dilləri açıb-bağlaya və default dili dəyişə bilər.
+- **Rola görə menyu komandaları:** komandaların adı ingiliscədir, açıqlamaları isə istifadəçinin dilindədir. Owner, admin və abunəçi hər biri yalnız öz komandalarını görür.
+- **Statistika, yayım (broadcast), CSV export, əllə giriş vermə, texniki iş rejimi** və s.
+
+## Quraşdırma
+
+Node.js **22.13+** lazımdır (daxili `node:sqlite` istifadə olunur, native modul yoxdur).
+
+```bash
+npm install
+cp .env.example .env    # BOT_TOKEN və OWNER_ID yazın
+npm start
+```
+
+Baza `data/accessly.db` faylında avtomatik yaradılır.
+
+## İlk addımlar
+
+1. Owner kimi bota `/start` yazın və 👑 Owner paneli açılacaq.
+2. **⚙️ Settings → 💎 Crypto Bot → API token:** token @CryptoBot → Crypto Pay → Create App bölməsindən alınır. Test üçün @CryptoTestnetBot və "Testnet" rejimi var.
+3. **➕ Add channel:** botu kanala admin edin. "Invite users via link" hüququ mütləqdir. "Ban users" hüququ müddəti bitənləri çıxarmaq üçün lazımdır. Bot hər şeyi yoxlayıb sizə yazacaq.
+4. Kanal ayarlarında **💳 Plans** bölməsinə plan əlavə edin (müddət + ⭐ və/və ya $ qiymət). **🖼 Media** və **✏️ Text** bölmələrini də doldurun.
+5. **🔗 Links** bölməsindəki qoşulma linkini paylaşın.
+
+## Komandalar
+
+| Owner | Admin | Abunəçi |
+|---|---|---|
+| /panel /stats /admins /channels /withdrawals /users /settings /broadcast | /panel /channels /addchannel /stats /balance /withdraw /broadcast | /subscriptions /invite |
+
+Hamı üçün: /start /language /help /cancel
+
+## Ayarlar (Owner → ⚙️ Settings)
+
+| Ayar | Default | Açıqlama |
+|---|---|---|
+| Commission | 10% | Adminlərin satışından platformanın payı (hər admin üçün ayrıca dəyişmək olar) |
+| Star rate | $0.013 | 1 ⭐-un USD dəyəri (balanslar USD ilə hesablanır) |
+| Min. payout | $10 | Minimum çıxarış məbləği |
+| Hold | 0 gün | Qazancın neçə gündən sonra çıxarıla biləcəyi (Telegram Stars-ı 21 gün saxlayır) |
+| Reminders | 3,1 | Müddət bitməzdən neçə gün əvvəl xatırlatma göndərilsin |
+| Sales text | built-in | Dəvət olunmamış istifadəçilərin gördüyü mətn (hər dil üçün ayrıca) |
+
+## Struktur
+
+```
+src/
+  index.js            başlanğıc nöqtəsi (launch, komandalar, scheduler)
+  bot.js              Telegraf instance + handler-lərin sırası
+  db.js settings.js i18n.js ui.js utils.js
+  services/           biznes məntiqi (channels, subs, payments, cryptopay, finance, referrals, access, offer, scheduler, ...)
+  handlers/           owner (o:*), admin (a:*), channel (c:*), join (j:*), user (u:*), broadcast (b:*), events, states
+locales/              32 dil faylı (en.json əsasdır)
+scripts/
+  check-locales.js    bütün dillərdə açarları, {placeholder}-ları və HTML teqlərini yoxlayır
+  e2e.js              saxta Telegram API ilə tam ssenari testi
+```
+
+## Yoxlama
+
+```bash
+npm run check   # dil faylları
+npm test        # e2e ssenari (şəbəkə istifadə etmir)
+```
+
+## Qeydlər
+
+- Bot long polling ilə işləyir. Eyni token ilə yalnız bir nüsxə işləməlidir.
+- Telegram Stars botun Stars balansına gəlir və owner onu @BotFather / Fragment vasitəsilə çıxarır.
+- Crypto ödənişlərinin statusu hər 20 saniyədən bir yoxlanılır. İstifadəçi "Ödənişi yoxla" düyməsi ilə dərhal da yoxlaya bilər.

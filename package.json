@@ -1,0 +1,29 @@
+{
+  "name": "accessly",
+  "version": "1.0.0",
+  "description": "Telegram paid subscription & channel access bot (Telegraf + SQLite)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node scripts/check-locales.js",
+    "test": "node scripts/e2e.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/izzetomarovcff/accessly.git"
+  },
+  "author": "",
+  "license": "UNLICENSED",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/izzetomarovcff/accessly/issues"
+  },
+  "homepage": "https://github.com/izzetomarovcff/accessly#readme",
+  "dependencies": {
+    "telegraf": "^4.16.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true
+}
