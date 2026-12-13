@@ -32,6 +32,8 @@ npm start
 
 Baza `data/accessly.db` faylında avtomatik yaradılır.
 
+> 🖥 Serverə quraşdırma və yeniləmə: **[DEPLOY.md](DEPLOY.md)** (`deploy/install.sh`, `deploy/update.sh`)
+
 ## İlk addımlar
 
 1. Owner kimi bota `/start` yazın və 👑 Owner paneli açılacaq.
