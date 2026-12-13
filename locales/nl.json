@@ -15,12 +15,10 @@
   "cmd_withdraw": "Uitbetaling aanvragen",
   "cmd_subscriptions": "Mijn abonnementen",
   "cmd_invite": "Nodig vrienden uit en word gratis lid",
-
   "dur_forever": "Levenslang",
   "dur_days": "{n} dagen",
   "dur_months": "{n} mnd.",
   "dur_years": "{n} jr.",
-
   "btn_back": "⬅️ Terug",
   "btn_cancel": "✖️ Annuleren",
   "btn_confirm": "✅ Bevestigen",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistieken",
   "btn_settings": "⚙️ Instellingen",
   "btn_broadcast": "📣 Massabericht",
-
   "choose_language": "🌐 <b>Kies je taal</b>",
   "language_set": "✅ Taal gewijzigd",
   "banned": "⛔️ Je toegang tot deze bot is beperkt.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Stuur een getal van 0 tot 100.",
   "invalid_value": "⚠️ Deze waarde is ongeldig. Probeer het opnieuw.",
   "text_expected": "⚠️ Stuur een tekstbericht.",
-
   "sales_default": "👋 Hoi, {name}!\n\n<b>Accessly</b> maakt van je Telegram-kanaal of -groep een betaald abonnementsbedrijf:\n\n• 🔐 Automatische goedkeuring van lidmaatschapsverzoeken\n• ⭐ Betalingen met Telegram Stars\n• 💎 Cryptobetalingen via Crypto Bot\n• 🎁 Referralprogramma “Nodig vrienden uit — word gratis lid”\n• ⏳ Tijdelijke abonnementen met automatische verwijdering en herinneringen\n• 📊 Statistieken, massaberichten en uitbetalingen in TON\n\nDeze bot is alleen op uitnodiging beschikbaar. Neem contact op met de eigenaar om toegang te krijgen 👇",
   "btn_contact_owner": "💬 Contact met eigenaar",
   "btn_request_access": "📝 Toegang aanvragen",
   "request_sent": "✅ Je verzoek is verstuurd. De eigenaar neemt binnenkort contact met je op.",
   "request_already": "⏳ Je hebt al een verzoek verstuurd. Wacht op het antwoord van de eigenaar.",
   "help_guest": "ℹ️ <b>Accessly</b> is een bot voor het verkopen van toegang tot Telegram-kanalen en -groepen.\n\nOm hem te gebruiken, neem je contact op met de eigenaar en krijg je toegang. Ben je uitgenodigd voor een kanaal? Open dan de link die je van het kanaal hebt gekregen.",
-
   "user_home": "👋 Hoi, {name}!\n\nHier kun je je abonnementen beheren en vrienden uitnodigen om gratis toegang te krijgen.",
   "btn_my_subs": "📋 Mijn abonnementen",
   "btn_invite": "🎁 Vrienden uitnodigen",
   "help_user": "ℹ️ <b>Hoe het werkt</b>\n\n1. Stuur een lidmaatschapsverzoek naar een kanaal — de bot stuurt je een bericht met de opties.\n2. Betaal met ⭐ Telegram Stars of 💎 crypto, of nodig vrienden uit om gratis lid te worden.\n3. Je verzoek wordt direct na betaling automatisch goedgekeurd.\n\n/subscriptions — je abonnementen en hun vervaldatums\n/invite — je uitnodigingslinks\n/language — taal wijzigen",
-
   "subs_title": "📋 <b>Je abonnementen</b>",
   "subs_empty": "Je hebt nog geen abonnementen.\n\nStuur een lidmaatschapsverzoek naar een kanaal dat deze bot gebruikt om te beginnen.",
   "sub_until": "actief tot {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Toegekend door beheerder",
   "invite_choose": "🎁 <b>Vrienden uitnodigen</b>\n\nKies een kanaal om je persoonlijke uitnodigingslink te krijgen:",
   "invite_empty": "Er zijn nog geen kanalen met een uitnodigingsprogramma voor je beschikbaar.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nKies hieronder een van de opties om lid te worden 👇",
   "offer_unavailable": "⏳ Lid worden is tijdelijk niet mogelijk. Probeer het later opnieuw.",
   "btn_free": "🎁 Gratis — nodig {n} vrienden uit",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Kan de factuur niet aanmaken. Probeer het later opnieuw.",
   "pay_invalid": "Deze factuur is niet meer geldig. Maak een nieuwe aan.",
   "pay_success": "🎉 <b>Betaling ontvangen!</b>\n\n📢 {title}\n📅 Geldig tot: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Word gratis lid van “{title}”</b>\n\nNodig <b>{need}</b> vrienden uit via je persoonlijke link en krijg <b>{days}</b> gratis toegang.\n\nVoortgang: {bar}\n\n🔗 Je link:\n<code>{link}</code>\n\nAlleen nieuwe gebruikers die de bot via jouw link openen, tellen mee.",
   "ref_share_text": "Word samen met mij lid van “{title}” 👇",
   "ref_already_active": "✅ Je hebt al een actief abonnement — nieuwe uitnodigingen verlengen het.",
   "btn_share": "📤 Link delen",
   "ref_new": "👤 {name} is via jouw link lid geworden van “{title}”.\nVoortgang: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Je hebt genoeg vrienden uitgenodigd!</b>\n\n📢 {title}\n📅 Gratis toegang tot: <b>{until}</b>",
-
   "access_granted": "✅ <b>Toegang verleend!</b> Je bent nu lid van “{title}”.",
   "access_link": "✅ <b>Toegang verleend!</b>\n\nGebruik deze persoonlijke eenmalige link om lid te worden van “{title}” (24 uur geldig):",
   "access_failed": "⚠️ Betaling ontvangen, maar de bot kon je niet automatisch toevoegen aan “{title}”. Neem contact op met de beheerder van het kanaal — je abonnement is opgeslagen.",
   "btn_open_channel": "📢 Kanaal openen",
   "btn_join_now": "🚪 Nu lid worden",
-
+  "link_used_by_other": "⚠️ Je persoonlijke link naar «{title}» is door iemand anders gebruikt. Die persoon is verwijderd — hier is een nieuwe link alleen voor jou.",
   "sub_reminder": "⏰ Je abonnement op <b>{title}</b> verloopt over <b>{days}</b> dag(en) — {date}.\n\nVerleng nu om je toegang niet te verliezen.",
   "sub_expired": "⌛️ Je abonnement op <b>{title}</b> is verlopen en de toegang is gesloten.\n\nJe kunt het op elk moment vernieuwen 👇",
-
   "owner_panel": "👑 <b>Eigenaarspaneel</b>\n\n👥 Gebruikers: <b>{users}</b>\n🛡 Beheerders: <b>{admins}</b>\n📢 Kanalen: <b>{channels}</b>\n💳 Actieve abonnementen: <b>{subs}</b>\n💸 Openstaande uitbetalingen: <b>{pending}</b>",
   "btn_admins": "🛡 Beheerders",
   "btn_all_channels": "📢 Alle kanalen",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Mijn kanalen",
   "btn_add_channel": "➕ Kanaal toevoegen",
   "help_owner": "ℹ️ <b>Handleiding voor eigenaar</b>\n\n• /admins — beheerders toevoegen (mensen die toegang hebben gekocht), hun commissie instellen, ze blokkeren\n• /channels — alle gekoppelde kanalen\n• /withdrawals — uitbetalingen goedkeuren: stuur TON handmatig en markeer dan als betaald\n• /settings — talen, commissie, Stars-koers, Crypto Bot, teksten, onderhoud\n• /stats — platformstatistieken\n• /broadcast — berichten naar gebruikers, beheerders of abonnees\n• /users — gebruiker zoeken, verbannen, beheerder maken\n\nJe kunt ook je eigen kanalen koppelen — hun inkomsten zijn 100% van jou.",
-
   "admin_panel": "🛡 <b>Beheerderspaneel</b>\n\n📢 Kanalen: <b>{channels}</b>\n💳 Actieve abonnees: <b>{subs}</b>\n💰 Beschikbaar saldo: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Aan de slag</b>\n\n1. /addchannel — voeg de bot als beheerder aan je kanaal toe met de rechten “Gebruikers uitnodigen” en “Gebruikers verbannen”.\n2. Open de kanaalinstellingen: voeg media, een tekst en abonnementen toe (Stars en/of USD).\n3. Deel de lidmaatschapslink van de bot uit “🔗 Links”. Elk lidmaatschapsverzoek krijgt automatisch je aanbod.\n4. Na betaling wordt de gebruiker goedgekeurd; als het abonnement afloopt, wordt hij automatisch verwijderd.\n\n💰 Inkomsten gaan naar je saldo (min de platformcommissie). Vraag een uitbetaling in TON aan met /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Paneel openen",
   "you_blocked": "⛔️ Je beheerderstoegang is opgeschort. Neem contact op met de eigenaar voor details.",
   "you_unblocked": "✅ Je beheerderstoegang is hersteld.",
-
   "my_channels": "📢 <b>Je kanalen</b> ({n})\n\n🟢 werkt · 🔴 vraagt aandacht · ⏸ gepauzeerd",
   "my_channels_empty": "📢 Je hebt nog geen kanalen gekoppeld.\n\nTik op “Kanaal toevoegen” om te beginnen.",
   "add_channel_help": "➕ <b>Kanaal of groep koppelen</b>\n\n1. Tik hieronder op een knop en kies je kanaal/groep.\n2. Voeg de bot toe als beheerder met deze rechten:\n   • <b>Gebruikers uitnodigen via link</b> (vereist)\n   • <b>Gebruikers verbannen</b> (om verlopen abonnees te verwijderen)\n3. De bot controleert alles en stuurt je een bericht.\n\nJe kunt ook een bericht uit het kanaal hierheen doorsturen, of de @username of ID ervan sturen.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>“{title}”: de rechten van de bot zijn gewijzigd</b>",
   "bot_lost_rights": "⚠️ De bot heeft zijn beheerdersrechten in <b>{title}</b> verloren of is verwijderd. Lidmaatschapsverzoeken worden niet meer verwerkt. Voeg de bot opnieuw toe als beheerder.",
   "btn_open_settings": "⚙️ Kanaalinstellingen",
-
+  "channel_share_link": "🔗 <b>Je deelnamelink</b> (een link met deelnameverzoek — de bot verwerkt elk verzoek automatisch):\n<code>{link}</code>\n\n🤖 Botlink (opent je aanbod direct):\n<code>{botlink}</code>\n\nDeel een van deze links om abonnees te krijgen.",
+  "btn_share_link": "📤 Link delen",
   "chk_admin": "Bot is beheerder en kan lidmaatschapsverzoeken goedkeuren",
   "chk_ban": "Bot kan verlopen abonnees verwijderen (“Gebruikers verbannen”)",
   "chk_plans": "Actieve abonnementen: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Naar kanaal",
   "recheck_ok": "✅ Alles is in orde",
   "recheck_bad": "⚠️ De bot heeft beheerdersrechten nodig met “Gebruikers uitnodigen via link”.",
-
   "media_prompt": "🖼 <b>Media voor het aanbod</b>\n\nHuidig: {current}\n\nStuur een foto, video of GIF. Als je een bijschrift toevoegt, wordt dit opgeslagen als standaardtekst.",
   "media_none": "geen",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media opgeslagen.",
   "media_saved_with_caption": "✅ Media en tekst opgeslagen.",
   "btn_remove_media": "🗑 Media verwijderen",
-
   "caption_langs": "✏️ <b>Aanbodtekst — {title}</b>\n\nStel een standaardtekst in en eventueel aparte teksten per taal. Gebruikers zien de tekst in hun taal, anders de standaardtekst.",
   "lang_default_all": "🌍 Standaard (alle talen)",
   "caption_prompt": "✏️ <b>Tekst: {lang}</b>\n\nHuidig:\n{current}\n\nStuur de nieuwe tekst. Opmaak (vet, cursief, links, enz.) blijft behouden. Max. {limit} tekens.",
   "caption_not_set": "niet ingesteld — de standaardtekst wordt gebruikt",
   "caption_too_long": "⚠️ Te lang: {len} tekens (max. {limit}).",
   "caption_saved": "✅ Tekst opgeslagen. Hierboven zie je hoe het eruitziet.",
-
   "plans_screen": "💳 <b>Abonnementen — {title}</b>\n\n{list}\n\nElk abonnement heeft een periode en prijzen in ⭐ Stars en/of USD (betaald in crypto). Een abonnement zonder prijs voor een betaalmethode wordt daarvoor niet getoond.",
   "plans_empty": "Nog geen abonnementen.",
   "btn_add_plan": "➕ Abonnement toevoegen",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Stuur de nieuwe periode in dagen (0 = levenslang):",
   "plan_edit_stars": "⭐ Stuur de nieuwe prijs in Stars (0 = geen Stars accepteren):",
   "plan_edit_usd": "💵 Stuur de nieuwe prijs in USD (0 = geen crypto accepteren):",
-
   "ref_settings": "🎁 <b>Uitnodigingsprogramma — {title}</b>\n\nStatus: {status}\nBenodigde vrienden: <b>{need}</b>\nGratis toegang: <b>{days}</b>\n\n👥 Uitgenodigde gebruikers: {invited}\n🎟 Gratis toegang gegeven: {rewarded}",
   "btn_ref_toggle": "Uitnodigingsprogramma",
   "btn_ref_need": "👥 Vrienden: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Cryptobetalingen zijn nog niet ingesteld door de eigenaar. De knop verschijnt zodra ze zijn geconfigureerd.",
   "preview_sent": "👁 Voorbeeld verstuurd",
   "preview_failed": "⚠️ Kan het voorbeeld niet tonen: {error}",
-
   "channel_stats": "📊 <b>Statistieken — {title}</b>\n\n💳 Actieve abonnees: <b>{active}</b>\n📈 Alle abonnementen: {total} (beëindigd: {expired})\n📥 Lidmaatschapsverzoeken: {requests} (in afwachting: {pending})\n🎯 Conversie: {conv}\n🎁 Uitgenodigd via referrals: {refs}\n\n⭐ Stars-betalingen: {stars_n} ({stars_sum} ⭐)\n💎 Cryptobetalingen: {crypto_n} ({crypto_sum})\n\n💰 Inkomsten vandaag: {today}\n💰 Inkomsten 30 dagen: {month}\n💰 Inkomsten totaal: <b>{gross}</b>\n💵 Jouw deel: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Abonnees — {title}</b>\n\nActief: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 CSV exporteren",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Toegang verleend aan {user} tot {until}.",
   "grant_link_for_admin": "Als de gebruiker de bot nog niet heeft gestart, stuur hem dan deze eenmalige link:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Je hebt toegang gekregen tot “{title}”</b> tot {until}.",
-
   "links_screen": "🔗 <b>Links — {title}</b>\n\n<b>Lidmaatschapslink (verzoeken worden door de bot verwerkt):</b>\n<code>{link}</code>\n\n<b>Botlink (opent direct het aanbod):</b>\n<code>{botlink}</code>\n\nDeel er een van. Elke andere link van het kanaal met lidmaatschapsverzoek werkt ook.",
   "link_missing": "niet aangemaakt — controleer de rechten van de bot",
   "btn_regenerate": "♻️ Nieuwe lidmaatschapslink maken",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 <b>{title}</b> ontkoppelen?\n\nDe bot verlaat het kanaal en verwerkt geen lidmaatschapsverzoeken meer. Bestaande leden worden niet verwijderd.",
   "btn_yes_remove": "✅ Ja, ontkoppelen",
   "channel_removed": "✅ Het kanaal is ontkoppeld.",
-
   "admin_stats": "📊 <b>Jouw statistieken</b>\n\n📢 Kanalen: {channels}\n💳 Actieve abonnees: <b>{active}</b>\n📈 Alle abonnementen: {total}\n📥 Lidmaatschapsverzoeken: {requests}\n🛒 Betalingen: {payments}\n🎁 Lid via referrals: {refs}\n\n💵 Jouw inkomsten:\n• Vandaag: {today}\n• 7 dagen: {week}\n• 30 dagen: {month}\n• Totaal: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Je saldo</b>\n\n📈 Brutoverkopen: {gross}\n🏦 Platformcommissie: {commission}%\n💵 Jouw inkomsten: {earned}\n⏳ Vastgehouden ({hold_days} d.): {hold}\n🕐 Lopende uitbetalingen: {pending}\n✅ Uitbetaald: {paid}\n\n💎 <b>Beschikbaar: {available}</b>{ton}\n\n👛 TON-wallet: {wallet}\nMinimale uitbetaling: {min}",
   "wallet_not_set": "niet ingesteld",
   "btn_withdraw": "💸 Uitbetaling aanvragen",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Uitbetalingsgeschiedenis</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Uitbetaling #{id} voltooid</b>\n\nBedrag: {amount}\nTransactie: {tx}",
   "wd_rejected_admin": "❌ <b>Uitbetaling #{id} afgewezen</b>\n\nBedrag: {amount}\nReden: {reason}\n\nHet bedrag is teruggezet op je saldo.",
-
   "notify_sale": "💰 <b>Nieuwe betaling!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Jouw deel: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Verkoop op het platform</b>\n\n👤 {user}\n🛡 Beheerder: {admin}\n📢 {title}\n💳 {amount}\n🏦 Commissie: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Gratis toegang via uitnodigingen</b>\n\n👤 {user}\n📢 {title}\n👥 Uitgenodigde vrienden: {n}\n📅 Tot: {until}",
   "owner_access_request": "📝 <b>Toegangsverzoek</b>\n\n👤 {user}\n🌐 {lang}\n\nDeze gebruiker wil de bot gebruiken.",
   "owner_unauthorized_add": "⚠️ {user} probeerde de bot zonder toegang toe te voegen aan “{title}”. De bot heeft de chat verlaten.",
   "btn_make_admin": "🛡 Beheerder maken",
-
   "owner_stats": "📊 <b>Platformstatistieken</b>\n\n👥 Gebruikers: <b>{users}</b> (+{today} vandaag, +{week} in 7 dagen)\n⛔️ Bot geblokkeerd: {blocked}\n🛡 Beheerders: {admins}\n📢 Kanalen: {channels} (werkend: {channels_ok})\n💳 Actieve abonnementen: <b>{subs}</b>\n📥 Lidmaatschapsverzoeken: {requests} (in afwachting: {pending_req})\n\n💰 Inkomsten vandaag: {rev_today}\n💰 Inkomsten 7 dagen: {rev_week}\n💰 Inkomsten 30 dagen: {rev_month}\n💰 Inkomsten totaal: <b>{rev_all}</b>\n⭐ Ontvangen Stars: {stars} ⭐\n💎 Ontvangen crypto: {crypto}\n🏦 Verdiende commissie: <b>{commission}</b>\n\n💸 Openstaande uitbetalingen: {wd_pending}\n✅ Uitbetaald: {wd_paid}\n📌 Verschuldigd aan beheerders: {owed}",
   "admins_screen": "🛡 <b>Beheerders</b> ({n})\n\nBeheerders zijn mensen die toegang hebben gekocht: ze koppelen hun eigen kanalen en hun inkomsten (min commissie) gaan naar hun saldo.",
   "btn_add_admin": "➕ Beheerder toevoegen",
@@ -300,7 +280,6 @@
   "already_processed": "Dit verzoek is al verwerkt.",
   "wd_marked_paid": "✅ Uitbetaling #{id} gemarkeerd als betaald. De beheerder is op de hoogte gebracht.",
   "wd_marked_rejected": "❌ Uitbetaling #{id} afgewezen. De beheerder is op de hoogte gebracht.",
-
   "find_user_prompt": "🔎 Stuur een gebruikers-ID of @username, of stuur een bericht van de gebruiker door.",
   "user_card": "👤 <b>Gebruiker</b>\n\n{user}\nRol: {role}\nTaal: {lang}\nLid sinds: {since}\nLaatst gezien: {seen}\n\n💳 Actieve abonnementen: {subs}\n💰 Uitgegeven: {spent}\n🎁 Uitgenodigd: {refs}\n🚫 Verbannen: {banned}\n⛔️ Bot geblokkeerd: {blocked}",
   "role_owner": "👑 Eigenaar",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Verbannen",
   "btn_unban": "✅ Verbanning opheffen",
   "btn_find_another": "🔎 Andere zoeken",
-
   "settings_screen": "⚙️ <b>Instellingen</b>\n\n🌐 Standaardtaal: {lang} · ingeschakeld: {langs}\n🏦 Platformcommissie: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minimale uitbetaling: {min}\n⏳ Inhoudingstermijn: {hold} d.\n🔔 Vervalherinneringen (dagen vooraf): {reminders}\n👤 Contact eigenaar: {contact}\n💎 Crypto Bot: {crypto}\n📨 Verkoopmeldingen: {notify}\n🛠 Onderhoud: {maintenance}",
   "btn_languages": "🌐 Talen",
   "btn_set_commission": "🏦 Commissie",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Verkooptekst</b>\n\nDit zien onbekenden (mensen zonder toegang) als ze de bot openen. Stel een standaardtekst in en eventueel versies per taal.",
   "sales_prompt": "📝 <b>Verkooptekst: {lang}</b>\n\nHuidig:\n{current}\n\nStuur de nieuwe tekst (opmaak blijft behouden).",
   "sales_builtin": "ingebouwde tekst",
-
   "bc_choose": "📣 <b>Massabericht</b>\n\nKies wie het bericht ontvangt:",
   "bc_all": "👥 Alle gebruikers",
   "bc_admins": "🛡 Beheerders",

@@ -15,12 +15,10 @@
   "cmd_withdraw": "Be om utbetaling",
   "cmd_subscriptions": "Mine abonnementer",
   "cmd_invite": "Inviter venner og bli med gratis",
-
   "dur_forever": "Livstid",
   "dur_days": "{n} dager",
   "dur_months": "{n} mnd.",
   "dur_years": "{n} år",
-
   "btn_back": "⬅️ Tilbake",
   "btn_cancel": "✖️ Avbryt",
   "btn_confirm": "✅ Bekreft",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistikk",
   "btn_settings": "⚙️ Innstillinger",
   "btn_broadcast": "📣 Masseutsendelse",
-
   "choose_language": "🌐 <b>Velg språk</b>",
   "language_set": "✅ Språket er endret",
   "banned": "⛔️ Tilgangen din til denne boten er begrenset.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Send et tall fra 0 til 100.",
   "invalid_value": "⚠️ Denne verdien er ugyldig. Prøv igjen.",
   "text_expected": "⚠️ Send en tekstmelding.",
-
   "sales_default": "👋 Hei, {name}!\n\n<b>Accessly</b> gjør Telegram-kanalen eller -gruppen din om til en betalt abonnementsvirksomhet:\n\n• 🔐 Automatisk godkjenning av medlemsforespørsler\n• ⭐ Betaling med Telegram Stars\n• 💎 Kryptobetaling via Crypto Bot\n• 🎁 Vervingsprogrammet «Inviter venner – bli med gratis»\n• ⏳ Tidsbegrensede abonnementer med automatisk fjerning og påminnelser\n• 📊 Statistikk, masseutsendelser og utbetalinger i TON\n\nDenne boten er kun tilgjengelig på invitasjon. Kontakt eieren for å få tilgang 👇",
   "btn_contact_owner": "💬 Kontakt eieren",
   "btn_request_access": "📝 Be om tilgang",
   "request_sent": "✅ Forespørselen din er sendt. Eieren kontakter deg snart.",
   "request_already": "⏳ Du har allerede sendt en forespørsel. Vent på svar fra eieren.",
   "help_guest": "ℹ️ <b>Accessly</b> er en bot for salg av tilgang til Telegram-kanaler og -grupper.\n\nFor å bruke den må du kontakte eieren og få tilgang. Hvis du har blitt invitert til en kanal, åpner du lenken du fikk fra kanalen.",
-
   "user_home": "👋 Hei, {name}!\n\nHer kan du administrere abonnementene dine og invitere venner for å få gratis tilgang.",
   "btn_my_subs": "📋 Mine abonnementer",
   "btn_invite": "🎁 Inviter venner",
   "help_user": "ℹ️ <b>Slik fungerer det</b>\n\n1. Send en medlemsforespørsel til en kanal – boten sender deg en melding med alternativene.\n2. Betal med ⭐ Telegram Stars eller 💎 krypto, eller inviter venner for å bli med gratis.\n3. Forespørselen din godkjennes automatisk rett etter betaling.\n\n/subscriptions – abonnementene dine og når de utløper\n/invite – invitasjonslenkene dine\n/language – bytt språk",
-
   "subs_title": "📋 <b>Dine abonnementer</b>",
   "subs_empty": "Du har ingen abonnementer ennå.\n\nSend en medlemsforespørsel til en kanal som bruker denne boten for å komme i gang.",
   "sub_until": "aktivt til {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Gitt av administrator",
   "invite_choose": "🎁 <b>Inviter venner</b>\n\nVelg en kanal for å få din personlige invitasjonslenke:",
   "invite_empty": "Det er ingen kanaler med invitasjonsprogram tilgjengelig for deg ennå.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nVelg et av alternativene nedenfor for å bli med 👇",
   "offer_unavailable": "⏳ Det er midlertidig ikke mulig å bli med. Prøv igjen senere.",
   "btn_free": "🎁 Gratis – inviter {n} venner",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Kunne ikke opprette fakturaen. Prøv igjen senere.",
   "pay_invalid": "Denne fakturaen er ikke lenger gyldig. Opprett en ny.",
   "pay_success": "🎉 <b>Betaling mottatt!</b>\n\n📢 {title}\n📅 Gyldig til: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Bli med i «{title}» gratis</b>\n\nInviter <b>{need}</b> venner med din personlige lenke og få <b>{days}</b> tilgang gratis.\n\nFremdrift: {bar}\n\n🔗 Din lenke:\n<code>{link}</code>\n\nBare nye brukere som åpner boten via lenken din, telles.",
   "ref_share_text": "Bli med i «{title}» sammen med meg 👇",
   "ref_already_active": "✅ Du har allerede et aktivt abonnement – nye invitasjoner forlenger det.",
   "btn_share": "📤 Del lenken",
   "ref_new": "👤 {name} ble med i «{title}» via lenken din.\nFremdrift: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Du har invitert nok venner!</b>\n\n📢 {title}\n📅 Gratis tilgang til: <b>{until}</b>",
-
   "access_granted": "✅ <b>Tilgang gitt!</b> Du er nå medlem av «{title}».",
   "access_link": "✅ <b>Tilgang gitt!</b>\n\nBruk denne personlige engangslenken for å bli med i «{title}» (gyldig i 24 timer):",
   "access_failed": "⚠️ Betaling mottatt, men boten kunne ikke legge deg til i «{title}» automatisk. Kontakt administratoren av kanalen – abonnementet ditt er lagret.",
   "btn_open_channel": "📢 Åpne kanalen",
   "btn_join_now": "🚪 Bli med nå",
-
+  "link_used_by_other": "⚠️ Den personlige lenken din til «{title}» ble brukt av noen andre. Den personen er fjernet — her er en ny lenke bare for deg.",
   "sub_reminder": "⏰ Abonnementet ditt på <b>{title}</b> utløper om <b>{days}</b> dag(er) – {date}.\n\nForny nå så du ikke mister tilgangen.",
   "sub_expired": "⌛️ Abonnementet ditt på <b>{title}</b> har utløpt, og tilgangen er stengt.\n\nDu kan fornye det når som helst 👇",
-
   "owner_panel": "👑 <b>Eierpanel</b>\n\n👥 Brukere: <b>{users}</b>\n🛡 Administratorer: <b>{admins}</b>\n📢 Kanaler: <b>{channels}</b>\n💳 Aktive abonnementer: <b>{subs}</b>\n💸 Ventende utbetalinger: <b>{pending}</b>",
   "btn_admins": "🛡 Administratorer",
   "btn_all_channels": "📢 Alle kanaler",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Mine kanaler",
   "btn_add_channel": "➕ Legg til kanal",
   "help_owner": "ℹ️ <b>Veiledning for eier</b>\n\n• /admins – legg til administratorer (personer som har kjøpt tilgang), angi provisjonen deres, blokker dem\n• /channels – alle tilkoblede kanaler\n• /withdrawals – godkjenn utbetalinger: send TON manuelt, og merk deretter som betalt\n• /settings – språk, provisjon, Stars-kurs, Crypto Bot, tekster, vedlikehold\n• /stats – plattformstatistikk\n• /broadcast – send meldinger til brukere, administratorer eller abonnenter\n• /users – finn en bruker, utesteng, gjør til administrator\n\nDu kan også koble til dine egne kanaler – inntektene fra dem er 100 % dine.",
-
   "admin_panel": "🛡 <b>Administratorpanel</b>\n\n📢 Kanaler: <b>{channels}</b>\n💳 Aktive abonnenter: <b>{subs}</b>\n💰 Tilgjengelig saldo: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Kom i gang</b>\n\n1. /addchannel – legg til boten i kanalen din som administrator med rettighetene «Inviter brukere» og «Utesteng brukere».\n2. Åpne kanalinnstillingene: legg til media, en tekst og abonnementsplaner (Stars og/eller USD).\n3. Del botens medlemslenke fra «🔗 Lenker». Hver medlemsforespørsel får tilbudet ditt automatisk.\n4. Etter betaling godkjennes brukeren; når abonnementet utløper, fjernes vedkommende automatisk.\n\n💰 Inntektene går til saldoen din (minus plattformens provisjon). Be om en utbetaling i TON med /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Åpne panelet",
   "you_blocked": "⛔️ Administratortilgangen din er suspendert. Kontakt eieren for mer informasjon.",
   "you_unblocked": "✅ Administratortilgangen din er gjenopprettet.",
-
   "my_channels": "📢 <b>Dine kanaler</b> ({n})\n\n🟢 fungerer · 🔴 trenger tilsyn · ⏸ satt på pause",
   "my_channels_empty": "📢 Du har ikke koblet til noen kanaler ennå.\n\nTrykk på «Legg til kanal» for å komme i gang.",
   "add_channel_help": "➕ <b>Koble til en kanal eller gruppe</b>\n\n1. Trykk på en knapp nedenfor og velg kanalen/gruppen din.\n2. Legg til boten som administrator med disse rettighetene:\n   • <b>Inviter brukere via lenke</b> (påkrevd)\n   • <b>Utesteng brukere</b> (for å fjerne utløpte abonnenter)\n3. Boten sjekker alt og sender deg en melding.\n\nDu kan også videresende et innlegg fra kanalen hit, eller sende kanalens @username eller ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: botens rettigheter er endret</b>",
   "bot_lost_rights": "⚠️ Boten har mistet administratorrettighetene i <b>{title}</b> eller blitt fjernet. Medlemsforespørsler behandles ikke lenger. Legg til boten som administrator igjen.",
   "btn_open_settings": "⚙️ Kanalinnstillinger",
-
+  "channel_share_link": "🔗 <b>Din bli med-lenke</b> (en lenke med forespørsel om å bli med — boten behandler hver forespørsel automatisk):\n<code>{link}</code>\n\n🤖 Botlenke (åpner tilbudet ditt direkte):\n<code>{botlink}</code>\n\nDel en av disse lenkene for å begynne å få abonnenter.",
+  "btn_share_link": "📤 Del lenken",
   "chk_admin": "Boten er administrator og kan godkjenne medlemsforespørsler",
   "chk_ban": "Boten kan fjerne utløpte abonnenter («Utesteng brukere»)",
   "chk_plans": "Aktive planer: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Til kanalen",
   "recheck_ok": "✅ Alt er i orden",
   "recheck_bad": "⚠️ Boten trenger administratorrettigheter med «Inviter brukere via lenke».",
-
   "media_prompt": "🖼 <b>Media for tilbudet</b>\n\nNåværende: {current}\n\nSend et bilde, en video eller en GIF. Hvis du legger til en bildetekst, lagres den som standardtekst.",
   "media_none": "ingen",
   "media_photo": "bilde",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media lagret.",
   "media_saved_with_caption": "✅ Media og tekst lagret.",
   "btn_remove_media": "🗑 Fjern media",
-
   "caption_langs": "✏️ <b>Tilbudstekst – {title}</b>\n\nAngi en standardtekst og eventuelt egne tekster for hvert språk. Brukere ser teksten på sitt språk, ellers standardteksten.",
   "lang_default_all": "🌍 Standard (alle språk)",
   "caption_prompt": "✏️ <b>Tekst: {lang}</b>\n\nNåværende:\n{current}\n\nSend den nye teksten. Formatering (fet, kursiv, lenker osv.) beholdes. Maks {limit} tegn.",
   "caption_not_set": "ikke angitt – standardteksten brukes",
   "caption_too_long": "⚠️ For lang: {len} tegn (maks {limit}).",
   "caption_saved": "✅ Teksten er lagret. Ovenfor ser du hvordan den vil se ut.",
-
   "plans_screen": "💳 <b>Planer – {title}</b>\n\n{list}\n\nHver plan har en periode og priser i ⭐ Stars og/eller USD (betales i krypto). En plan uten pris for en betalingsmåte vises ikke for den.",
   "plans_empty": "Ingen planer ennå.",
   "btn_add_plan": "➕ Legg til plan",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Send den nye perioden i dager (0 = livstid):",
   "plan_edit_stars": "⭐ Send den nye prisen i Stars (0 = ikke ta imot Stars):",
   "plan_edit_usd": "💵 Send den nye prisen i USD (0 = ikke ta imot krypto):",
-
   "ref_settings": "🎁 <b>Invitasjonsprogram – {title}</b>\n\nStatus: {status}\nVenner som kreves: <b>{need}</b>\nGratis tilgang: <b>{days}</b>\n\n👥 Inviterte brukere: {invited}\n🎟 Gratis tilganger gitt: {rewarded}",
   "btn_ref_toggle": "Invitasjonsprogram",
   "btn_ref_need": "👥 Venner: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Kryptobetaling er ikke satt opp av eieren ennå. Knappen vises når den er konfigurert.",
   "preview_sent": "👁 Forhåndsvisning sendt",
   "preview_failed": "⚠️ Kunne ikke vise forhåndsvisningen: {error}",
-
   "channel_stats": "📊 <b>Statistikk – {title}</b>\n\n💳 Aktive abonnenter: <b>{active}</b>\n📈 Alle abonnementer: {total} (avsluttet: {expired})\n📥 Medlemsforespørsler: {requests} (venter: {pending})\n🎯 Konvertering: {conv}\n🎁 Invitert via verving: {refs}\n\n⭐ Stars-betalinger: {stars_n} ({stars_sum} ⭐)\n💎 Kryptobetalinger: {crypto_n} ({crypto_sum})\n\n💰 Inntekter i dag: {today}\n💰 Inntekter 30 dager: {month}\n💰 Inntekter totalt: <b>{gross}</b>\n💵 Din andel: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Abonnenter – {title}</b>\n\nAktive: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Eksporter CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ {user} har fått tilgang til {until}.",
   "grant_link_for_admin": "Hvis brukeren ikke har startet boten, send vedkommende denne engangslenken:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Du har fått tilgang til «{title}»</b> til {until}.",
-
   "links_screen": "🔗 <b>Lenker – {title}</b>\n\n<b>Medlemslenke (forespørsler behandles av boten):</b>\n<code>{link}</code>\n\n<b>Botlenke (åpner tilbudet direkte):</b>\n<code>{botlink}</code>\n\nDel hvilken som helst av dem. Alle andre lenker til kanalen med medlemsforespørsel fungerer også.",
   "link_missing": "ikke opprettet – sjekk botens rettigheter",
   "btn_regenerate": "♻️ Lag ny medlemslenke",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Koble fra <b>{title}</b>?\n\nBoten forlater kanalen og slutter å behandle medlemsforespørsler. Eksisterende medlemmer fjernes ikke.",
   "btn_yes_remove": "✅ Ja, koble fra",
   "channel_removed": "✅ Kanalen er koblet fra.",
-
   "admin_stats": "📊 <b>Din statistikk</b>\n\n📢 Kanaler: {channels}\n💳 Aktive abonnenter: <b>{active}</b>\n📈 Alle abonnementer: {total}\n📥 Medlemsforespørsler: {requests}\n🛒 Betalinger: {payments}\n🎁 Medlemmer via verving: {refs}\n\n💵 Dine inntekter:\n• I dag: {today}\n• 7 dager: {week}\n• 30 dager: {month}\n• Totalt: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Din saldo</b>\n\n📈 Bruttosalg: {gross}\n🏦 Plattformprovisjon: {commission}%\n💵 Dine inntekter: {earned}\n⏳ Holdt tilbake ({hold_days} d.): {hold}\n🕐 Utbetalinger under behandling: {pending}\n✅ Utbetalt: {paid}\n\n💎 <b>Tilgjengelig: {available}</b>{ton}\n\n👛 TON-lommebok: {wallet}\nMinste utbetaling: {min}",
   "wallet_not_set": "ikke angitt",
   "btn_withdraw": "💸 Be om utbetaling",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Utbetalingshistorikk</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Utbetaling #{id} fullført</b>\n\nBeløp: {amount}\nTransaksjon: {tx}",
   "wd_rejected_admin": "❌ <b>Utbetaling #{id} avvist</b>\n\nBeløp: {amount}\nÅrsak: {reason}\n\nBeløpet er ført tilbake til saldoen din.",
-
   "notify_sale": "💰 <b>Ny betaling!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Din andel: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Salg på plattformen</b>\n\n👤 {user}\n🛡 Administrator: {admin}\n📢 {title}\n💳 {amount}\n🏦 Provisjon: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Gratis tilgang via invitasjoner</b>\n\n👤 {user}\n📢 {title}\n👥 Inviterte venner: {n}\n📅 Til: {until}",
   "owner_access_request": "📝 <b>Tilgangsforespørsel</b>\n\n👤 {user}\n🌐 {lang}\n\nDenne brukeren vil bruke boten.",
   "owner_unauthorized_add": "⚠️ {user} prøvde å legge til boten i «{title}» uten tilgang. Boten forlot chatten.",
   "btn_make_admin": "🛡 Gjør til administrator",
-
   "owner_stats": "📊 <b>Plattformstatistikk</b>\n\n👥 Brukere: <b>{users}</b> (+{today} i dag, +{week} siste 7 dager)\n⛔️ Har blokkert boten: {blocked}\n🛡 Administratorer: {admins}\n📢 Kanaler: {channels} (fungerer: {channels_ok})\n💳 Aktive abonnementer: <b>{subs}</b>\n📥 Medlemsforespørsler: {requests} (venter: {pending_req})\n\n💰 Inntekter i dag: {rev_today}\n💰 Inntekter 7 dager: {rev_week}\n💰 Inntekter 30 dager: {rev_month}\n💰 Inntekter totalt: <b>{rev_all}</b>\n⭐ Mottatte Stars: {stars} ⭐\n💎 Mottatt krypto: {crypto}\n🏦 Opptjent provisjon: <b>{commission}</b>\n\n💸 Ventende utbetalinger: {wd_pending}\n✅ Utbetalt: {wd_paid}\n📌 Skyldig til administratorer: {owed}",
   "admins_screen": "🛡 <b>Administratorer</b> ({n})\n\nAdministratorer er personer som har kjøpt tilgang: de kobler til sine egne kanaler, og inntektene deres (minus provisjon) går til saldoen deres.",
   "btn_add_admin": "➕ Legg til administrator",
@@ -300,7 +280,6 @@
   "already_processed": "Denne forespørselen er allerede behandlet.",
   "wd_marked_paid": "✅ Utbetaling #{id} er merket som betalt. Administratoren har fått beskjed.",
   "wd_marked_rejected": "❌ Utbetaling #{id} er avvist. Administratoren har fått beskjed.",
-
   "find_user_prompt": "🔎 Send en bruker-ID eller @username, eller videresend en melding fra brukeren.",
   "user_card": "👤 <b>Bruker</b>\n\n{user}\nRolle: {role}\nSpråk: {lang}\nBle med: {since}\nSist sett: {seen}\n\n💳 Aktive abonnementer: {subs}\n💰 Brukt: {spent}\n🎁 Invitert: {refs}\n🚫 Utestengt: {banned}\n⛔️ Har blokkert boten: {blocked}",
   "role_owner": "👑 Eier",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Utesteng",
   "btn_unban": "✅ Opphev utestengelse",
   "btn_find_another": "🔎 Finn en annen",
-
   "settings_screen": "⚙️ <b>Innstillinger</b>\n\n🌐 Standardspråk: {lang} · aktivert: {langs}\n🏦 Plattformprovisjon: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minste utbetaling: {min}\n⏳ Tilbakeholdelse av inntekter: {hold} d.\n🔔 Påminnelser før utløp (dager før): {reminders}\n👤 Eierens kontakt: {contact}\n💎 Crypto Bot: {crypto}\n📨 Salgsvarsler: {notify}\n🛠 Vedlikehold: {maintenance}",
   "btn_languages": "🌐 Språk",
   "btn_set_commission": "🏦 Provisjon",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Salgstekst</b>\n\nDette ser fremmede (personer uten tilgang) når de åpner boten. Angi en standardtekst og eventuelt versjoner per språk.",
   "sales_prompt": "📝 <b>Salgstekst: {lang}</b>\n\nNåværende:\n{current}\n\nSend den nye teksten (formateringen beholdes).",
   "sales_builtin": "innebygd tekst",
-
   "bc_choose": "📣 <b>Masseutsendelse</b>\n\nVelg hvem som skal motta meldingen:",
   "bc_all": "👥 Alle brukere",
   "bc_admins": "🛡 Administratorer",

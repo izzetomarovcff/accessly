@@ -1,7 +1,7 @@
 // Updates that don't come from buttons: bot added/removed in chats, join requests, payments.
 const { Composer } = require('telegraf');
 const { message } = require('telegraf/filters');
-const { run } = require('../db');
+const { get, run } = require('../db');
 const { OWNER_ID } = require('../config');
 const { now, esc, mention } = require('../utils');
 const { t } = require('../i18n');
@@ -65,11 +65,33 @@ bot.on('my_chat_member', async (ctx) => {
 });
 
 async function notifyStatus(telegram, ch, isNew = false) {
-  const lang = users.langOf(ch.owner_id);
-  const { checklist } = require('./channel');
-  const head = isNew ? t(lang, 'channel_connected', { title: esc(ch.title) }) : t(lang, 'channel_rechecked', { title: esc(ch.title) });
-  await safeSend(telegram, ch.owner_id, `${head}\n\n${checklist(lang, ch)}`, kb([[btn(t(lang, 'btn_open_settings'), `c:v:${ch.id}`)]]));
+  const { connectionReport } = require('./channel');
+  const { text, markup } = connectionReport(users.langOf(ch.owner_id), ch, isNew);
+  await safeSend(telegram, ch.owner_id, text, markup);
 }
+
+// ---------- personal one-time links: only the intended user may use them ----------
+bot.on('chat_member', async (ctx) => {
+  const upd = ctx.chatMember;
+  const joined = ['member', 'restricted'].includes(upd.new_chat_member.status) && ['left', 'kicked'].includes(upd.old_chat_member.status);
+  if (!joined || !upd.invite_link?.invite_link) return;
+  const rec = get(`SELECT * FROM invite_links WHERE link = ?`, upd.invite_link.invite_link);
+  if (!rec) return;
+  const ch = channels.getChannel(rec.channel_id);
+  if (!ch || ch.removed) return;
+  const joiner = upd.new_chat_member.user;
+  const ok = joiner.id === rec.user_id || Boolean(subs.activeSub(joiner.id, ch.id));
+  run(`UPDATE invite_links SET status = ?, used_by = ?, used_at = ? WHERE link = ?`, ok ? 'used' : 'abused', joiner.id, now(), rec.link);
+  await ctx.telegram.revokeChatInviteLink(ch.chat_id, rec.link).catch(() => {});
+  if (ok) return;
+
+  // Someone else used the link: remove them and give the rightful user a fresh link.
+  await access.kick(ctx.telegram, ch, joiner.id);
+  if (subs.activeSub(rec.user_id, ch.id)) {
+    const lang = users.langOf(rec.user_id);
+    await access.deliver(ctx.telegram, rec.user_id, ch, lang, { prefix: t(lang, 'link_used_by_other', { title: esc(ch.title) }) });
+  }
+});
 
 // ---------- join requests ----------
 bot.on('chat_join_request', async (ctx) => {

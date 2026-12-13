@@ -161,6 +161,17 @@ CREATE TABLE IF NOT EXISTS ref_rewards (
   PRIMARY KEY (inviter_id, channel_id)
 );
 
+CREATE TABLE IF NOT EXISTS invite_links (
+  link       TEXT PRIMARY KEY,
+  channel_id INTEGER NOT NULL,
+  user_id    INTEGER NOT NULL,
+  status     TEXT NOT NULL DEFAULT 'active',
+  used_by    INTEGER,
+  created_at INTEGER NOT NULL,
+  used_at    INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_invite_links_user ON invite_links(channel_id, user_id, status);
+
 CREATE TABLE IF NOT EXISTS access_requests (
   user_id    INTEGER PRIMARY KEY,
   created_at INTEGER NOT NULL

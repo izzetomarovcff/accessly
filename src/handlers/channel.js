@@ -42,6 +42,29 @@ function checklist(lang, ch) {
   return lines.join('\n');
 }
 
+const shareUrl = (link) => `https://t.me/share/url?url=${encodeURIComponent(link)}`;
+
+/**
+ * Message sent to the admin when a channel is connected or the bot's rights change:
+ * status checklist + the "request to join" link to share (once the bot has the rights).
+ */
+function connectionReport(lang, ch, isNew = false) {
+  const head = t(lang, isNew ? 'channel_connected' : 'channel_rechecked', { title: esc(ch.title) });
+  let text = `${head}\n\n${checklist(lang, ch)}`;
+  const rows = [];
+  if (ch.bot_ok && ch.invite_link) {
+    text += `\n\n${t(lang, 'channel_share_link', {
+      link: esc(ch.invite_link),
+      botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
+    })}`;
+    rows.push([url(t(lang, 'btn_share_link'), shareUrl(ch.invite_link))]);
+  } else {
+    text += `\n\n${t(lang, 'recheck_bad')}`;
+  }
+  rows.push([btn(t(lang, 'btn_open_settings'), `c:v:${ch.id}`)]);
+  return { text, markup: kb(rows) };
+}
+
 const activeSubsCount = (cid) =>
   val(`SELECT COUNT(*) AS c FROM subscriptions WHERE channel_id = ? AND status = 'active' AND (expires_at IS NULL OR expires_at > ?)`, cid, now()) || 0;
 
@@ -543,7 +566,11 @@ function linksScreen(ctx, ch) {
       link: ch.invite_link ? esc(ch.invite_link) : ctx.t('link_missing'),
       botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
     }),
-    kb([[btn(ctx.t('btn_regenerate'), `c:lr:${ch.id}`)], [btn(ctx.t('btn_back'), `c:v:${ch.id}`)]]),
+    kb([
+      ch.invite_link ? [url(ctx.t('btn_share_link'), shareUrl(ch.invite_link))] : null,
+      [btn(ctx.t('btn_regenerate'), `c:lr:${ch.id}`)],
+      [btn(ctx.t('btn_back'), `c:v:${ch.id}`)],
+    ]),
   );
 }
 bot.action(/^c:l:(\d+)$/, (ctx) => {
@@ -595,4 +622,4 @@ bot.action(/^c:dl:(\d+)$/, async (ctx) => {
   return show(ctx, ctx.t('channel_removed'), kb([[btn(ctx.t('btn_back'), backTarget(ctx, ch))]]));
 });
 
-module.exports = { composer: bot, checklist, view, openView };
+module.exports = { composer: bot, checklist, connectionReport, view, openView };

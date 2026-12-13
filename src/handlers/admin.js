@@ -66,11 +66,9 @@ states.register(
     const res = await channels.registerChat(ctx.telegram, chat, ctx.from.id);
     if (res.foreign) return ctx.reply(ctx.t('add_channel_foreign'));
     users.clearState(ctx.from.id);
-    const { checklist } = require('./channel');
-    return ctx.reply(`${ctx.t('channel_connected', { title: esc(res.channel.title) })}\n\n${checklist(ctx.lang, res.channel)}`, {
-      ...HTML,
-      ...kb([[btn(ctx.t('btn_open_settings'), `c:v:${res.channel.id}`)]]),
-    });
+    const { connectionReport } = require('./channel');
+    const { text, markup } = connectionReport(ctx.lang, res.channel, true);
+    return ctx.reply(text, { ...HTML, ...markup });
   },
   'admin',
 );

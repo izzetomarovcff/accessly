@@ -15,12 +15,10 @@
   "cmd_withdraw": "Pul yechib olish so'rovi",
   "cmd_subscriptions": "Mening obunalarim",
   "cmd_invite": "Do'stlarni taklif qiling va bepul qo'shiling",
-
   "dur_forever": "Umrbod",
   "dur_days": "{n} kun",
   "dur_months": "{n} oy",
   "dur_years": "{n} yil",
-
   "btn_back": "⬅️ Orqaga",
   "btn_cancel": "✖️ Bekor qilish",
   "btn_confirm": "✅ Tasdiqlash",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistika",
   "btn_settings": "⚙️ Sozlamalar",
   "btn_broadcast": "📣 Ommaviy xabar",
-
   "choose_language": "🌐 <b>Tilni tanlang</b>",
   "language_set": "✅ Til o'zgartirildi",
   "banned": "⛔️ Bu botdan foydalanishingiz cheklangan.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ 0 dan 100 gacha son yuboring.",
   "invalid_value": "⚠️ Bu qiymat noto'g'ri. Qayta urinib ko'ring.",
   "text_expected": "⚠️ Matnli xabar yuboring.",
-
   "sales_default": "👋 Salom, {name}!\n\n<b>Accessly</b> Telegram kanalingiz yoki guruhingizni pullik obuna biznesiga aylantiradi:\n\n• 🔐 Qo'shilish so'rovlarini avtomatik tasdiqlash\n• ⭐ Telegram Stars orqali to'lovlar\n• 💎 Crypto Bot orqali kriptovalyutada to'lovlar\n• 🎁 «Do'stlarni taklif qiling — bepul qo'shiling» referal dasturi\n• ⏳ Avtomatik chiqarish va eslatmalar bilan muddatli obunalar\n• 📊 Statistika, ommaviy xabarlar va TON da to'lovlar\n\nBu bot faqat taklif orqali ishlaydi. Kirish huquqini olish uchun egasi bilan bog'laning 👇",
   "btn_contact_owner": "💬 Egasi bilan bog'lanish",
   "btn_request_access": "📝 Kirish so'rovini yuborish",
   "request_sent": "✅ So'rovingiz yuborildi. Tez orada egasi siz bilan bog'lanadi.",
   "request_already": "⏳ Siz allaqachon so'rov yuborgansiz. Egasining javobini kuting.",
   "help_guest": "ℹ️ <b>Accessly</b> — Telegram kanallari va guruhlariga kirishni sotish uchun bot.\n\nUndan foydalanish uchun egasi bilan bog'laning va kirish huquqini oling. Agar sizni kanalga taklif qilishgan bo'lsa, kanaldan olgan havolani oching.",
-
   "user_home": "👋 Salom, {name}!\n\nBu yerda obunalaringizni boshqarishingiz va bepul kirish uchun do'stlaringizni taklif qilishingiz mumkin.",
   "btn_my_subs": "📋 Mening obunalarim",
   "btn_invite": "🎁 Do'stlarni taklif qilish",
   "help_user": "ℹ️ <b>Bu qanday ishlaydi</b>\n\n1. Kanalga qo'shilish so'rovini yuboring — bot sizga variantlarni yozadi.\n2. ⭐ Telegram Stars yoki 💎 kriptovalyuta bilan to'lang yoki bepul qo'shilish uchun do'stlaringizni taklif qiling.\n3. To'lovdan so'ng so'rovingiz darhol avtomatik tasdiqlanadi.\n\n/subscriptions — obunalaringiz va ularning muddati\n/invite — taklif havolalaringiz\n/language — tilni o'zgartirish",
-
   "subs_title": "📋 <b>Obunalaringiz</b>",
   "subs_empty": "Sizda hali obunalar yo'q.\n\nBoshlash uchun ushbu botdan foydalanadigan kanalga qo'shilish so'rovini yuboring.",
   "sub_until": "{date} gacha faol",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Admin tomonidan berilgan",
   "invite_choose": "🎁 <b>Do'stlarni taklif qilish</b>\n\nShaxsiy taklif havolangizni olish uchun kanalni tanlang:",
   "invite_empty": "Hozircha siz uchun taklif dasturi mavjud kanallar yo'q.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nQo'shilish uchun quyidagi variantlardan birini tanlang 👇",
   "offer_unavailable": "⏳ Qo'shilish vaqtincha mavjud emas. Keyinroq qayta urinib ko'ring.",
   "btn_free": "🎁 Bepul — {n} do'stni taklif qiling",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Hisobni yaratib bo'lmadi. Keyinroq qayta urinib ko'ring.",
   "pay_invalid": "Bu hisob endi amal qilmaydi. Yangisini yarating.",
   "pay_success": "🎉 <b>To'lov qabul qilindi!</b>\n\n📢 {title}\n📅 Amal qiladi: <b>{until}</b> gacha",
-
   "ref_screen": "🎁 <b>«{title}» ga bepul qo'shiling</b>\n\nShaxsiy havolangiz orqali <b>{need}</b> do'stni taklif qiling va <b>{days}</b> bepul kirish huquqini oling.\n\nJarayon: {bar}\n\n🔗 Havolangiz:\n<code>{link}</code>\n\nFaqat botni havolangiz orqali ochgan yangi foydalanuvchilar hisobga olinadi.",
   "ref_share_text": "Men bilan «{title}» ga qo'shiling 👇",
   "ref_already_active": "✅ Sizda faol obuna bor — yangi takliflar uni uzaytiradi.",
   "btn_share": "📤 Havolani ulashish",
   "ref_new": "👤 {name} havolangiz orqali «{title}» ga qo'shildi.\nJarayon: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Siz yetarlicha do'st taklif qildingiz!</b>\n\n📢 {title}\n📅 Bepul kirish: <b>{until}</b> gacha",
-
   "access_granted": "✅ <b>Kirish berildi!</b> Endi siz «{title}» a'zosisiz.",
   "access_link": "✅ <b>Kirish berildi!</b>\n\n«{title}» ga qo'shilish uchun ushbu shaxsiy bir martalik havoladan foydalaning (24 soat amal qiladi):",
   "access_failed": "⚠️ To'lov qabul qilindi, lekin bot sizni «{title}» ga avtomatik qo'sha olmadi. Kanal admini bilan bog'laning — obunangiz saqlangan.",
   "btn_open_channel": "📢 Kanalni ochish",
   "btn_join_now": "🚪 Hozir qo'shilish",
-
+  "link_used_by_other": "⚠️ «{title}» uchun shaxsiy havolangizdan boshqa odam foydalandi. U chiqarib yuborildi — mana faqat siz uchun yangi havola.",
   "sub_reminder": "⏰ <b>{title}</b> obunangiz <b>{days}</b> kundan so'ng tugaydi — {date}.\n\nKirishni yo'qotmaslik uchun hozir yangilang.",
   "sub_expired": "⌛️ <b>{title}</b> obunangiz tugadi va kirish yopildi.\n\nUni istalgan vaqtda yangilashingiz mumkin 👇",
-
   "owner_panel": "👑 <b>Ega paneli</b>\n\n👥 Foydalanuvchilar: <b>{users}</b>\n🛡 Adminlar: <b>{admins}</b>\n📢 Kanallar: <b>{channels}</b>\n💳 Faol obunalar: <b>{subs}</b>\n💸 Kutilayotgan to'lovlar: <b>{pending}</b>",
   "btn_admins": "🛡 Adminlar",
   "btn_all_channels": "📢 Barcha kanallar",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Mening kanallarim",
   "btn_add_channel": "➕ Kanal qo'shish",
   "help_owner": "ℹ️ <b>Ega uchun qo'llanma</b>\n\n• /admins — adminlarni qo'shish (kirish huquqini sotib olganlar), ularning komissiyasini belgilash, bloklash\n• /channels — barcha ulangan kanallar\n• /withdrawals — to'lovlarni tasdiqlash: TON ni qo'lda yuboring, so'ng to'langan deb belgilang\n• /settings — tillar, komissiya, Stars kursi, Crypto Bot, matnlar, texnik ishlar\n• /stats — platforma statistikasi\n• /broadcast — foydalanuvchilar, adminlar yoki obunachilarga xabar\n• /users — foydalanuvchini topish, bloklash, admin qilish\n\nO'z kanallaringizni ham ulashingiz mumkin — ularning daromadi 100% sizniki.",
-
   "admin_panel": "🛡 <b>Admin paneli</b>\n\n📢 Kanallar: <b>{channels}</b>\n💳 Faol obunachilar: <b>{subs}</b>\n💰 Mavjud balans: <b>{balance}</b>",
   "btn_balance": "💰 Balans",
   "help_admin": "ℹ️ <b>Boshlash</b>\n\n1. /addchannel — botni kanalingizga «Foydalanuvchilarni taklif qilish» va «Foydalanuvchilarni bloklash» huquqlari bilan admin qilib qo'shing.\n2. Kanal sozlamalarini oching: media, matn va obuna tariflarini qo'shing (Stars va/yoki USD).\n3. «🔗 Havolalar» bo'limidan botning qo'shilish havolasini ulashing. Har bir qo'shilish so'roviga taklifingiz avtomatik yuboriladi.\n4. To'lovdan so'ng foydalanuvchi tasdiqlanadi; obuna tugagach, u avtomatik chiqariladi.\n\n💰 Daromad balansingizga tushadi (platforma komissiyasi chegirilgan holda). TON da to'lovni /withdraw orqali so'rang.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Panelni ochish",
   "you_blocked": "⛔️ Admin huquqingiz to'xtatildi. Batafsil ma'lumot uchun egasi bilan bog'laning.",
   "you_unblocked": "✅ Admin huquqingiz tiklandi.",
-
   "my_channels": "📢 <b>Kanallaringiz</b> ({n})\n\n🟢 ishlayapti · 🔴 e'tibor talab qiladi · ⏸ to'xtatilgan",
   "my_channels_empty": "📢 Siz hali birorta kanal ulamagansiz.\n\nBoshlash uchun «Kanal qo'shish» tugmasini bosing.",
   "add_channel_help": "➕ <b>Kanal yoki guruhni ulash</b>\n\n1. Quyidagi tugmani bosing va kanal/guruhingizni tanlang.\n2. Botni quyidagi huquqlar bilan admin qilib qo'shing:\n   • <b>Havola orqali taklif qilish</b> (majburiy)\n   • <b>Foydalanuvchilarni bloklash</b> (muddati tugagan obunachilarni chiqarish uchun)\n3. Bot hammasini tekshiradi va sizga xabar yozadi.\n\nYoki kanaldagi istalgan postni shu yerga yo'naltiring yoki uning @username yoki ID sini yuboring.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: bot huquqlari o'zgardi</b>",
   "bot_lost_rights": "⚠️ Bot <b>{title}</b> da admin huquqlarini yo'qotdi yoki olib tashlandi. Qo'shilish so'rovlari endi qayta ishlanmaydi. Botni yana admin qilib qo'shing.",
   "btn_open_settings": "⚙️ Kanal sozlamalari",
-
+  "channel_share_link": "🔗 <b>Qoʻshilish havolangiz</b> (qoʻshilish soʻrovi havolasi — bot har bir soʻrovni avtomatik koʻrib chiqadi):\n<code>{link}</code>\n\n🤖 Bot havolasi (taklifni toʻgʻridan-toʻgʻri ochadi):\n<code>{botlink}</code>\n\nObunachilar topishni boshlash uchun bu havolalardan birini ulashing.",
+  "btn_share_link": "📤 Havolani ulashish",
   "chk_admin": "Bot admin va qo'shilish so'rovlarini tasdiqlay oladi",
   "chk_ban": "Bot muddati tugagan obunachilarni chiqara oladi («Foydalanuvchilarni bloklash»)",
   "chk_plans": "Faol tariflar: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Kanalga",
   "recheck_ok": "✅ Hammasi joyida",
   "recheck_bad": "⚠️ Botga «Havola orqali taklif qilish» huquqi bilan admin huquqlari kerak.",
-
   "media_prompt": "🖼 <b>Taklif mediasi</b>\n\nJoriy: {current}\n\nRasm, video yoki GIF yuboring. Agar izoh qo'shsangiz, u standart matn sifatida saqlanadi.",
   "media_none": "yo'q",
   "media_photo": "rasm",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media saqlandi.",
   "media_saved_with_caption": "✅ Media va matn saqlandi.",
   "btn_remove_media": "🗑 Mediani o'chirish",
-
   "caption_langs": "✏️ <b>Taklif matni — {title}</b>\n\nStandart matnni va, xohlasangiz, har bir til uchun alohida matnlarni belgilang. Foydalanuvchilar matnni o'z tilida, aks holda standart matnni ko'radi.",
   "lang_default_all": "🌍 Standart (barcha tillar)",
   "caption_prompt": "✏️ <b>Matn: {lang}</b>\n\nJoriy:\n{current}\n\nYangi matnni yuboring. Formatlash (qalin, kursiv, havolalar va h.k.) saqlanadi. Ko'pi bilan {limit} belgi.",
   "caption_not_set": "belgilanmagan — standart matn ishlatiladi",
   "caption_too_long": "⚠️ Juda uzun: {len} belgi (ko'pi bilan {limit}).",
   "caption_saved": "✅ Matn saqlandi. Yuqorida u qanday ko'rinishi ko'rsatilgan.",
-
   "plans_screen": "💳 <b>Tariflar — {title}</b>\n\n{list}\n\nHar bir tarifda muddat va ⭐ Stars va/yoki USD dagi narxlar bor (kriptoda to'lanadi). Biror usul uchun narxi yo'q tarif o'sha usulda ko'rsatilmaydi.",
   "plans_empty": "Hali tariflar yo'q.",
   "btn_add_plan": "➕ Tarif qo'shish",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Yangi muddatni kunlarda yuboring (0 = umrbod):",
   "plan_edit_stars": "⭐ Stars dagi yangi narxni yuboring (0 = Stars qabul qilinmaydi):",
   "plan_edit_usd": "💵 USD dagi yangi narxni yuboring (0 = kripto qabul qilinmaydi):",
-
   "ref_settings": "🎁 <b>Taklif dasturi — {title}</b>\n\nHolat: {status}\nKerakli do'stlar: <b>{need}</b>\nBepul kirish: <b>{days}</b>\n\n👥 Taklif qilinganlar: {invited}\n🎟 Berilgan bepul kirishlar: {rewarded}",
   "btn_ref_toggle": "Taklif dasturi",
   "btn_ref_need": "👥 Do'stlar: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Egasi hali kripto to'lovlarni sozlamagan. Ular sozlangach, tugma paydo bo'ladi.",
   "preview_sent": "👁 Oldindan ko'rish yuborildi",
   "preview_failed": "⚠️ Oldindan ko'rishni ko'rsatib bo'lmadi: {error}",
-
   "channel_stats": "📊 <b>Statistika — {title}</b>\n\n💳 Faol obunachilar: <b>{active}</b>\n📈 Barcha obunalar: {total} (tugagan: {expired})\n📥 Qo'shilish so'rovlari: {requests} (kutilmoqda: {pending})\n🎯 Konversiya: {conv}\n🎁 Referal orqali taklif qilinganlar: {refs}\n\n⭐ Stars to'lovlari: {stars_n} ({stars_sum} ⭐)\n💎 Kripto to'lovlari: {crypto_n} ({crypto_sum})\n\n💰 Bugungi daromad: {today}\n💰 30 kunlik daromad: {month}\n💰 Jami daromad: <b>{gross}</b>\n💵 Sizning ulushingiz: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Obunachilar — {title}</b>\n\nFaol: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 CSV eksport",
@@ -228,7 +212,6 @@
   "grant_done": "✅ {user} ga {until} gacha kirish berildi.",
   "grant_link_for_admin": "Agar foydalanuvchi botni ishga tushirmagan bo'lsa, unga ushbu bir martalik havolani yuboring:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Sizga «{title}» ga kirish berildi</b> — {until} gacha.",
-
   "links_screen": "🔗 <b>Havolalar — {title}</b>\n\n<b>Qo'shilish havolasi (so'rovlarni bot qayta ishlaydi):</b>\n<code>{link}</code>\n\n<b>Bot havolasi (taklifni to'g'ridan-to'g'ri ochadi):</b>\n<code>{botlink}</code>\n\nIstalganini ulashing. Kanalning boshqa «qo'shilish so'rovi» havolalari ham ishlaydi.",
   "link_missing": "yaratilmagan — bot huquqlarini tekshiring",
   "btn_regenerate": "♻️ Yangi qo'shilish havolasini yaratish",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 <b>{title}</b> uzilsinmi?\n\nBot kanaldan chiqadi va qo'shilish so'rovlarini qayta ishlashni to'xtatadi. Mavjud a'zolar chiqarilmaydi.",
   "btn_yes_remove": "✅ Ha, uzish",
   "channel_removed": "✅ Kanal uzildi.",
-
   "admin_stats": "📊 <b>Statistikangiz</b>\n\n📢 Kanallar: {channels}\n💳 Faol obunachilar: <b>{active}</b>\n📈 Barcha obunalar: {total}\n📥 Qo'shilish so'rovlari: {requests}\n🛒 To'lovlar: {payments}\n🎁 Referal orqali qo'shilganlar: {refs}\n\n💵 Daromadingiz:\n• Bugun: {today}\n• 7 kun: {week}\n• 30 kun: {month}\n• Jami: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Balansingiz</b>\n\n📈 Umumiy savdo: {gross}\n🏦 Platforma komissiyasi: {commission}%\n💵 Daromadingiz: {earned}\n⏳ Ushlab turilgan ({hold_days} kun): {hold}\n🕐 Jarayondagi to'lovlar: {pending}\n✅ To'langan: {paid}\n\n💎 <b>Mavjud: {available}</b>{ton}\n\n👛 TON hamyon: {wallet}\nMinimal to'lov: {min}",
   "wallet_not_set": "belgilanmagan",
   "btn_withdraw": "💸 To'lov so'rash",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>To'lovlar tarixi</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>#{id} to'lov amalga oshirildi</b>\n\nSumma: {amount}\nTranzaksiya: {tx}",
   "wd_rejected_admin": "❌ <b>#{id} to'lov rad etildi</b>\n\nSumma: {amount}\nSabab: {reason}\n\nSumma balansingizga qaytarildi.",
-
   "notify_sale": "💰 <b>Yangi to'lov!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Sizning ulushingiz: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Platformada savdo</b>\n\n👤 {user}\n🛡 Admin: {admin}\n📢 {title}\n💳 {amount}\n🏦 Komissiya: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Taklif orqali bepul kirish</b>\n\n👤 {user}\n📢 {title}\n👥 Taklif qilingan doʻstlar: {n}\n📅 Gacha: {until}",
   "owner_access_request": "📝 <b>Kirish so'rovi</b>\n\n👤 {user}\n🌐 {lang}\n\nBu foydalanuvchi botdan foydalanmoqchi.",
   "owner_unauthorized_add": "⚠️ {user} botni kirish huquqisiz «{title}» ga qo'shmoqchi bo'ldi. Bot chatdan chiqdi.",
   "btn_make_admin": "🛡 Admin qilish",
-
   "owner_stats": "📊 <b>Platforma statistikasi</b>\n\n👥 Foydalanuvchilar: <b>{users}</b> (bugun +{today}, 7 kunda +{week})\n⛔️ Botni bloklaganlar: {blocked}\n🛡 Adminlar: {admins}\n📢 Kanallar: {channels} (ishlayotgan: {channels_ok})\n💳 Faol obunalar: <b>{subs}</b>\n📥 Qo'shilish so'rovlari: {requests} (kutilmoqda: {pending_req})\n\n💰 Bugungi daromad: {rev_today}\n💰 7 kunlik daromad: {rev_week}\n💰 30 kunlik daromad: {rev_month}\n💰 Jami daromad: <b>{rev_all}</b>\n⭐ Olingan Stars: {stars} ⭐\n💎 Olingan kripto: {crypto}\n🏦 Olingan komissiya: <b>{commission}</b>\n\n💸 Kutilayotgan to'lovlar: {wd_pending}\n✅ To'langan: {wd_paid}\n📌 Adminlarga qarz: {owed}",
   "admins_screen": "🛡 <b>Adminlar</b> ({n})\n\nAdminlar — kirish huquqini sotib olganlar: ular o'z kanallarini ulaydi, daromadlari esa (komissiya chegirilgan holda) balansiga tushadi.",
   "btn_add_admin": "➕ Admin qo'shish",
@@ -300,7 +280,6 @@
   "already_processed": "Bu so'rov allaqachon ko'rib chiqilgan.",
   "wd_marked_paid": "✅ #{id} to'lov to'langan deb belgilandi. Adminga xabar berildi.",
   "wd_marked_rejected": "❌ #{id} to'lov rad etildi. Adminga xabar berildi.",
-
   "find_user_prompt": "🔎 Foydalanuvchi ID si yoki @username ni yuboring yoki undan xabarni yo'naltiring.",
   "user_card": "👤 <b>Foydalanuvchi</b>\n\n{user}\nRol: {role}\nTil: {lang}\nQo'shilgan: {since}\nOxirgi faollik: {seen}\n\n💳 Faol obunalar: {subs}\n💰 Sarflagan: {spent}\n🎁 Taklif qilgan: {refs}\n🚫 Bloklangan: {banned}\n⛔️ Botni bloklagan: {blocked}",
   "role_owner": "👑 Ega",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Bloklash",
   "btn_unban": "✅ Blokdan chiqarish",
   "btn_find_another": "🔎 Boshqasini topish",
-
   "settings_screen": "⚙️ <b>Sozlamalar</b>\n\n🌐 Standart til: {lang} · yoqilgan: {langs}\n🏦 Platforma komissiyasi: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minimal to'lov: {min}\n⏳ Daromadni ushlab turish: {hold} kun\n🔔 Muddat tugashi haqida eslatmalar (necha kun oldin): {reminders}\n👤 Ega bilan aloqa: {contact}\n💎 Crypto Bot: {crypto}\n📨 Savdo bildirishnomalari: {notify}\n🛠 Texnik ishlar: {maintenance}",
   "btn_languages": "🌐 Tillar",
   "btn_set_commission": "🏦 Komissiya",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Sotuv matni</b>\n\nBuni botni ochgan begonalar (kirish huquqi yo'q odamlar) ko'radi. Standart matnni va, xohlasangiz, har bir til uchun alohida versiyalarni belgilang.",
   "sales_prompt": "📝 <b>Sotuv matni: {lang}</b>\n\nJoriy:\n{current}\n\nYangi matnni yuboring (formatlash saqlanadi).",
   "sales_builtin": "o'rnatilgan matn",
-
   "bc_choose": "📣 <b>Ommaviy xabar</b>\n\nXabarni kim olishini tanlang:",
   "bc_all": "👥 Barcha foydalanuvchilar",
   "bc_admins": "🛡 Adminlar",

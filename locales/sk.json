@@ -15,12 +15,10 @@
   "cmd_withdraw": "Požiadať o výplatu",
   "cmd_subscriptions": "Moje predplatné",
   "cmd_invite": "Pozvi priateľov a pripoj sa zadarmo",
-
   "dur_forever": "Doživotne",
   "dur_days": "{n} dní",
   "dur_months": "{n} mes.",
   "dur_years": "{n} r.",
-
   "btn_back": "⬅️ Späť",
   "btn_cancel": "✖️ Zrušiť",
   "btn_confirm": "✅ Potvrdiť",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Štatistiky",
   "btn_settings": "⚙️ Nastavenia",
   "btn_broadcast": "📣 Hromadná správa",
-
   "choose_language": "🌐 <b>Vyberte jazyk</b>",
   "language_set": "✅ Jazyk bol zmenený",
   "banned": "⛔️ Váš prístup k tomuto botovi bol obmedzený.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Pošlite prosím číslo od 0 do 100.",
   "invalid_value": "⚠️ Táto hodnota nie je platná. Skúste to znova.",
   "text_expected": "⚠️ Pošlite prosím textovú správu.",
-
   "sales_default": "👋 Ahoj, {name}!\n\n<b>Accessly</b> premení váš kanál alebo skupinu na Telegrame na platený predplatiteľský biznis:\n\n• 🔐 Automatické schvaľovanie žiadostí o pripojenie\n• ⭐ Platby cez Telegram Stars\n• 💎 Platby v kryptomenách cez Crypto Bot\n• 🎁 Odporúčací program „Pozvi priateľov — pripoj sa zadarmo“\n• ⏳ Časovo obmedzené predplatné s automatickým odstránením a pripomienkami\n• 📊 Štatistiky, hromadné správy a výplaty v TON\n\nTento bot je dostupný len na pozvanie. Kontaktujte vlastníka a získajte prístup 👇",
   "btn_contact_owner": "💬 Kontaktovať vlastníka",
   "btn_request_access": "📝 Požiadať o prístup",
   "request_sent": "✅ Vaša žiadosť bola odoslaná. Vlastník sa vám čoskoro ozve.",
   "request_already": "⏳ Žiadosť ste už odoslali. Počkajte prosím na odpoveď vlastníka.",
   "help_guest": "ℹ️ <b>Accessly</b> je bot na predaj prístupu do kanálov a skupín na Telegrame.\n\nAk ho chcete používať, kontaktujte vlastníka a získajte prístup. Ak vás pozvali do kanála, otvorte odkaz, ktorý ste z kanála dostali.",
-
   "user_home": "👋 Ahoj, {name}!\n\nTu môžete spravovať svoje predplatné a pozývať priateľov, aby ste získali prístup zadarmo.",
   "btn_my_subs": "📋 Moje predplatné",
   "btn_invite": "🎁 Pozvať priateľov",
   "help_user": "ℹ️ <b>Ako to funguje</b>\n\n1. Pošlite do kanála žiadosť o pripojenie — bot vám napíše s možnosťami.\n2. Zaplaťte cez ⭐ Telegram Stars alebo 💎 kryptomenou, prípadne pozvite priateľov a pripojte sa zadarmo.\n3. Vaša žiadosť bude schválená automaticky hneď po zaplatení.\n\n/subscriptions — vaše predplatné a dátumy jeho vypršania\n/invite — vaše pozývacie odkazy\n/language — zmena jazyka",
-
   "subs_title": "📋 <b>Vaše predplatné</b>",
   "subs_empty": "Zatiaľ nemáte žiadne predplatné.\n\nZačnite tak, že pošlete žiadosť o pripojenie do kanála, ktorý používa tohto bota.",
   "sub_until": "aktívne do {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Udelené správcom",
   "invite_choose": "🎁 <b>Pozvať priateľov</b>\n\nVyberte kanál a získajte svoj osobný pozývací odkaz:",
   "invite_empty": "Zatiaľ pre vás nie sú dostupné žiadne kanály s programom pozvánok.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nAk sa chcete pripojiť, vyberte jednu z možností nižšie 👇",
   "offer_unavailable": "⏳ Pripojenie je dočasne nedostupné. Skúste to prosím neskôr.",
   "btn_free": "🎁 Zadarmo — pozvi priateľov: {n}",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Faktúru sa nepodarilo vytvoriť. Skúste to prosím neskôr.",
   "pay_invalid": "Táto faktúra už nie je platná. Vytvorte prosím novú.",
   "pay_success": "🎉 <b>Platba prijatá!</b>\n\n📢 {title}\n📅 Platné do: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Pripojte sa do „{title}“ zadarmo</b>\n\nPozvite priateľov (<b>{need}</b>) cez svoj osobný odkaz a získajte prístup zadarmo na <b>{days}</b>.\n\nPostup: {bar}\n\n🔗 Váš odkaz:\n<code>{link}</code>\n\nPočítajú sa len noví používatelia, ktorí otvoria bota cez váš odkaz.",
   "ref_share_text": "Pridaj sa so mnou do „{title}“ 👇",
   "ref_already_active": "✅ Už máte aktívne predplatné — nové pozvánky ho predĺžia.",
   "btn_share": "📤 Zdieľať odkaz",
   "ref_new": "👤 {name} sa pripojil(a) cez váš odkaz do „{title}“.\nPostup: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Pozvali ste dosť priateľov!</b>\n\n📢 {title}\n📅 Prístup zadarmo do: <b>{until}</b>",
-
   "access_granted": "✅ <b>Prístup udelený!</b> Teraz ste členom „{title}“.",
   "access_link": "✅ <b>Prístup udelený!</b>\n\nPoužite tento osobný jednorazový odkaz na pripojenie do „{title}“ (platí 24 hodín):",
   "access_failed": "⚠️ Platba prijatá, ale bot vás nemohol automaticky pridať do „{title}“. Kontaktujte prosím správcu kanála — vaše predplatné je uložené.",
   "btn_open_channel": "📢 Otvoriť kanál",
   "btn_join_now": "🚪 Pripojiť sa",
-
+  "link_used_by_other": "⚠️ Váš osobný odkaz do «{title}» použil niekto iný. Táto osoba bola odstránená — tu je nový odkaz len pre vás.",
   "sub_reminder": "⏰ Vaše predplatné <b>{title}</b> končí o <b>{days}</b> d. — {date}.\n\nObnovte ho teraz, aby ste neprišli o prístup.",
   "sub_expired": "⌛️ Vaše predplatné <b>{title}</b> skončilo a prístup bol uzavretý.\n\nObnoviť ho môžete kedykoľvek 👇",
-
   "owner_panel": "👑 <b>Panel vlastníka</b>\n\n👥 Používatelia: <b>{users}</b>\n🛡 Správcovia: <b>{admins}</b>\n📢 Kanály: <b>{channels}</b>\n💳 Aktívne predplatné: <b>{subs}</b>\n💸 Čakajúce výplaty: <b>{pending}</b>",
   "btn_admins": "🛡 Správcovia",
   "btn_all_channels": "📢 Všetky kanály",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Moje kanály",
   "btn_add_channel": "➕ Pridať kanál",
   "help_owner": "ℹ️ <b>Sprievodca pre vlastníka</b>\n\n• /admins — pridávajte správcov (ľudí, ktorí si kúpili prístup), nastavujte ich províziu, blokujte ich\n• /channels — všetky pripojené kanály\n• /withdrawals — schvaľujte výplaty: pošlite TON ručne a potom označte ako vyplatené\n• /settings — jazyky, provízia, kurz Stars, Crypto Bot, texty, údržba\n• /stats — štatistiky platformy\n• /broadcast — správy používateľom, správcom alebo odberateľom\n• /users — nájsť používateľa, zablokovať, urobiť správcom\n\nMôžete tiež pripojiť vlastné kanály — ich príjmy patria zo 100 % vám.",
-
   "admin_panel": "🛡 <b>Panel správcu</b>\n\n📢 Kanály: <b>{channels}</b>\n💳 Aktívni odberatelia: <b>{subs}</b>\n💰 Dostupný zostatok: <b>{balance}</b>",
   "btn_balance": "💰 Zostatok",
   "help_admin": "ℹ️ <b>Začíname</b>\n\n1. /addchannel — pridajte bota do svojho kanála ako správcu s povoleniami „Pozývať používateľov“ a „Blokovať používateľov“.\n2. Otvorte nastavenia kanála: pridajte médiá, text a tarify predplatného (Stars a/alebo USD).\n3. Zdieľajte odkaz na pripojenie z „🔗 Odkazy“. Každá žiadosť o pripojenie automaticky dostane vašu ponuku.\n4. Po zaplatení je používateľ schválený; keď predplatné skončí, je automaticky odstránený.\n\n💰 Príjmy idú na váš zostatok (po odpočítaní provízie platformy). O výplatu v TON požiadate príkazom /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Otvoriť panel",
   "you_blocked": "⛔️ Váš prístup správcu bol pozastavený. Podrobnosti vám poskytne vlastník.",
   "you_unblocked": "✅ Váš prístup správcu bol obnovený.",
-
   "my_channels": "📢 <b>Vaše kanály</b> ({n})\n\n🟢 funguje · 🔴 vyžaduje pozornosť · ⏸ pozastavené",
   "my_channels_empty": "📢 Zatiaľ ste nepripojili žiadny kanál.\n\nZačnite ťuknutím na „Pridať kanál“.",
   "add_channel_help": "➕ <b>Pripojenie kanála alebo skupiny</b>\n\n1. Ťuknite na tlačidlo nižšie a vyberte svoj kanál/skupinu.\n2. Pridajte bota ako správcu s týmito povoleniami:\n   • <b>Pozývať používateľov cez odkaz</b> (povinné)\n   • <b>Blokovať používateľov</b> (na odstraňovanie odberateľov s vypršaným predplatným)\n3. Bot všetko skontroluje a napíše vám.\n\nPrípadne sem prepošlite ľubovoľný príspevok z kanála alebo pošlite jeho @username či ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>„{title}“: povolenia bota sa zmenili</b>",
   "bot_lost_rights": "⚠️ Bot prišiel o povolenia správcu v <b>{title}</b> alebo bol odstránený. Žiadosti o pripojenie sa už nespracúvajú. Pridajte bota znova ako správcu.",
   "btn_open_settings": "⚙️ Nastavenia kanála",
-
+  "channel_share_link": "🔗 <b>Váš odkaz na pripojenie</b> (odkaz so žiadosťou o pripojenie — bot každú žiadosť vybavuje automaticky):\n<code>{link}</code>\n\n🤖 Odkaz na bota (rovno otvorí ponuku):\n<code>{botlink}</code>\n\nZdieľajte jeden z týchto odkazov a začnite získavať odberateľov.",
+  "btn_share_link": "📤 Zdieľať odkaz",
   "chk_admin": "Bot je správca a môže schvaľovať žiadosti o pripojenie",
   "chk_ban": "Bot môže odstraňovať odberateľov s vypršaným predplatným („Blokovať používateľov“)",
   "chk_plans": "Aktívne tarify: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Ku kanálu",
   "recheck_ok": "✅ Všetko je v poriadku",
   "recheck_bad": "⚠️ Bot potrebuje povolenia správcu s „Pozývať používateľov cez odkaz“.",
-
   "media_prompt": "🖼 <b>Médiá ponuky</b>\n\nAktuálne: {current}\n\nPošlite fotku, video alebo GIF. Ak pridáte popis, uloží sa ako predvolený text.",
   "media_none": "žiadne",
   "media_photo": "fotka",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Médiá uložené.",
   "media_saved_with_caption": "✅ Médiá a text uložené.",
   "btn_remove_media": "🗑 Odstrániť médiá",
-
   "caption_langs": "✏️ <b>Text ponuky — {title}</b>\n\nNastavte predvolený text a prípadne samostatné texty pre jednotlivé jazyky. Používatelia vidia text vo svojom jazyku, inak predvolený.",
   "lang_default_all": "🌍 Predvolený (všetky jazyky)",
   "caption_prompt": "✏️ <b>Text: {lang}</b>\n\nAktuálny:\n{current}\n\nPošlite nový text. Formátovanie (tučné, kurzíva, odkazy atď.) zostane zachované. Max. {limit} znakov.",
   "caption_not_set": "nenastavené — použije sa štandardný text",
   "caption_too_long": "⚠️ Príliš dlhé: {len} znakov (max. {limit}).",
   "caption_saved": "✅ Text uložený. Vyššie vidíte, ako bude vyzerať.",
-
   "plans_screen": "💳 <b>Tarify — {title}</b>\n\n{list}\n\nKaždý tarif má obdobie a ceny v ⭐ Stars a/alebo USD (platené kryptom). Tarif bez ceny pre danú metódu sa pri nej nezobrazí.",
   "plans_empty": "Zatiaľ žiadne tarify.",
   "btn_add_plan": "➕ Pridať tarif",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Pošlite nové obdobie v dňoch (0 = doživotne):",
   "plan_edit_stars": "⭐ Pošlite novú cenu v Stars (0 = neprijímať Stars):",
   "plan_edit_usd": "💵 Pošlite novú cenu v USD (0 = neprijímať krypto):",
-
   "ref_settings": "🎁 <b>Program pozvánok — {title}</b>\n\nStav: {status}\nPotrebný počet priateľov: <b>{need}</b>\nPrístup zadarmo: <b>{days}</b>\n\n👥 Pozvaní používatelia: {invited}\n🎟 Udelené prístupy zadarmo: {rewarded}",
   "btn_ref_toggle": "Program pozvánok",
   "btn_ref_need": "👥 Priatelia: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Vlastník zatiaľ nenastavil platby kryptomenami. Tlačidlo sa zobrazí, keď budú nastavené.",
   "preview_sent": "👁 Náhľad odoslaný",
   "preview_failed": "⚠️ Náhľad sa nepodarilo zobraziť: {error}",
-
   "channel_stats": "📊 <b>Štatistiky — {title}</b>\n\n💳 Aktívni odberatelia: <b>{active}</b>\n📈 Všetky predplatné: {total} (skončené: {expired})\n📥 Žiadosti o pripojenie: {requests} (čakajúce: {pending})\n🎯 Konverzia: {conv}\n🎁 Pozvaní cez odporúčania: {refs}\n\n⭐ Platby v Stars: {stars_n} ({stars_sum} ⭐)\n💎 Platby kryptom: {crypto_n} ({crypto_sum})\n\n💰 Príjmy dnes: {today}\n💰 Príjmy za 30 dní: {month}\n💰 Príjmy celkom: <b>{gross}</b>\n💵 Váš podiel: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Odberatelia — {title}</b>\n\nAktívni: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Export CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Prístup udelený používateľovi {user} do {until}.",
   "grant_link_for_admin": "Ak používateľ nespustil bota, pošlite mu tento jednorazový odkaz:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Bol vám udelený prístup do „{title}“</b> do {until}.",
-
   "links_screen": "🔗 <b>Odkazy — {title}</b>\n\n<b>Odkaz na pripojenie (žiadosti spracúva bot):</b>\n<code>{link}</code>\n\n<b>Odkaz na bota (otvorí priamo ponuku):</b>\n<code>{botlink}</code>\n\nZdieľajte ktorýkoľvek z nich. Funguje aj akýkoľvek iný odkaz kanála so „žiadosťou o pripojenie“.",
   "link_missing": "nevytvorený — skontrolujte povolenia bota",
   "btn_regenerate": "♻️ Vytvoriť nový odkaz na pripojenie",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Odpojiť <b>{title}</b>?\n\nBot opustí kanál a prestane spracúvať žiadosti o pripojenie. Súčasní členovia nebudú odstránení.",
   "btn_yes_remove": "✅ Áno, odpojiť",
   "channel_removed": "✅ Kanál bol odpojený.",
-
   "admin_stats": "📊 <b>Vaše štatistiky</b>\n\n📢 Kanály: {channels}\n💳 Aktívni odberatelia: <b>{active}</b>\n📈 Všetky predplatné: {total}\n📥 Žiadosti o pripojenie: {requests}\n🛒 Platby: {payments}\n🎁 Pripojenia cez odporúčania: {refs}\n\n💵 Vaše zárobky:\n• Dnes: {today}\n• 7 dní: {week}\n• 30 dní: {month}\n• Celkom: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Váš zostatok</b>\n\n📈 Hrubé tržby: {gross}\n🏦 Provízia platformy: {commission}%\n💵 Váš zárobok: {earned}\n⏳ Zablokované ({hold_days} d.): {hold}\n🕐 Prebiehajúce výplaty: {pending}\n✅ Vyplatené: {paid}\n\n💎 <b>K dispozícii: {available}</b>{ton}\n\n👛 TON peňaženka: {wallet}\nMinimálna výplata: {min}",
   "wallet_not_set": "nenastavená",
   "btn_withdraw": "💸 Požiadať o výplatu",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>História výplat</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Výplata #{id} dokončená</b>\n\nSuma: {amount}\nTransakcia: {tx}",
   "wd_rejected_admin": "❌ <b>Výplata #{id} zamietnutá</b>\n\nSuma: {amount}\nDôvod: {reason}\n\nSuma bola vrátená na váš zostatok.",
-
   "notify_sale": "💰 <b>Nová platba!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Váš podiel: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Predaj na platforme</b>\n\n👤 {user}\n🛡 Správca: {admin}\n📢 {title}\n💳 {amount}\n🏦 Provízia: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Prístup zadarmo za pozvánky</b>\n\n👤 {user}\n📢 {title}\n👥 Pozvaní priatelia: {n}\n📅 Do: {until}",
   "owner_access_request": "📝 <b>Žiadosť o prístup</b>\n\n👤 {user}\n🌐 {lang}\n\nTento používateľ chce používať bota.",
   "owner_unauthorized_add": "⚠️ {user} sa pokúsil(a) pridať bota do „{title}“ bez prístupu. Bot opustil chat.",
   "btn_make_admin": "🛡 Urobiť správcom",
-
   "owner_stats": "📊 <b>Štatistiky platformy</b>\n\n👥 Používatelia: <b>{users}</b> (+{today} dnes, +{week} za 7 dní)\n⛔️ Zablokovali bota: {blocked}\n🛡 Správcovia: {admins}\n📢 Kanály: {channels} (funkčné: {channels_ok})\n💳 Aktívne predplatné: <b>{subs}</b>\n📥 Žiadosti o pripojenie: {requests} (čakajúce: {pending_req})\n\n💰 Príjmy dnes: {rev_today}\n💰 Príjmy za 7 dní: {rev_week}\n💰 Príjmy za 30 dní: {rev_month}\n💰 Príjmy celkom: <b>{rev_all}</b>\n⭐ Prijaté Stars: {stars} ⭐\n💎 Prijaté krypto: {crypto}\n🏦 Zarobená provízia: <b>{commission}</b>\n\n💸 Čakajúce výplaty: {wd_pending}\n✅ Vyplatené: {wd_paid}\n📌 Dlh voči správcom: {owed}",
   "admins_screen": "🛡 <b>Správcovia</b> ({n})\n\nSprávcovia sú ľudia, ktorí si kúpili prístup: pripájajú vlastné kanály a ich príjmy (po odpočítaní provízie) idú na ich zostatok.",
   "btn_add_admin": "➕ Pridať správcu",
@@ -300,7 +280,6 @@
   "already_processed": "Táto žiadosť už bola spracovaná.",
   "wd_marked_paid": "✅ Výplata #{id} označená ako vyplatená. Správca bol upovedomený.",
   "wd_marked_rejected": "❌ Výplata #{id} zamietnutá. Správca bol upovedomený.",
-
   "find_user_prompt": "🔎 Pošlite ID používateľa alebo @username, prípadne prepošlite jeho správu.",
   "user_card": "👤 <b>Používateľ</b>\n\n{user}\nRola: {role}\nJazyk: {lang}\nPripojený: {since}\nNaposledy videný: {seen}\n\n💳 Aktívne predplatné: {subs}\n💰 Minuté: {spent}\n🎁 Pozvaní: {refs}\n🚫 Zablokovaný: {banned}\n⛔️ Zablokoval bota: {blocked}",
   "role_owner": "👑 Vlastník",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Zablokovať",
   "btn_unban": "✅ Odblokovať",
   "btn_find_another": "🔎 Nájsť ďalšieho",
-
   "settings_screen": "⚙️ <b>Nastavenia</b>\n\n🌐 Predvolený jazyk: {lang} · zapnuté: {langs}\n🏦 Provízia platformy: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minimálna výplata: {min}\n⏳ Blokovanie zárobkov: {hold} d.\n🔔 Pripomienky vypršania (dní vopred): {reminders}\n👤 Kontakt na vlastníka: {contact}\n💎 Crypto Bot: {crypto}\n📨 Upozornenia na predaje: {notify}\n🛠 Údržba: {maintenance}",
   "btn_languages": "🌐 Jazyky",
   "btn_set_commission": "🏦 Provízia",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Predajný text</b>\n\nToto uvidia cudzí ľudia (bez prístupu), keď otvoria bota. Nastavte predvolený text a prípadne verzie pre jednotlivé jazyky.",
   "sales_prompt": "📝 <b>Predajný text: {lang}</b>\n\nAktuálny:\n{current}\n\nPošlite nový text (formátovanie zostane zachované).",
   "sales_builtin": "vstavaný text",
-
   "bc_choose": "📣 <b>Hromadná správa</b>\n\nVyberte, kto dostane správu:",
   "bc_all": "👥 Všetci používatelia",
   "bc_admins": "🛡 Správcovia",

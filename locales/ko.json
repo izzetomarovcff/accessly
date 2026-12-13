@@ -15,12 +15,10 @@
   "cmd_withdraw": "출금 요청하기",
   "cmd_subscriptions": "내 구독",
   "cmd_invite": "친구 초대하고 무료로 가입하기",
-
   "dur_forever": "평생",
   "dur_days": "{n}일",
   "dur_months": "{n}개월",
   "dur_years": "{n}년",
-
   "btn_back": "⬅️ 뒤로",
   "btn_cancel": "✖️ 취소",
   "btn_confirm": "✅ 확인",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 통계",
   "btn_settings": "⚙️ 설정",
   "btn_broadcast": "📣 단체 메시지",
-
   "choose_language": "🌐 <b>언어를 선택하세요</b>",
   "language_set": "✅ 언어가 변경되었습니다",
   "banned": "⛔️ 이 봇에 대한 접근이 제한되었습니다.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ 0에서 100 사이의 숫자를 보내 주세요.",
   "invalid_value": "⚠️ 올바르지 않은 값입니다. 다시 시도해 주세요.",
   "text_expected": "⚠️ 텍스트 메시지를 보내 주세요.",
-
   "sales_default": "👋 안녕하세요, {name}님!\n\n<b>Accessly</b>는 Telegram 채널이나 그룹을 유료 구독 비즈니스로 바꿔 줍니다:\n\n• 🔐 가입 요청 자동 승인\n• ⭐ Telegram Stars 결제\n• 💎 Crypto Bot을 통한 암호화폐 결제\n• 🎁 «친구 초대 — 무료 가입» 추천 프로그램\n• ⏳ 자동 내보내기와 알림이 있는 기간제 구독\n• 📊 통계, 단체 메시지, TON 출금\n\n이 봇은 초대를 통해서만 이용할 수 있습니다. 이용 권한을 받으려면 소유자에게 문의하세요 👇",
   "btn_contact_owner": "💬 소유자에게 문의",
   "btn_request_access": "📝 이용 신청 보내기",
   "request_sent": "✅ 요청이 전송되었습니다. 곧 소유자가 연락드릴 것입니다.",
   "request_already": "⏳ 이미 요청을 보내셨습니다. 소유자의 답변을 기다려 주세요.",
   "help_guest": "ℹ️ <b>Accessly</b>는 Telegram 채널과 그룹의 이용권을 판매하는 봇입니다.\n\n사용하려면 소유자에게 문의하여 이용 권한을 받으세요. 채널에 초대받았다면 해당 채널에서 받은 링크를 여세요.",
-
   "user_home": "👋 안녕하세요, {name}님!\n\n여기에서 구독을 관리하고 친구를 초대해 무료 이용권을 받을 수 있습니다.",
   "btn_my_subs": "📋 내 구독",
   "btn_invite": "🎁 친구 초대",
   "help_user": "ℹ️ <b>이용 방법</b>\n\n1. 채널에 가입 요청을 보내세요 — 봇이 선택 가능한 옵션을 메시지로 보내 드립니다.\n2. ⭐ Telegram Stars 또는 💎 암호화폐로 결제하거나, 친구를 초대해 무료로 가입하세요.\n3. 결제 직후 요청이 자동으로 승인됩니다.\n\n/subscriptions — 내 구독과 만료일\n/invite — 내 초대 링크\n/language — 언어 변경",
-
   "subs_title": "📋 <b>내 구독</b>",
   "subs_empty": "아직 구독이 없습니다.\n\n이 봇을 사용하는 채널에 가입 요청을 보내 시작하세요.",
   "sub_until": "{date}까지 활성",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 관리자 지급",
   "invite_choose": "🎁 <b>친구 초대</b>\n\n개인 초대 링크를 받을 채널을 선택하세요:",
   "invite_empty": "아직 이용 가능한 초대 프로그램이 있는 채널이 없습니다.",
-
   "offer_default": "🔐 <b>{title}</b>\n\n가입하려면 아래 옵션 중 하나를 선택하세요 👇",
   "offer_unavailable": "⏳ 일시적으로 가입할 수 없습니다. 나중에 다시 시도해 주세요.",
   "btn_free": "🎁 무료 — 친구 {n}명 초대",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ 청구서를 생성하지 못했습니다. 나중에 다시 시도해 주세요.",
   "pay_invalid": "더 이상 유효하지 않은 청구서입니다. 새로 생성해 주세요.",
   "pay_success": "🎉 <b>결제가 완료되었습니다!</b>\n\n📢 {title}\n📅 유효 기간: <b>{until}</b>까지",
-
   "ref_screen": "🎁 <b>«{title}» 무료로 가입하기</b>\n\n개인 링크로 친구 <b>{need}</b>명을 초대하고 <b>{days}</b> 무료 이용권을 받으세요.\n\n진행 상황: {bar}\n\n🔗 내 링크:\n<code>{link}</code>\n\n내 링크로 봇을 연 신규 사용자만 집계됩니다.",
   "ref_share_text": "저와 함께 «{title}»에 가입하세요 👇",
   "ref_already_active": "✅ 이미 활성 구독이 있습니다 — 새로 초대하면 구독이 연장됩니다.",
   "btn_share": "📤 링크 공유",
   "ref_new": "👤 {name}님이 내 링크로 «{title}»에 가입했습니다.\n진행 상황: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>친구를 충분히 초대했습니다!</b>\n\n📢 {title}\n📅 무료 이용: <b>{until}</b>까지",
-
   "access_granted": "✅ <b>이용 권한이 부여되었습니다!</b> 이제 «{title}»의 멤버입니다.",
   "access_link": "✅ <b>이용 권한이 부여되었습니다!</b>\n\n이 개인용 일회성 링크로 «{title}»에 가입하세요 (24시간 동안 유효):",
   "access_failed": "⚠️ 결제는 완료되었지만 봇이 «{title}»에 자동으로 추가하지 못했습니다. 채널 관리자에게 문의하세요 — 구독은 저장되어 있습니다.",
   "btn_open_channel": "📢 채널 열기",
   "btn_join_now": "🚪 지금 가입",
-
+  "link_used_by_other": "⚠️ «{title}» 개인 링크를 다른 사람이 사용했습니다. 그 사람은 내보냈으며, 회원님만을 위한 새 링크를 보내드립니다.",
   "sub_reminder": "⏰ <b>{title}</b> 구독이 <b>{days}</b>일 후에 종료됩니다 — {date}.\n\n이용 권한을 잃지 않도록 지금 갱신하세요.",
   "sub_expired": "⌛️ <b>{title}</b> 구독이 종료되어 이용 권한이 해제되었습니다.\n\n언제든지 갱신할 수 있습니다 👇",
-
   "owner_panel": "👑 <b>소유자 패널</b>\n\n👥 사용자: <b>{users}</b>\n🛡 관리자: <b>{admins}</b>\n📢 채널: <b>{channels}</b>\n💳 활성 구독: <b>{subs}</b>\n💸 대기 중인 출금: <b>{pending}</b>",
   "btn_admins": "🛡 관리자",
   "btn_all_channels": "📢 전체 채널",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 내 채널",
   "btn_add_channel": "➕ 채널 추가",
   "help_owner": "ℹ️ <b>소유자 가이드</b>\n\n• /admins — 관리자(이용권을 구매한 사람) 추가, 수수료 설정, 정지\n• /channels — 연결된 모든 채널\n• /withdrawals — 출금 승인: TON을 직접 송금한 뒤 지급 완료로 표시\n• /settings — 언어, 수수료, Stars 환율, Crypto Bot, 텍스트, 점검 모드\n• /stats — 플랫폼 통계\n• /broadcast — 사용자, 관리자 또는 구독자에게 메시지 보내기\n• /users — 사용자 찾기, 차단, 관리자로 지정\n\n직접 채널을 연결할 수도 있습니다 — 해당 수익은 100% 소유자의 몫입니다.",
-
   "admin_panel": "🛡 <b>관리자 패널</b>\n\n📢 채널: <b>{channels}</b>\n💳 활성 구독자: <b>{subs}</b>\n💰 사용 가능 잔액: <b>{balance}</b>",
   "btn_balance": "💰 잔액",
   "help_admin": "ℹ️ <b>시작하기</b>\n\n1. /addchannel — «사용자 초대» 및 «사용자 차단» 권한을 가진 관리자로 봇을 채널에 추가하세요.\n2. 채널 설정을 열고 미디어, 텍스트, 구독 요금제(Stars 및/또는 USD)를 추가하세요.\n3. «🔗 링크»에서 봇의 가입 링크를 공유하세요. 모든 가입 요청에 자동으로 안내가 전송됩니다.\n4. 결제 후 사용자가 승인되며, 구독이 끝나면 자동으로 내보내집니다.\n\n💰 수익은 잔액에 적립됩니다(플랫폼 수수료 제외). /withdraw로 TON 출금을 요청하세요.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 패널 열기",
   "you_blocked": "⛔️ 관리자 권한이 정지되었습니다. 자세한 내용은 소유자에게 문의하세요.",
   "you_unblocked": "✅ 관리자 권한이 복구되었습니다.",
-
   "my_channels": "📢 <b>내 채널</b> ({n})\n\n🟢 정상 · 🔴 확인 필요 · ⏸ 일시 중지",
   "my_channels_empty": "📢 아직 연결된 채널이 없습니다.\n\n«채널 추가»를 눌러 시작하세요.",
   "add_channel_help": "➕ <b>채널 또는 그룹 연결</b>\n\n1. 아래 버튼을 누르고 채널/그룹을 선택하세요.\n2. 다음 권한을 가진 관리자로 봇을 추가하세요:\n   • <b>링크로 사용자 초대</b> (필수)\n   • <b>사용자 차단</b> (만료된 구독자 내보내기용)\n3. 봇이 모든 것을 확인한 뒤 메시지를 보내 드립니다.\n\n또는 채널의 게시물을 여기로 전달하거나, 채널의 @username 또는 ID를 보내세요.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: 봇 권한이 변경되었습니다</b>",
   "bot_lost_rights": "⚠️ 봇이 <b>{title}</b>에서 관리자 권한을 잃었거나 내보내졌습니다. 가입 요청이 더 이상 처리되지 않습니다. 봇을 다시 관리자로 추가하세요.",
   "btn_open_settings": "⚙️ 채널 설정",
-
+  "channel_share_link": "🔗 <b>가입 링크</b> (가입 요청 링크 — 봇이 모든 요청을 자동으로 처리합니다):\n<code>{link}</code>\n\n🤖 봇 링크 (제안을 바로 엽니다):\n<code>{botlink}</code>\n\n구독자를 모으려면 이 링크 중 하나를 공유하세요.",
+  "btn_share_link": "📤 링크 공유",
   "chk_admin": "봇이 관리자이며 가입 요청을 승인할 수 있음",
   "chk_ban": "봇이 만료된 구독자를 내보낼 수 있음 («사용자 차단»)",
   "chk_plans": "활성 요금제: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ 채널로",
   "recheck_ok": "✅ 모두 정상입니다",
   "recheck_bad": "⚠️ 봇에 «링크로 사용자 초대» 권한이 있는 관리자 권한이 필요합니다.",
-
   "media_prompt": "🖼 <b>안내 미디어</b>\n\n현재: {current}\n\n사진, 동영상 또는 GIF를 보내세요. 캡션을 추가하면 기본 텍스트로 저장됩니다.",
   "media_none": "없음",
   "media_photo": "사진",
@@ -184,14 +172,12 @@
   "media_saved": "✅ 미디어가 저장되었습니다.",
   "media_saved_with_caption": "✅ 미디어와 텍스트가 저장되었습니다.",
   "btn_remove_media": "🗑 미디어 삭제",
-
   "caption_langs": "✏️ <b>안내 텍스트 — {title}</b>\n\n기본 텍스트를 설정하고, 필요하면 언어별 텍스트도 설정하세요. 사용자에게는 해당 언어의 텍스트가, 없으면 기본 텍스트가 표시됩니다.",
   "lang_default_all": "🌍 기본값 (모든 언어)",
   "caption_prompt": "✏️ <b>텍스트: {lang}</b>\n\n현재:\n{current}\n\n새 텍스트를 보내세요. 서식(굵게, 기울임, 링크 등)은 유지됩니다. 최대 {limit}자.",
   "caption_not_set": "설정 안 됨 — 표준 텍스트 사용",
   "caption_too_long": "⚠️ 너무 깁니다: {len}자 (최대 {limit}자).",
   "caption_saved": "✅ 텍스트가 저장되었습니다. 위와 같이 표시됩니다.",
-
   "plans_screen": "💳 <b>요금제 — {title}</b>\n\n{list}\n\n각 요금제에는 기간과 ⭐ Stars 및/또는 USD(암호화폐로 결제) 가격이 있습니다. 특정 결제 수단의 가격이 없는 요금제는 해당 수단에 표시되지 않습니다.",
   "plans_empty": "아직 요금제가 없습니다.",
   "btn_add_plan": "➕ 요금제 추가",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 새 기간을 일 단위로 보내세요 (0 = 평생):",
   "plan_edit_stars": "⭐ 새 Stars 가격을 보내세요 (0 = Stars 받지 않음):",
   "plan_edit_usd": "💵 새 USD 가격을 보내세요 (0 = 암호화폐 받지 않음):",
-
   "ref_settings": "🎁 <b>초대 프로그램 — {title}</b>\n\n상태: {status}\n필요한 친구 수: <b>{need}</b>\n무료 이용: <b>{days}</b>\n\n👥 초대된 사용자: {invited}\n🎟 지급된 무료 이용권: {rewarded}",
   "btn_ref_toggle": "초대 프로그램",
   "btn_ref_need": "👥 친구: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ 소유자가 아직 암호화폐 결제를 설정하지 않았습니다. 설정되면 버튼이 표시됩니다.",
   "preview_sent": "👁 미리보기를 보냈습니다",
   "preview_failed": "⚠️ 미리보기를 표시할 수 없습니다: {error}",
-
   "channel_stats": "📊 <b>통계 — {title}</b>\n\n💳 활성 구독자: <b>{active}</b>\n📈 전체 구독: {total} (종료: {expired})\n📥 가입 요청: {requests} (대기 중: {pending})\n🎯 전환율: {conv}\n🎁 추천으로 초대: {refs}\n\n⭐ Stars 결제: {stars_n} ({stars_sum} ⭐)\n💎 암호화폐 결제: {crypto_n} ({crypto_sum})\n\n💰 오늘 매출: {today}\n💰 30일 매출: {month}\n💰 총 매출: <b>{gross}</b>\n💵 내 몫: <b>{net}</b>",
   "subscribers_screen": "👥 <b>구독자 — {title}</b>\n\n활성: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 CSV 내보내기",
@@ -228,7 +212,6 @@
   "grant_done": "✅ {user}님에게 {until}까지 이용권을 지급했습니다.",
   "grant_link_for_admin": "사용자가 봇을 시작하지 않았다면 이 일회성 링크를 보내 주세요:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>«{title}» 이용권이 지급되었습니다</b> ({until}까지).",
-
   "links_screen": "🔗 <b>링크 — {title}</b>\n\n<b>가입 링크 (요청은 봇이 처리):</b>\n<code>{link}</code>\n\n<b>봇 링크 (안내를 바로 엶):</b>\n<code>{botlink}</code>\n\n둘 중 아무거나 공유하세요. 채널의 다른 «가입 요청» 링크도 작동합니다.",
   "link_missing": "생성되지 않음 — 봇 권한을 확인하세요",
   "btn_regenerate": "♻️ 새 가입 링크 만들기",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 <b>{title}</b> 연결을 해제할까요?\n\n봇이 채널에서 나가고 가입 요청 처리를 중단합니다. 기존 멤버는 내보내지지 않습니다.",
   "btn_yes_remove": "✅ 예, 연결 해제",
   "channel_removed": "✅ 채널 연결이 해제되었습니다.",
-
   "admin_stats": "📊 <b>내 통계</b>\n\n📢 채널: {channels}\n💳 활성 구독자: <b>{active}</b>\n📈 전체 구독: {total}\n📥 가입 요청: {requests}\n🛒 결제: {payments}\n🎁 추천 가입: {refs}\n\n💵 내 수익:\n• 오늘: {today}\n• 7일: {week}\n• 30일: {month}\n• 전체: <b>{all}</b>",
-
   "balance_screen": "💰 <b>내 잔액</b>\n\n📈 총 매출: {gross}\n🏦 플랫폼 수수료: {commission}%\n💵 내 수익: {earned}\n⏳ 보류 중 ({hold_days}일): {hold}\n🕐 처리 중인 출금: {pending}\n✅ 지급 완료: {paid}\n\n💎 <b>출금 가능: {available}</b>{ton}\n\n👛 TON 지갑: {wallet}\n최소 출금액: {min}",
   "wallet_not_set": "설정 안 됨",
   "btn_withdraw": "💸 출금 요청",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>출금 내역</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>출금 #{id} 완료</b>\n\n금액: {amount}\n트랜잭션: {tx}",
   "wd_rejected_admin": "❌ <b>출금 #{id} 거절됨</b>\n\n금액: {amount}\n사유: {reason}\n\n금액이 잔액으로 반환되었습니다.",
-
   "notify_sale": "💰 <b>새 결제!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 내 몫: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>플랫폼 판매</b>\n\n👤 {user}\n🛡 관리자: {admin}\n📢 {title}\n💳 {amount}\n🏦 수수료: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>초대로 받은 무료 이용권</b>\n\n👤 {user}\n📢 {title}\n👥 초대한 친구: {n}\n📅 만료: {until}",
   "owner_access_request": "📝 <b>이용 신청</b>\n\n👤 {user}\n🌐 {lang}\n\n이 사용자가 봇 이용을 원합니다.",
   "owner_unauthorized_add": "⚠️ {user}님이 이용 권한 없이 봇을 «{title}»에 추가하려 했습니다. 봇이 채팅에서 나갔습니다.",
   "btn_make_admin": "🛡 관리자로 지정",
-
   "owner_stats": "📊 <b>플랫폼 통계</b>\n\n👥 사용자: <b>{users}</b> (오늘 +{today}, 7일간 +{week})\n⛔️ 봇 차단: {blocked}\n🛡 관리자: {admins}\n📢 채널: {channels} (정상: {channels_ok})\n💳 활성 구독: <b>{subs}</b>\n📥 가입 요청: {requests} (대기 중: {pending_req})\n\n💰 오늘 매출: {rev_today}\n💰 7일 매출: {rev_week}\n💰 30일 매출: {rev_month}\n💰 총 매출: <b>{rev_all}</b>\n⭐ 받은 Stars: {stars} ⭐\n💎 받은 암호화폐: {crypto}\n🏦 수수료 수익: <b>{commission}</b>\n\n💸 대기 중인 출금: {wd_pending}\n✅ 지급 완료: {wd_paid}\n📌 관리자 미지급액: {owed}",
   "admins_screen": "🛡 <b>관리자</b> ({n})\n\n관리자는 이용권을 구매한 사람들입니다. 자신의 채널을 연결하며, 수익(수수료 제외)은 잔액에 적립됩니다.",
   "btn_add_admin": "➕ 관리자 추가",
@@ -300,7 +280,6 @@
   "already_processed": "이미 처리된 요청입니다.",
   "wd_marked_paid": "✅ 출금 #{id}이(가) 지급 완료로 표시되었습니다. 관리자에게 알렸습니다.",
   "wd_marked_rejected": "❌ 출금 #{id}이(가) 거절되었습니다. 관리자에게 알렸습니다.",
-
   "find_user_prompt": "🔎 사용자 ID 또는 @username을 보내거나, 해당 사용자의 메시지를 전달하세요.",
   "user_card": "👤 <b>사용자</b>\n\n{user}\n역할: {role}\n언어: {lang}\n가입일: {since}\n마지막 접속: {seen}\n\n💳 활성 구독: {subs}\n💰 지출액: {spent}\n🎁 초대: {refs}\n🚫 차단됨: {banned}\n⛔️ 봇 차단: {blocked}",
   "role_owner": "👑 소유자",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 차단",
   "btn_unban": "✅ 차단 해제",
   "btn_find_another": "🔎 다른 사용자 찾기",
-
   "settings_screen": "⚙️ <b>설정</b>\n\n🌐 기본 언어: {lang} · 사용 중: {langs}\n🏦 플랫폼 수수료: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 최소 출금액: {min}\n⏳ 수익 보류: {hold}일\n🔔 만료 알림 (며칠 전): {reminders}\n👤 소유자 연락처: {contact}\n💎 Crypto Bot: {crypto}\n📨 판매 알림: {notify}\n🛠 점검 모드: {maintenance}",
   "btn_languages": "🌐 언어",
   "btn_set_commission": "🏦 수수료",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>홍보 텍스트</b>\n\n이용 권한이 없는 사람이 봇을 열면 보게 되는 텍스트입니다. 기본 텍스트를 설정하고, 필요하면 언어별 버전도 설정하세요.",
   "sales_prompt": "📝 <b>홍보 텍스트: {lang}</b>\n\n현재:\n{current}\n\n새 텍스트를 보내세요 (서식은 유지됩니다).",
   "sales_builtin": "기본 제공 텍스트",
-
   "bc_choose": "📣 <b>단체 메시지</b>\n\n메시지를 받을 대상을 선택하세요:",
   "bc_all": "👥 모든 사용자",
   "bc_admins": "🛡 관리자",

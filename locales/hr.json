@@ -15,12 +15,10 @@
   "cmd_withdraw": "Zatraži isplatu",
   "cmd_subscriptions": "Moje pretplate",
   "cmd_invite": "Pozovi prijatelje i pridruži se besplatno",
-
   "dur_forever": "Doživotno",
   "dur_days": "{n} dana",
   "dur_months": "{n} mj.",
   "dur_years": "{n} god.",
-
   "btn_back": "⬅️ Natrag",
   "btn_cancel": "✖️ Odustani",
   "btn_confirm": "✅ Potvrdi",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistika",
   "btn_settings": "⚙️ Postavke",
   "btn_broadcast": "📣 Masovna poruka",
-
   "choose_language": "🌐 <b>Odaberite jezik</b>",
   "language_set": "✅ Jezik je promijenjen",
   "banned": "⛔️ Vaš pristup ovom botu je ograničen.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Pošaljite broj od 0 do 100.",
   "invalid_value": "⚠️ Ova vrijednost nije valjana. Pokušajte ponovno.",
   "text_expected": "⚠️ Pošaljite tekstnu poruku.",
-
   "sales_default": "👋 Bok, {name}!\n\n<b>Accessly</b> pretvara vaš Telegram kanal ili grupu u posao s plaćenim pretplatama:\n\n• 🔐 Automatsko odobravanje zahtjeva za pridruživanje\n• ⭐ Plaćanje putem Telegram Stars\n• 💎 Plaćanje kriptovalutama putem Crypto Bota\n• 🎁 Program preporuka „Pozovi prijatelje — pridruži se besplatno“\n• ⏳ Vremenski ograničene pretplate s automatskim uklanjanjem i podsjetnicima\n• 📊 Statistika, masovne poruke i isplate u TON-u\n\nOvaj bot dostupan je samo uz pozivnicu. Obratite se vlasniku za pristup 👇",
   "btn_contact_owner": "💬 Kontaktiraj vlasnika",
   "btn_request_access": "📝 Zatraži pristup",
   "request_sent": "✅ Vaš zahtjev je poslan. Vlasnik će vam se uskoro javiti.",
   "request_already": "⏳ Već ste poslali zahtjev. Pričekajte odgovor vlasnika.",
   "help_guest": "ℹ️ <b>Accessly</b> je bot za prodaju pristupa Telegram kanalima i grupama.\n\nZa korištenje se obratite vlasniku i dobijte pristup. Ako ste pozvani u kanal, otvorite poveznicu koju ste dobili od kanala.",
-
   "user_home": "👋 Bok, {name}!\n\nOvdje možete upravljati svojim pretplatama i pozivati prijatelje za besplatan pristup.",
   "btn_my_subs": "📋 Moje pretplate",
   "btn_invite": "🎁 Pozovi prijatelje",
   "help_user": "ℹ️ <b>Kako funkcionira</b>\n\n1. Pošaljite zahtjev za pridruživanje kanalu — bot će vam poslati poruku s opcijama.\n2. Platite ⭐ Telegram Stars ili 💎 kriptovalutom, ili pozovite prijatelje i pridružite se besplatno.\n3. Vaš zahtjev bit će automatski odobren odmah nakon plaćanja.\n\n/subscriptions — vaše pretplate i datumi isteka\n/invite — vaše poveznice za poziv\n/language — promjena jezika",
-
   "subs_title": "📋 <b>Vaše pretplate</b>",
   "subs_empty": "Još nemate nijednu pretplatu.\n\nZa početak pošaljite zahtjev za pridruživanje kanalu koji koristi ovog bota.",
   "sub_until": "aktivna do {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Dodijelio administrator",
   "invite_choose": "🎁 <b>Pozovi prijatelje</b>\n\nOdaberite kanal kako biste dobili svoju osobnu poveznicu za poziv:",
   "invite_empty": "Još nema dostupnih kanala s programom poziva za vas.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nZa pridruživanje odaberite jednu od opcija u nastavku 👇",
   "offer_unavailable": "⏳ Pridruživanje je privremeno nedostupno. Pokušajte ponovno kasnije.",
   "btn_free": "🎁 Besplatno — pozovi prijatelje: {n}",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Račun nije moguće izraditi. Pokušajte ponovno kasnije.",
   "pay_invalid": "Ovaj račun više nije valjan. Izradite novi.",
   "pay_success": "🎉 <b>Uplata primljena!</b>\n\n📢 {title}\n📅 Vrijedi do: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Pridružite se „{title}“ besplatno</b>\n\nPozovite prijatelje (<b>{need}</b>) putem svoje osobne poveznice i dobijte <b>{days}</b> besplatnog pristupa.\n\nNapredak: {bar}\n\n🔗 Vaša poveznica:\n<code>{link}</code>\n\nBroje se samo novi korisnici koji otvore bota putem vaše poveznice.",
   "ref_share_text": "Pridruži se sa mnom „{title}“ 👇",
   "ref_already_active": "✅ Već imate aktivnu pretplatu — novi pozivi će je produljiti.",
   "btn_share": "📤 Podijeli poveznicu",
   "ref_new": "👤 {name} se pridružio/la putem vaše poveznice za „{title}“.\nNapredak: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Pozvali ste dovoljno prijatelja!</b>\n\n📢 {title}\n📅 Besplatan pristup do: <b>{until}</b>",
-
   "access_granted": "✅ <b>Pristup odobren!</b> Sada ste član „{title}“.",
   "access_link": "✅ <b>Pristup odobren!</b>\n\nUpotrijebite ovu osobnu jednokratnu poveznicu za pridruživanje „{title}“ (vrijedi 24 sata):",
   "access_failed": "⚠️ Uplata je primljena, ali vas bot nije mogao automatski dodati u „{title}“. Obratite se administratoru kanala — vaša pretplata je spremljena.",
   "btn_open_channel": "📢 Otvori kanal",
   "btn_join_now": "🚪 Pridruži se",
-
+  "link_used_by_other": "⚠️ Netko drugi je iskoristio vašu osobnu poveznicu za «{title}». Ta osoba je uklonjena — evo nove poveznice samo za vas.",
   "sub_reminder": "⏰ Vaša pretplata na <b>{title}</b> istječe za <b>{days}</b> dan(a) — {date}.\n\nObnovite je sada kako ne biste izgubili pristup.",
   "sub_expired": "⌛️ Vaša pretplata na <b>{title}</b> je istekla i pristup je zatvoren.\n\nMožete je obnoviti u bilo kojem trenutku 👇",
-
   "owner_panel": "👑 <b>Ploča vlasnika</b>\n\n👥 Korisnici: <b>{users}</b>\n🛡 Administratori: <b>{admins}</b>\n📢 Kanali: <b>{channels}</b>\n💳 Aktivne pretplate: <b>{subs}</b>\n💸 Isplate na čekanju: <b>{pending}</b>",
   "btn_admins": "🛡 Administratori",
   "btn_all_channels": "📢 Svi kanali",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Moji kanali",
   "btn_add_channel": "➕ Dodaj kanal",
   "help_owner": "ℹ️ <b>Vodič za vlasnika</b>\n\n• /admins — dodajte administratore (osobe koje su kupile pristup), postavite im proviziju, blokirajte ih\n• /channels — svi povezani kanali\n• /withdrawals — odobravajte isplate: ručno pošaljite TON, zatim označite kao isplaćeno\n• /settings — jezici, provizija, tečaj Stars, Crypto Bot, tekstovi, održavanje\n• /stats — statistika platforme\n• /broadcast — poruke korisnicima, administratorima ili pretplatnicima\n• /users — pronađite korisnika, zabranite, postavite za administratora\n\nMožete povezati i vlastite kanale — 100% njihova prihoda pripada vama.",
-
   "admin_panel": "🛡 <b>Administratorska ploča</b>\n\n📢 Kanali: <b>{channels}</b>\n💳 Aktivni pretplatnici: <b>{subs}</b>\n💰 Dostupno stanje: <b>{balance}</b>",
   "btn_balance": "💰 Stanje",
   "help_admin": "ℹ️ <b>Prvi koraci</b>\n\n1. /addchannel — dodajte bota u svoj kanal kao administratora s pravima „Pozivanje korisnika“ i „Zabrana korisnika“.\n2. Otvorite postavke kanala: dodajte medije, tekst i planove pretplate (Stars i/ili USD).\n3. Podijelite poveznicu za pridruživanje iz „🔗 Poveznice“. Svaki zahtjev za pridruživanje automatski dobiva vašu ponudu.\n4. Nakon plaćanja korisnik se odobrava; kad pretplata istekne, automatski se uklanja.\n\n💰 Prihod ide na vaše stanje (umanjen za proviziju platforme). Isplatu u TON-u zatražite naredbom /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Otvori ploču",
   "you_blocked": "⛔️ Vaš administratorski pristup je suspendiran. Za detalje se obratite vlasniku.",
   "you_unblocked": "✅ Vaš administratorski pristup je vraćen.",
-
   "my_channels": "📢 <b>Vaši kanali</b> ({n})\n\n🟢 radi · 🔴 zahtijeva pažnju · ⏸ pauzirano",
   "my_channels_empty": "📢 Još niste povezali nijedan kanal.\n\nZa početak dodirnite „Dodaj kanal“.",
   "add_channel_help": "➕ <b>Povezivanje kanala ili grupe</b>\n\n1. Dodirnite gumb u nastavku i odaberite svoj kanal/grupu.\n2. Dodajte bota kao administratora s ovim pravima:\n   • <b>Pozivanje korisnika putem poveznice</b> (obavezno)\n   • <b>Zabrana korisnika</b> (za uklanjanje pretplatnika kojima je istekla pretplata)\n3. Bot će sve provjeriti i javiti vam se.\n\nUmjesto toga možete ovamo proslijediti bilo koju objavu iz kanala ili poslati njegov @username ili ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>„{title}“: prava bota su promijenjena</b>",
   "bot_lost_rights": "⚠️ Bot je izgubio administratorska prava u <b>{title}</b> ili je uklonjen. Zahtjevi za pridruživanje više se ne obrađuju. Ponovno dodajte bota kao administratora.",
   "btn_open_settings": "⚙️ Postavke kanala",
-
+  "channel_share_link": "🔗 <b>Vaša poveznica za pridruživanje</b> (poveznica sa zahtjevom za pridruživanje — bot automatski obrađuje svaki zahtjev):\n<code>{link}</code>\n\n🤖 Poveznica bota (izravno otvara ponudu):\n<code>{botlink}</code>\n\nPodijelite jednu od ovih poveznica kako biste počeli dobivati pretplatnike.",
+  "btn_share_link": "📤 Podijeli poveznicu",
   "chk_admin": "Bot je administrator i može odobravati zahtjeve za pridruživanje",
   "chk_ban": "Bot može uklanjati pretplatnike kojima je istekla pretplata („Zabrana korisnika“)",
   "chk_plans": "Aktivni planovi: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Na kanal",
   "recheck_ok": "✅ Sve je u redu",
   "recheck_bad": "⚠️ Bot treba administratorska prava s opcijom „Pozivanje korisnika putem poveznice“.",
-
   "media_prompt": "🖼 <b>Mediji ponude</b>\n\nTrenutačno: {current}\n\nPošaljite fotografiju, videozapis ili GIF. Ako dodate opis, spremit će se kao zadani tekst.",
   "media_none": "nema",
   "media_photo": "fotografija",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Mediji spremljeni.",
   "media_saved_with_caption": "✅ Mediji i tekst spremljeni.",
   "btn_remove_media": "🗑 Ukloni medije",
-
   "caption_langs": "✏️ <b>Tekst ponude — {title}</b>\n\nPostavite zadani tekst i, po želji, zasebne tekstove za svaki jezik. Korisnici vide tekst na svom jeziku, a inače zadani.",
   "lang_default_all": "🌍 Zadano (svi jezici)",
   "caption_prompt": "✏️ <b>Tekst: {lang}</b>\n\nTrenutačni:\n{current}\n\nPošaljite novi tekst. Oblikovanje (podebljano, kurziv, poveznice itd.) se zadržava. Najviše {limit} znakova.",
   "caption_not_set": "nije postavljeno — koristi se standardni tekst",
   "caption_too_long": "⚠️ Predugo: {len} znakova (najviše {limit}).",
   "caption_saved": "✅ Tekst spremljen. Iznad je prikazano kako će izgledati.",
-
   "plans_screen": "💳 <b>Planovi — {title}</b>\n\n{list}\n\nSvaki plan ima razdoblje i cijene u ⭐ Stars i/ili USD (plaća se kriptom). Plan bez cijene za neku metodu neće se prikazati za nju.",
   "plans_empty": "Još nema planova.",
   "btn_add_plan": "➕ Dodaj plan",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Pošaljite novo razdoblje u danima (0 = doživotno):",
   "plan_edit_stars": "⭐ Pošaljite novu cijenu u Stars (0 = ne primaj Stars):",
   "plan_edit_usd": "💵 Pošaljite novu cijenu u USD (0 = ne primaj kripto):",
-
   "ref_settings": "🎁 <b>Program poziva — {title}</b>\n\nStatus: {status}\nPotrebno prijatelja: <b>{need}</b>\nBesplatan pristup: <b>{days}</b>\n\n👥 Pozvani korisnici: {invited}\n🎟 Dodijeljeni besplatni pristupi: {rewarded}",
   "btn_ref_toggle": "Program poziva",
   "btn_ref_need": "👥 Prijatelji: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Vlasnik još nije postavio plaćanja kriptovalutama. Gumb će se pojaviti kad budu postavljena.",
   "preview_sent": "👁 Pregled poslan",
   "preview_failed": "⚠️ Pregled nije moguće prikazati: {error}",
-
   "channel_stats": "📊 <b>Statistika — {title}</b>\n\n💳 Aktivni pretplatnici: <b>{active}</b>\n📈 Sve pretplate: {total} (istekle: {expired})\n📥 Zahtjevi za pridruživanje: {requests} (na čekanju: {pending})\n🎯 Konverzija: {conv}\n🎁 Pozvani preporukama: {refs}\n\n⭐ Plaćanja u Stars: {stars_n} ({stars_sum} ⭐)\n💎 Plaćanja kriptom: {crypto_n} ({crypto_sum})\n\n💰 Prihod danas: {today}\n💰 Prihod 30 dana: {month}\n💰 Ukupni prihod: <b>{gross}</b>\n💵 Vaš udio: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Pretplatnici — {title}</b>\n\nAktivni: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Izvezi CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Pristup dodijeljen korisniku {user} do {until}.",
   "grant_link_for_admin": "Ako korisnik nije pokrenuo bota, pošaljite mu ovu jednokratnu poveznicu:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Dodijeljen vam je pristup „{title}“</b> do {until}.",
-
   "links_screen": "🔗 <b>Poveznice — {title}</b>\n\n<b>Poveznica za pridruživanje (zahtjeve obrađuje bot):</b>\n<code>{link}</code>\n\n<b>Poveznica na bota (izravno otvara ponudu):</b>\n<code>{botlink}</code>\n\nPodijelite bilo koju od njih. Radi i svaka druga poveznica kanala sa „zahtjevom za pridruživanje“.",
   "link_missing": "nije izrađena — provjerite prava bota",
   "btn_regenerate": "♻️ Izradi novu poveznicu za pridruživanje",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Odspojiti <b>{title}</b>?\n\nBot će napustiti kanal i prestati obrađivati zahtjeve za pridruživanje. Postojeći članovi neće biti uklonjeni.",
   "btn_yes_remove": "✅ Da, odspoji",
   "channel_removed": "✅ Kanal je odspojen.",
-
   "admin_stats": "📊 <b>Vaša statistika</b>\n\n📢 Kanali: {channels}\n💳 Aktivni pretplatnici: <b>{active}</b>\n📈 Sve pretplate: {total}\n📥 Zahtjevi za pridruživanje: {requests}\n🛒 Plaćanja: {payments}\n🎁 Pridruživanja preko preporuka: {refs}\n\n💵 Vaša zarada:\n• Danas: {today}\n• 7 dana: {week}\n• 30 dana: {month}\n• Ukupno: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Vaše stanje</b>\n\n📈 Bruto prodaja: {gross}\n🏦 Provizija platforme: {commission}%\n💵 Vaša zarada: {earned}\n⏳ Zadržano ({hold_days} d.): {hold}\n🕐 Isplate u tijeku: {pending}\n✅ Isplaćeno: {paid}\n\n💎 <b>Dostupno: {available}</b>{ton}\n\n👛 TON novčanik: {wallet}\nMinimalna isplata: {min}",
   "wallet_not_set": "nije postavljen",
   "btn_withdraw": "💸 Zatraži isplatu",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Povijest isplata</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Isplata #{id} izvršena</b>\n\nIznos: {amount}\nTransakcija: {tx}",
   "wd_rejected_admin": "❌ <b>Isplata #{id} odbijena</b>\n\nIznos: {amount}\nRazlog: {reason}\n\nIznos je vraćen na vaše stanje.",
-
   "notify_sale": "💰 <b>Nova uplata!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Vaš udio: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Prodaja na platformi</b>\n\n👤 {user}\n🛡 Administrator: {admin}\n📢 {title}\n💳 {amount}\n🏦 Provizija: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Besplatan pristup putem pozivnica</b>\n\n👤 {user}\n📢 {title}\n👥 Pozvani prijatelji: {n}\n📅 Do: {until}",
   "owner_access_request": "📝 <b>Zahtjev za pristup</b>\n\n👤 {user}\n🌐 {lang}\n\nOvaj korisnik želi koristiti bota.",
   "owner_unauthorized_add": "⚠️ {user} je pokušao/la dodati bota u „{title}“ bez pristupa. Bot je napustio chat.",
   "btn_make_admin": "🛡 Postavi za administratora",
-
   "owner_stats": "📊 <b>Statistika platforme</b>\n\n👥 Korisnici: <b>{users}</b> (+{today} danas, +{week} u 7 dana)\n⛔️ Blokirali bota: {blocked}\n🛡 Administratori: {admins}\n📢 Kanali: {channels} (rade: {channels_ok})\n💳 Aktivne pretplate: <b>{subs}</b>\n📥 Zahtjevi za pridruživanje: {requests} (na čekanju: {pending_req})\n\n💰 Prihod danas: {rev_today}\n💰 Prihod 7 dana: {rev_week}\n💰 Prihod 30 dana: {rev_month}\n💰 Ukupni prihod: <b>{rev_all}</b>\n⭐ Primljeno Stars: {stars} ⭐\n💎 Primljeno kripto: {crypto}\n🏦 Zarađena provizija: <b>{commission}</b>\n\n💸 Isplate na čekanju: {wd_pending}\n✅ Isplaćeno: {wd_paid}\n📌 Dugovanje administratorima: {owed}",
   "admins_screen": "🛡 <b>Administratori</b> ({n})\n\nAdministratori su osobe koje su kupile pristup: povezuju vlastite kanale, a njihov prihod (umanjen za proviziju) ide na njihovo stanje.",
   "btn_add_admin": "➕ Dodaj administratora",
@@ -300,7 +280,6 @@
   "already_processed": "Ovaj zahtjev je već obrađen.",
   "wd_marked_paid": "✅ Isplata #{id} označena kao isplaćena. Administrator je obaviješten.",
   "wd_marked_rejected": "❌ Isplata #{id} odbijena. Administrator je obaviješten.",
-
   "find_user_prompt": "🔎 Pošaljite ID korisnika ili @username, ili proslijedite njegovu poruku.",
   "user_card": "👤 <b>Korisnik</b>\n\n{user}\nUloga: {role}\nJezik: {lang}\nPridružio se: {since}\nZadnje viđen: {seen}\n\n💳 Aktivne pretplate: {subs}\n💰 Potrošeno: {spent}\n🎁 Pozvano: {refs}\n🚫 Zabranjen: {banned}\n⛔️ Blokirao bota: {blocked}",
   "role_owner": "👑 Vlasnik",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Zabrani",
   "btn_unban": "✅ Ukloni zabranu",
   "btn_find_another": "🔎 Pronađi drugog",
-
   "settings_screen": "⚙️ <b>Postavke</b>\n\n🌐 Zadani jezik: {lang} · uključeni: {langs}\n🏦 Provizija platforme: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minimalna isplata: {min}\n⏳ Zadržavanje zarade: {hold} d.\n🔔 Podsjetnici o isteku (dana prije): {reminders}\n👤 Kontakt vlasnika: {contact}\n💎 Crypto Bot: {crypto}\n📨 Obavijesti o prodaji: {notify}\n🛠 Održavanje: {maintenance}",
   "btn_languages": "🌐 Jezici",
   "btn_set_commission": "🏦 Provizija",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Prodajni tekst</b>\n\nOvo vide neznanci (osobe bez pristupa) kad otvore bota. Postavite zadani tekst i, po želji, verzije za pojedine jezike.",
   "sales_prompt": "📝 <b>Prodajni tekst: {lang}</b>\n\nTrenutačni:\n{current}\n\nPošaljite novi tekst (oblikovanje se zadržava).",
   "sales_builtin": "ugrađeni tekst",
-
   "bc_choose": "📣 <b>Masovna poruka</b>\n\nOdaberite tko će primiti poruku:",
   "bc_all": "👥 Svi korisnici",
   "bc_admins": "🛡 Administratori",

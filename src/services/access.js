@@ -1,5 +1,5 @@
 // Letting a user into a channel: approve their pending join request, or hand out a one-time invite link.
-const { get, run } = require('../db');
+const { get, all, run } = require('../db');
 const { now, DAY, esc } = require('../utils');
 const { t } = require('../i18n');
 const { url, kb, show, safeSend } = require('../ui');
@@ -32,11 +32,17 @@ async function grant(telegram, userId, ch) {
   try {
     // The user may be banned from an earlier expiry: lift it so the link works.
     await telegram.unbanChatMember(ch.chat_id, userId, { only_if_banned: true }).catch(() => {});
+    // Only one personal link per user and channel is valid at a time.
+    for (const old of all(`SELECT link FROM invite_links WHERE channel_id = ? AND user_id = ? AND status = 'active'`, ch.id, userId)) {
+      await telegram.revokeChatInviteLink(ch.chat_id, old.link).catch(() => {});
+    }
+    run(`UPDATE invite_links SET status = 'revoked' WHERE channel_id = ? AND user_id = ? AND status = 'active'`, ch.id, userId);
     const link = await telegram.createChatInviteLink(ch.chat_id, {
       name: `u${userId}`.slice(0, 32),
       member_limit: 1,
       expire_date: now() + DAY,
     });
+    run('INSERT OR REPLACE INTO invite_links(link, channel_id, user_id, created_at) VALUES(?, ?, ?, ?)', link.invite_link, ch.id, userId, now());
     return { status: 'link', link: link.invite_link };
   } catch {
     return { status: 'failed' };

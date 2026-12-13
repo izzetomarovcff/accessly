@@ -5,10 +5,11 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
 ## Nə edir
 
 - **Qoşulma istəkləri:** istifadəçi kanala qoşulma istəyi göndərən kimi bot ona media, mətn və düymələr olan bir təklif göndərir:
-  - 🎁 **Pulsuz:** N dost dəvət et və qoşul (say və müddət ayarlanır)
+  - 🎁 **Pulsuz:** N dost dəvət et və qoşul (say və müddət ayarlanır; dəvət sayı tamamlananda admin də xəbər alır)
   - ⭐ **Telegram Stars** (XTR) ilə ödəniş
   - 💎 **Crypto Bot** (Crypto Pay: USDT, TON, BTC və s.) ilə ödəniş
-- Ödənişdən sonra istək **avtomatik təsdiqlənir**. İstək artıq yoxdursa, istifadəçiyə birdəfəlik dəvət linki verilir.
+- Kanal qoşulan kimi adminə kanalın **«qoşulma sorğusu» tipli linki** və "Paylaş" düyməsi göndərilir.
+- Ödənişdən və ya dəvət sayı tamamlandıqdan sonra istək **avtomatik təsdiqlənir**. İstək yoxdursa, istifadəçiyə **yalnız onun üçün birdəfəlik link** verilir (24 saat etibarlı). Link başqası tərəfindən istifadə olunsa, həmin şəxs kanaldan çıxarılır və əsl istifadəçiyə yeni link göndərilir.
 - **Müddətli abunəlik:** bitməsinə bir neçə gün qalmış xatırlatma göndərilir. Müddət bitəndə istifadəçi kanaldan çıxarılır və ona "Yenilə" düyməsi göndərilir.
 - **Çox adminli sistem:**
   - Owner (super admin) bot almış adamları admin edir.

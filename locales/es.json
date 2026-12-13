@@ -15,12 +15,10 @@
   "cmd_withdraw": "Solicitar un pago",
   "cmd_subscriptions": "Mis suscripciones",
   "cmd_invite": "Invita amigos y únete gratis",
-
   "dur_forever": "De por vida",
   "dur_days": "{n} días",
   "dur_months": "{n} mes(es)",
   "dur_years": "{n} año(s)",
-
   "btn_back": "⬅️ Atrás",
   "btn_cancel": "✖️ Cancelar",
   "btn_confirm": "✅ Confirmar",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Estadísticas",
   "btn_settings": "⚙️ Ajustes",
   "btn_broadcast": "📣 Difusión",
-
   "choose_language": "🌐 <b>Elige tu idioma</b>",
   "language_set": "✅ Idioma cambiado",
   "banned": "⛔️ Tu acceso a este bot ha sido restringido.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Envía un número del 0 al 100.",
   "invalid_value": "⚠️ Este valor no es válido. Inténtalo de nuevo.",
   "text_expected": "⚠️ Envía un mensaje de texto.",
-
   "sales_default": "👋 ¡Hola, {name}!\n\n<b>Accessly</b> convierte tu canal o grupo de Telegram en un negocio de suscripciones de pago:\n\n• 🔐 Aprobación automática de solicitudes para unirse\n• ⭐ Pagos con Telegram Stars\n• 💎 Pagos en cripto a través de Crypto Bot\n• 🎁 Programa de referidos «Invita amigos y únete gratis»\n• ⏳ Suscripciones temporales con expulsión automática y recordatorios\n• 📊 Estadísticas, mensajes masivos y pagos en TON\n\nEste bot solo está disponible por invitación. Contacta con el propietario para obtener acceso 👇",
   "btn_contact_owner": "💬 Contactar al propietario",
   "btn_request_access": "📝 Solicitar acceso",
   "request_sent": "✅ Tu solicitud ha sido enviada. El propietario se pondrá en contacto contigo pronto.",
   "request_already": "⏳ Ya enviaste una solicitud. Espera la respuesta del propietario.",
   "help_guest": "ℹ️ <b>Accessly</b> es un bot para vender acceso a canales y grupos de Telegram.\n\nPara usarlo, contacta con el propietario y obtén acceso. Si te invitaron a un canal, abre el enlace que recibiste del canal.",
-
   "user_home": "👋 ¡Hola, {name}!\n\nAquí puedes gestionar tus suscripciones e invitar amigos para obtener acceso gratis.",
   "btn_my_subs": "📋 Mis suscripciones",
   "btn_invite": "🎁 Invitar amigos",
   "help_user": "ℹ️ <b>Cómo funciona</b>\n\n1. Envía una solicitud para unirte a un canal: el bot te escribirá con las opciones.\n2. Paga con ⭐ Telegram Stars o 💎 cripto, o invita amigos para unirte gratis.\n3. Tu solicitud se aprueba automáticamente justo después del pago.\n\n/subscriptions — tus suscripciones y sus fechas de vencimiento\n/invite — tus enlaces de invitación\n/language — cambiar idioma",
-
   "subs_title": "📋 <b>Tus suscripciones</b>",
   "subs_empty": "Aún no tienes suscripciones.\n\nEnvía una solicitud para unirte a un canal que use este bot para empezar.",
   "sub_until": "activa hasta el {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Otorgado por un admin",
   "invite_choose": "🎁 <b>Invita amigos</b>\n\nElige un canal para obtener tu enlace de invitación personal:",
   "invite_empty": "Todavía no hay canales con programa de invitaciones disponibles para ti.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nPara unirte, elige una de las opciones de abajo 👇",
   "offer_unavailable": "⏳ Unirse no está disponible temporalmente. Inténtalo más tarde.",
   "btn_free": "🎁 Gratis: invita a {n} amigos",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ No se pudo crear la factura. Inténtalo más tarde.",
   "pay_invalid": "Esta factura ya no es válida. Crea una nueva.",
   "pay_success": "🎉 <b>¡Pago recibido!</b>\n\n📢 {title}\n📅 Válida hasta: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Únete a «{title}» gratis</b>\n\nInvita a <b>{need}</b> amigos con tu enlace personal y obtén <b>{days}</b> de acceso gratis.\n\nProgreso: {bar}\n\n🔗 Tu enlace:\n<code>{link}</code>\n\nSolo cuentan los usuarios nuevos que abran el bot mediante tu enlace.",
   "ref_share_text": "Únete a «{title}» conmigo 👇",
   "ref_already_active": "✅ Ya tienes una suscripción activa: las nuevas invitaciones la ampliarán.",
   "btn_share": "📤 Compartir enlace",
   "ref_new": "👤 {name} se unió a «{title}» mediante tu enlace.\nProgreso: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>¡Has invitado suficientes amigos!</b>\n\n📢 {title}\n📅 Acceso gratis hasta: <b>{until}</b>",
-
   "access_granted": "✅ <b>¡Acceso concedido!</b> Ahora eres miembro de «{title}».",
   "access_link": "✅ <b>¡Acceso concedido!</b>\n\nUsa este enlace personal de un solo uso para unirte a «{title}» (válido durante 24 horas):",
   "access_failed": "⚠️ Pago recibido, pero el bot no pudo añadirte a «{title}» automáticamente. Contacta con el admin del canal: tu suscripción está guardada.",
   "btn_open_channel": "📢 Abrir el canal",
   "btn_join_now": "🚪 Unirse ahora",
-
+  "link_used_by_other": "⚠️ Otra persona usó tu enlace personal a «{title}». Esa persona fue eliminada — aquí tienes un enlace nuevo solo para ti.",
   "sub_reminder": "⏰ Tu suscripción a <b>{title}</b> termina en <b>{days}</b> día(s), el {date}.\n\nRenuévala ahora para no perder el acceso.",
   "sub_expired": "⌛️ Tu suscripción a <b>{title}</b> ha terminado y el acceso se ha cerrado.\n\nPuedes renovarla en cualquier momento 👇",
-
   "owner_panel": "👑 <b>Panel del propietario</b>\n\n👥 Usuarios: <b>{users}</b>\n🛡 Admins: <b>{admins}</b>\n📢 Canales: <b>{channels}</b>\n💳 Suscripciones activas: <b>{subs}</b>\n💸 Pagos pendientes: <b>{pending}</b>",
   "btn_admins": "🛡 Admins",
   "btn_all_channels": "📢 Todos los canales",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Mis canales",
   "btn_add_channel": "➕ Añadir canal",
   "help_owner": "ℹ️ <b>Guía del propietario</b>\n\n• /admins — añadir admins (personas que compraron acceso), fijar su comisión, bloquearlos\n• /channels — todos los canales conectados\n• /withdrawals — aprobar pagos: envía TON manualmente y luego márcalo como pagado\n• /settings — idiomas, comisión, tasa de Stars, Crypto Bot, textos, mantenimiento\n• /stats — estadísticas de la plataforma\n• /broadcast — escribir a usuarios, admins o suscriptores\n• /users — buscar un usuario, banear, hacer admin\n\nTambién puedes conectar tus propios canales: sus ingresos son 100 % tuyos.",
-
   "admin_panel": "🛡 <b>Panel de admin</b>\n\n📢 Canales: <b>{channels}</b>\n💳 Suscriptores activos: <b>{subs}</b>\n💰 Saldo disponible: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Primeros pasos</b>\n\n1. /addchannel — añade el bot a tu canal como admin con los permisos «Invitar usuarios» y «Banear usuarios».\n2. Abre los ajustes del canal: añade multimedia, un texto y planes de suscripción (Stars y/o USD).\n3. Comparte el enlace de unión del bot desde «🔗 Enlaces». Cada solicitud para unirse recibe tu oferta automáticamente.\n4. Tras el pago, el usuario es aprobado; cuando termina la suscripción, se le expulsa automáticamente.\n\n💰 Los ingresos van a tu saldo (menos la comisión de la plataforma). Solicita un pago en TON con /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Abrir panel",
   "you_blocked": "⛔️ Tu acceso de admin ha sido suspendido. Contacta con el propietario para más detalles.",
   "you_unblocked": "✅ Tu acceso de admin ha sido restablecido.",
-
   "my_channels": "📢 <b>Tus canales</b> ({n})\n\n🟢 funcionando · 🔴 requiere atención · ⏸ en pausa",
   "my_channels_empty": "📢 Aún no has conectado ningún canal.\n\nToca «Añadir canal» para empezar.",
   "add_channel_help": "➕ <b>Conectar un canal o grupo</b>\n\n1. Toca un botón de abajo y elige tu canal/grupo.\n2. Añade el bot como admin con estos permisos:\n   • <b>Invitar usuarios mediante enlace</b> (obligatorio)\n   • <b>Banear usuarios</b> (para expulsar suscriptores vencidos)\n3. El bot lo comprobará todo y te escribirá.\n\nTambién puedes reenviar aquí cualquier publicación del canal o enviar su @username o ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: los permisos del bot han cambiado</b>",
   "bot_lost_rights": "⚠️ El bot perdió los permisos de admin en <b>{title}</b> o fue eliminado. Las solicitudes para unirse ya no se procesan. Vuelve a añadir el bot como admin.",
   "btn_open_settings": "⚙️ Ajustes del canal",
-
+  "channel_share_link": "🔗 <b>Tu enlace para unirse</b> (un enlace con solicitud para unirse — el bot gestiona cada solicitud automáticamente):\n<code>{link}</code>\n\n🤖 Enlace del bot (abre tu oferta directamente):\n<code>{botlink}</code>\n\nComparte uno de estos enlaces para empezar a conseguir suscriptores.",
+  "btn_share_link": "📤 Compartir enlace",
   "chk_admin": "El bot es admin y puede aprobar solicitudes para unirse",
   "chk_ban": "El bot puede expulsar suscriptores vencidos («Banear usuarios»)",
   "chk_plans": "Planes activos: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Al canal",
   "recheck_ok": "✅ Todo está bien",
   "recheck_bad": "⚠️ El bot necesita permisos de admin con «Invitar usuarios mediante enlace».",
-
   "media_prompt": "🖼 <b>Multimedia de la oferta</b>\n\nActual: {current}\n\nEnvía una foto, un vídeo o un GIF. Si añades un pie de foto, se guardará como texto predeterminado.",
   "media_none": "ninguno",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Multimedia guardado.",
   "media_saved_with_caption": "✅ Multimedia y texto guardados.",
   "btn_remove_media": "🗑 Quitar multimedia",
-
   "caption_langs": "✏️ <b>Texto de la oferta — {title}</b>\n\nDefine un texto predeterminado y, opcionalmente, textos distintos para cada idioma. Los usuarios ven el texto en su idioma o, si no existe, el predeterminado.",
   "lang_default_all": "🌍 Predeterminado (todos los idiomas)",
   "caption_prompt": "✏️ <b>Texto: {lang}</b>\n\nActual:\n{current}\n\nEnvía el nuevo texto. El formato (negrita, cursiva, enlaces, etc.) se conserva. Máximo {limit} caracteres.",
   "caption_not_set": "no definido: se usa el texto estándar",
   "caption_too_long": "⚠️ Demasiado largo: {len} caracteres (máx. {limit}).",
   "caption_saved": "✅ Texto guardado. Arriba puedes ver cómo se verá.",
-
   "plans_screen": "💳 <b>Planes — {title}</b>\n\n{list}\n\nCada plan tiene un periodo y precios en ⭐ Stars y/o USD (pagados en cripto). Un plan sin precio para un método no se mostrará en ese método.",
   "plans_empty": "Aún no hay planes.",
   "btn_add_plan": "➕ Añadir plan",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Envía el nuevo periodo en días (0 = de por vida):",
   "plan_edit_stars": "⭐ Envía el nuevo precio en Stars (0 = no aceptar Stars):",
   "plan_edit_usd": "💵 Envía el nuevo precio en USD (0 = no aceptar cripto):",
-
   "ref_settings": "🎁 <b>Programa de invitaciones — {title}</b>\n\nEstado: {status}\nAmigos necesarios: <b>{need}</b>\nAcceso gratis: <b>{days}</b>\n\n👥 Usuarios invitados: {invited}\n🎟 Accesos gratis otorgados: {rewarded}",
   "btn_ref_toggle": "Programa de invitaciones",
   "btn_ref_need": "👥 Amigos: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ El propietario aún no ha configurado los pagos en cripto. El botón aparecerá cuando estén configurados.",
   "preview_sent": "👁 Vista previa enviada",
   "preview_failed": "⚠️ No se pudo mostrar la vista previa: {error}",
-
   "channel_stats": "📊 <b>Estadísticas — {title}</b>\n\n💳 Suscriptores activos: <b>{active}</b>\n📈 Todas las suscripciones: {total} (finalizadas: {expired})\n📥 Solicitudes para unirse: {requests} (en espera: {pending})\n🎯 Conversión: {conv}\n🎁 Invitados por referidos: {refs}\n\n⭐ Pagos con Stars: {stars_n} ({stars_sum} ⭐)\n💎 Pagos en cripto: {crypto_n} ({crypto_sum})\n\n💰 Ingresos de hoy: {today}\n💰 Ingresos 30 días: {month}\n💰 Ingresos totales: <b>{gross}</b>\n💵 Tu parte: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Suscriptores — {title}</b>\n\nActivos: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Exportar CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Acceso otorgado a {user} hasta el {until}.",
   "grant_link_for_admin": "Si el usuario no ha iniciado el bot, envíale este enlace de un solo uso:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Se te ha otorgado acceso a «{title}»</b> hasta el {until}.",
-
   "links_screen": "🔗 <b>Enlaces — {title}</b>\n\n<b>Enlace de unión (el bot procesa las solicitudes):</b>\n<code>{link}</code>\n\n<b>Enlace del bot (abre la oferta directamente):</b>\n<code>{botlink}</code>\n\nComparte cualquiera de los dos. Cualquier otro enlace del canal con «solicitud para unirse» también funciona.",
   "link_missing": "no creado: revisa los permisos del bot",
   "btn_regenerate": "♻️ Crear nuevo enlace de unión",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 ¿Desconectar <b>{title}</b>?\n\nEl bot saldrá del canal y dejará de procesar las solicitudes para unirse. Los miembros actuales no serán expulsados.",
   "btn_yes_remove": "✅ Sí, desconectar",
   "channel_removed": "✅ El canal ha sido desconectado.",
-
   "admin_stats": "📊 <b>Tus estadísticas</b>\n\n📢 Canales: {channels}\n💳 Suscriptores activos: <b>{active}</b>\n📈 Todas las suscripciones: {total}\n📥 Solicitudes para unirse: {requests}\n🛒 Pagos: {payments}\n🎁 Uniones por referidos: {refs}\n\n💵 Tus ganancias:\n• Hoy: {today}\n• 7 días: {week}\n• 30 días: {month}\n• Total: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Tu saldo</b>\n\n📈 Ventas brutas: {gross}\n🏦 Comisión de la plataforma: {commission}%\n💵 Tus ganancias: {earned}\n⏳ Retenido ({hold_days} d): {hold}\n🕐 Pagos en curso: {pending}\n✅ Pagado: {paid}\n\n💎 <b>Disponible: {available}</b>{ton}\n\n👛 Billetera TON: {wallet}\nPago mínimo: {min}",
   "wallet_not_set": "no definida",
   "btn_withdraw": "💸 Solicitar pago",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Historial de pagos</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Pago n.º {id} completado</b>\n\nImporte: {amount}\nTransacción: {tx}",
   "wd_rejected_admin": "❌ <b>Pago n.º {id} rechazado</b>\n\nImporte: {amount}\nMotivo: {reason}\n\nEl importe se ha devuelto a tu saldo.",
-
   "notify_sale": "💰 <b>¡Nuevo pago!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Tu parte: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Venta en la plataforma</b>\n\n👤 {user}\n🛡 Admin: {admin}\n📢 {title}\n💳 {amount}\n🏦 Comisión: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Acceso gratis por invitaciones</b>\n\n👤 {user}\n📢 {title}\n👥 Amigos invitados: {n}\n📅 Hasta: {until}",
   "owner_access_request": "📝 <b>Solicitud de acceso</b>\n\n👤 {user}\n🌐 {lang}\n\nEste usuario quiere usar el bot.",
   "owner_unauthorized_add": "⚠️ {user} intentó añadir el bot a «{title}» sin acceso. El bot salió del chat.",
   "btn_make_admin": "🛡 Hacer admin",
-
   "owner_stats": "📊 <b>Estadísticas de la plataforma</b>\n\n👥 Usuarios: <b>{users}</b> (+{today} hoy, +{week} en 7 días)\n⛔️ Bloquearon el bot: {blocked}\n🛡 Admins: {admins}\n📢 Canales: {channels} (funcionando: {channels_ok})\n💳 Suscripciones activas: <b>{subs}</b>\n📥 Solicitudes para unirse: {requests} (en espera: {pending_req})\n\n💰 Ingresos de hoy: {rev_today}\n💰 Ingresos 7 días: {rev_week}\n💰 Ingresos 30 días: {rev_month}\n💰 Ingresos totales: <b>{rev_all}</b>\n⭐ Stars recibidas: {stars} ⭐\n💎 Cripto recibida: {crypto}\n🏦 Comisión ganada: <b>{commission}</b>\n\n💸 Pagos pendientes: {wd_pending}\n✅ Pagado: {wd_paid}\n📌 Adeudado a admins: {owed}",
   "admins_screen": "🛡 <b>Admins</b> ({n})\n\nLos admins son personas que compraron acceso: conectan sus propios canales y sus ingresos (menos la comisión) van a su saldo.",
   "btn_add_admin": "➕ Añadir admin",
@@ -300,7 +280,6 @@
   "already_processed": "Esta solicitud ya ha sido procesada.",
   "wd_marked_paid": "✅ Pago n.º {id} marcado como pagado. Se ha notificado al admin.",
   "wd_marked_rejected": "❌ Pago n.º {id} rechazado. Se ha notificado al admin.",
-
   "find_user_prompt": "🔎 Envía el ID o @username de un usuario, o reenvía un mensaje suyo.",
   "user_card": "👤 <b>Usuario</b>\n\n{user}\nRol: {role}\nIdioma: {lang}\nSe unió: {since}\nÚlt. vez: {seen}\n\n💳 Suscripciones activas: {subs}\n💰 Gastado: {spent}\n🎁 Invitados: {refs}\n🚫 Baneado: {banned}\n⛔️ Bloqueó el bot: {blocked}",
   "role_owner": "👑 Propietario",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Banear",
   "btn_unban": "✅ Desbanear",
   "btn_find_another": "🔎 Buscar otro",
-
   "settings_screen": "⚙️ <b>Ajustes</b>\n\n🌐 Idioma predeterminado: {lang} · activados: {langs}\n🏦 Comisión de la plataforma: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Pago mínimo: {min}\n⏳ Retención de ganancias: {hold} d\n🔔 Recordatorios de vencimiento (días antes): {reminders}\n👤 Contacto del propietario: {contact}\n💎 Crypto Bot: {crypto}\n📨 Avisos de ventas: {notify}\n🛠 Mantenimiento: {maintenance}",
   "btn_languages": "🌐 Idiomas",
   "btn_set_commission": "🏦 Comisión",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Texto de venta</b>\n\nEsto es lo que ven los desconocidos (personas sin acceso) al abrir el bot. Define un texto predeterminado y, opcionalmente, versiones por idioma.",
   "sales_prompt": "📝 <b>Texto de venta: {lang}</b>\n\nActual:\n{current}\n\nEnvía el nuevo texto (el formato se conserva).",
   "sales_builtin": "texto integrado",
-
   "bc_choose": "📣 <b>Difusión</b>\n\nElige quién recibirá el mensaje:",
   "bc_all": "👥 Todos los usuarios",
   "bc_admins": "🛡 Admins",

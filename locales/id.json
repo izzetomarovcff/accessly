@@ -15,12 +15,10 @@
   "cmd_withdraw": "Ajukan pencairan",
   "cmd_subscriptions": "Langganan saya",
   "cmd_invite": "Undang teman dan gabung gratis",
-
   "dur_forever": "Selamanya",
   "dur_days": "{n} hari",
   "dur_months": "{n} bln",
   "dur_years": "{n} thn",
-
   "btn_back": "⬅️ Kembali",
   "btn_cancel": "✖️ Batal",
   "btn_confirm": "✅ Konfirmasi",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistik",
   "btn_settings": "⚙️ Pengaturan",
   "btn_broadcast": "📣 Siaran",
-
   "choose_language": "🌐 <b>Pilih bahasa Anda</b>",
   "language_set": "✅ Bahasa diubah",
   "banned": "⛔️ Akses Anda ke bot ini telah dibatasi.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Kirimkan angka dari 0 sampai 100.",
   "invalid_value": "⚠️ Nilai ini tidak valid. Silakan coba lagi.",
   "text_expected": "⚠️ Kirimkan pesan teks.",
-
   "sales_default": "👋 Hai, {name}!\n\n<b>Accessly</b> mengubah kanal atau grup Telegram Anda menjadi bisnis langganan berbayar:\n\n• 🔐 Persetujuan otomatis permintaan bergabung\n• ⭐ Pembayaran dengan Telegram Stars\n• 💎 Pembayaran kripto melalui Crypto Bot\n• 🎁 Program referral «Undang teman — gabung gratis»\n• ⏳ Langganan berjangka dengan pengeluaran otomatis dan pengingat\n• 📊 Statistik, siaran, dan pencairan dalam TON\n\nBot ini hanya tersedia melalui undangan. Hubungi pemilik untuk mendapatkan akses 👇",
   "btn_contact_owner": "💬 Hubungi pemilik",
   "btn_request_access": "📝 Kirim permintaan akses",
   "request_sent": "✅ Permintaan Anda telah dikirim. Pemilik akan segera menghubungi Anda.",
   "request_already": "⏳ Anda sudah mengirim permintaan. Mohon tunggu balasan dari pemilik.",
   "help_guest": "ℹ️ <b>Accessly</b> adalah bot untuk menjual akses ke kanal dan grup Telegram.\n\nUntuk menggunakannya, hubungi pemilik dan dapatkan akses. Jika Anda diundang ke sebuah kanal, buka tautan yang Anda terima dari kanal tersebut.",
-
   "user_home": "👋 Hai, {name}!\n\nDi sini Anda dapat mengelola langganan dan mengundang teman untuk mendapatkan akses gratis.",
   "btn_my_subs": "📋 Langganan saya",
   "btn_invite": "🎁 Undang teman",
   "help_user": "ℹ️ <b>Cara kerjanya</b>\n\n1. Kirim permintaan bergabung ke kanal — bot akan mengirimi Anda pilihan yang tersedia.\n2. Bayar dengan ⭐ Telegram Stars atau 💎 kripto, atau undang teman untuk bergabung gratis.\n3. Permintaan Anda disetujui otomatis segera setelah pembayaran.\n\n/subscriptions — langganan Anda dan tanggal berakhirnya\n/invite — tautan undangan Anda\n/language — ganti bahasa",
-
   "subs_title": "📋 <b>Langganan Anda</b>",
   "subs_empty": "Anda belum memiliki langganan.\n\nKirim permintaan bergabung ke kanal yang menggunakan bot ini untuk memulai.",
   "sub_until": "aktif hingga {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Diberikan oleh admin",
   "invite_choose": "🎁 <b>Undang teman</b>\n\nPilih kanal untuk mendapatkan tautan undangan pribadi Anda:",
   "invite_empty": "Belum ada kanal dengan program undangan yang tersedia untuk Anda.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nUntuk bergabung, pilih salah satu opsi di bawah 👇",
   "offer_unavailable": "⏳ Bergabung untuk sementara tidak tersedia. Silakan coba lagi nanti.",
   "btn_free": "🎁 Gratis — undang {n} teman",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Gagal membuat tagihan. Silakan coba lagi nanti.",
   "pay_invalid": "Tagihan ini sudah tidak berlaku. Silakan buat yang baru.",
   "pay_success": "🎉 <b>Pembayaran diterima!</b>\n\n📢 {title}\n📅 Berlaku hingga: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Gabung ke «{title}» gratis</b>\n\nUndang <b>{need}</b> teman menggunakan tautan pribadi Anda dan dapatkan akses gratis selama <b>{days}</b>.\n\nProgres: {bar}\n\n🔗 Tautan Anda:\n<code>{link}</code>\n\nHanya pengguna baru yang membuka bot melalui tautan Anda yang dihitung.",
   "ref_share_text": "Gabung ke «{title}» bersama saya 👇",
   "ref_already_active": "✅ Anda sudah memiliki langganan aktif — undangan baru akan memperpanjangnya.",
   "btn_share": "📤 Bagikan tautan",
   "ref_new": "👤 {name} bergabung ke «{title}» melalui tautan Anda.\nProgres: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Anda telah mengundang cukup teman!</b>\n\n📢 {title}\n📅 Akses gratis hingga: <b>{until}</b>",
-
   "access_granted": "✅ <b>Akses diberikan!</b> Anda sekarang menjadi anggota «{title}».",
   "access_link": "✅ <b>Akses diberikan!</b>\n\nGunakan tautan pribadi sekali pakai ini untuk bergabung ke «{title}» (berlaku 24 jam):",
   "access_failed": "⚠️ Pembayaran diterima, tetapi bot tidak dapat menambahkan Anda ke «{title}» secara otomatis. Silakan hubungi admin kanal — langganan Anda tetap tersimpan.",
   "btn_open_channel": "📢 Buka kanal",
   "btn_join_now": "🚪 Gabung sekarang",
-
+  "link_used_by_other": "⚠️ Tautan pribadi Anda ke «{title}» digunakan oleh orang lain. Orang tersebut telah dikeluarkan — ini tautan baru khusus untuk Anda.",
   "sub_reminder": "⏰ Langganan Anda ke <b>{title}</b> berakhir dalam <b>{days}</b> hari — {date}.\n\nPerpanjang sekarang agar tidak kehilangan akses.",
   "sub_expired": "⌛️ Langganan Anda ke <b>{title}</b> telah berakhir dan akses ditutup.\n\nAnda dapat memperbaruinya kapan saja 👇",
-
   "owner_panel": "👑 <b>Panel pemilik</b>\n\n👥 Pengguna: <b>{users}</b>\n🛡 Admin: <b>{admins}</b>\n📢 Kanal: <b>{channels}</b>\n💳 Langganan aktif: <b>{subs}</b>\n💸 Pencairan tertunda: <b>{pending}</b>",
   "btn_admins": "🛡 Admin",
   "btn_all_channels": "📢 Semua kanal",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Kanal saya",
   "btn_add_channel": "➕ Tambah kanal",
   "help_owner": "ℹ️ <b>Panduan pemilik</b>\n\n• /admins — tambah admin (orang yang membeli akses), atur komisi mereka, blokir mereka\n• /channels — semua kanal yang terhubung\n• /withdrawals — setujui pencairan: kirim TON secara manual, lalu tandai sebagai dibayar\n• /settings — bahasa, komisi, kurs Stars, Crypto Bot, teks, pemeliharaan\n• /stats — statistik platform\n• /broadcast — kirim pesan ke pengguna, admin, atau pelanggan\n• /users — cari pengguna, blokir, jadikan admin\n\nAnda juga dapat menghubungkan kanal Anda sendiri — 100% pendapatannya milik Anda.",
-
   "admin_panel": "🛡 <b>Panel admin</b>\n\n📢 Kanal: <b>{channels}</b>\n💳 Pelanggan aktif: <b>{subs}</b>\n💰 Saldo tersedia: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Memulai</b>\n\n1. /addchannel — tambahkan bot ke kanal Anda sebagai admin dengan hak «Undang pengguna» dan «Blokir pengguna».\n2. Buka pengaturan kanal: tambahkan media, teks, dan paket langganan (Stars dan/atau USD).\n3. Bagikan tautan bergabung bot dari «🔗 Tautan». Setiap permintaan bergabung otomatis menerima penawaran Anda.\n4. Setelah membayar, pengguna disetujui; saat langganan berakhir, mereka dikeluarkan secara otomatis.\n\n💰 Pendapatan masuk ke saldo Anda (dikurangi komisi platform). Ajukan pencairan dalam TON dengan /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Buka panel",
   "you_blocked": "⛔️ Akses admin Anda telah ditangguhkan. Hubungi pemilik untuk detailnya.",
   "you_unblocked": "✅ Akses admin Anda telah dipulihkan.",
-
   "my_channels": "📢 <b>Kanal Anda</b> ({n})\n\n🟢 berfungsi · 🔴 perlu perhatian · ⏸ dijeda",
   "my_channels_empty": "📢 Anda belum menghubungkan kanal apa pun.\n\nKetuk «Tambah kanal» untuk memulai.",
   "add_channel_help": "➕ <b>Hubungkan kanal atau grup</b>\n\n1. Ketuk tombol di bawah dan pilih kanal/grup Anda.\n2. Tambahkan bot sebagai admin dengan hak berikut:\n   • <b>Undang pengguna via tautan</b> (wajib)\n   • <b>Blokir pengguna</b> (untuk mengeluarkan pelanggan yang kedaluwarsa)\n3. Bot akan memeriksa semuanya dan mengirimi Anda pesan.\n\nAtau, teruskan postingan apa pun dari kanal ke sini, atau kirim @username atau ID-nya.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: hak bot telah berubah</b>",
   "bot_lost_rights": "⚠️ Bot kehilangan hak admin di <b>{title}</b> atau telah dikeluarkan. Permintaan bergabung tidak lagi diproses. Tambahkan kembali bot sebagai admin.",
   "btn_open_settings": "⚙️ Pengaturan kanal",
-
+  "channel_share_link": "🔗 <b>Tautan bergabung Anda</b> (tautan permintaan bergabung — bot memproses setiap permintaan secara otomatis):\n<code>{link}</code>\n\n🤖 Tautan bot (langsung membuka penawaran Anda):\n<code>{botlink}</code>\n\nBagikan salah satu tautan ini untuk mulai mendapatkan pelanggan.",
+  "btn_share_link": "📤 Bagikan tautan",
   "chk_admin": "Bot adalah admin dan dapat menyetujui permintaan bergabung",
   "chk_ban": "Bot dapat mengeluarkan pelanggan yang kedaluwarsa («Blokir pengguna»)",
   "chk_plans": "Paket aktif: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Ke kanal",
   "recheck_ok": "✅ Semuanya baik",
   "recheck_bad": "⚠️ Bot memerlukan hak admin dengan «Undang pengguna via tautan».",
-
   "media_prompt": "🖼 <b>Media penawaran</b>\n\nSaat ini: {current}\n\nKirim foto, video, atau GIF. Jika Anda menambahkan keterangan, keterangan itu akan disimpan sebagai teks default.",
   "media_none": "tidak ada",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media disimpan.",
   "media_saved_with_caption": "✅ Media dan teks disimpan.",
   "btn_remove_media": "🗑 Hapus media",
-
   "caption_langs": "✏️ <b>Teks penawaran — {title}</b>\n\nAtur teks default dan, jika perlu, teks terpisah untuk setiap bahasa. Pengguna melihat teks dalam bahasa mereka, jika tidak ada, teks default.",
   "lang_default_all": "🌍 Default (semua bahasa)",
   "caption_prompt": "✏️ <b>Teks: {lang}</b>\n\nSaat ini:\n{current}\n\nKirim teks baru. Format (tebal, miring, tautan, dll.) tetap dipertahankan. Maks. {limit} karakter.",
   "caption_not_set": "belum diatur — teks standar digunakan",
   "caption_too_long": "⚠️ Terlalu panjang: {len} karakter (maks. {limit}).",
   "caption_saved": "✅ Teks disimpan. Di atas adalah tampilannya.",
-
   "plans_screen": "💳 <b>Paket — {title}</b>\n\n{list}\n\nSetiap paket memiliki periode dan harga dalam ⭐ Stars dan/atau USD (dibayar dengan kripto). Paket tanpa harga untuk suatu metode tidak akan ditampilkan untuk metode tersebut.",
   "plans_empty": "Belum ada paket.",
   "btn_add_plan": "➕ Tambah paket",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Kirim periode baru dalam hari (0 = selamanya):",
   "plan_edit_stars": "⭐ Kirim harga baru dalam Stars (0 = tidak menerima Stars):",
   "plan_edit_usd": "💵 Kirim harga baru dalam USD (0 = tidak menerima kripto):",
-
   "ref_settings": "🎁 <b>Program undangan — {title}</b>\n\nStatus: {status}\nTeman yang dibutuhkan: <b>{need}</b>\nAkses gratis: <b>{days}</b>\n\n👥 Pengguna diundang: {invited}\n🎟 Akses gratis diberikan: {rewarded}",
   "btn_ref_toggle": "Program undangan",
   "btn_ref_need": "👥 Teman: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Pembayaran kripto belum diatur oleh pemilik. Tombolnya akan muncul setelah dikonfigurasi.",
   "preview_sent": "👁 Pratinjau dikirim",
   "preview_failed": "⚠️ Gagal menampilkan pratinjau: {error}",
-
   "channel_stats": "📊 <b>Statistik — {title}</b>\n\n💳 Pelanggan aktif: <b>{active}</b>\n📈 Semua langganan: {total} (berakhir: {expired})\n📥 Permintaan bergabung: {requests} (menunggu: {pending})\n🎯 Konversi: {conv}\n🎁 Diundang via referral: {refs}\n\n⭐ Pembayaran Stars: {stars_n} ({stars_sum} ⭐)\n💎 Pembayaran kripto: {crypto_n} ({crypto_sum})\n\n💰 Pendapatan hari ini: {today}\n💰 Pendapatan 30 hari: {month}\n💰 Total pendapatan: <b>{gross}</b>\n💵 Bagian Anda: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Pelanggan — {title}</b>\n\nAktif: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Ekspor CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Akses diberikan kepada {user} hingga {until}.",
   "grant_link_for_admin": "Jika pengguna belum memulai bot, kirimkan tautan sekali pakai ini kepadanya:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Anda telah diberi akses ke «{title}»</b> hingga {until}.",
-
   "links_screen": "🔗 <b>Tautan — {title}</b>\n\n<b>Tautan bergabung (permintaan diproses oleh bot):</b>\n<code>{link}</code>\n\n<b>Tautan bot (langsung membuka penawaran):</b>\n<code>{botlink}</code>\n\nBagikan salah satunya. Tautan «permintaan bergabung» lain dari kanal ini juga berfungsi.",
   "link_missing": "belum dibuat — periksa hak bot",
   "btn_regenerate": "♻️ Buat tautan bergabung baru",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Putuskan <b>{title}</b>?\n\nBot akan keluar dari kanal dan berhenti memproses permintaan bergabung. Anggota yang ada tidak akan dikeluarkan.",
   "btn_yes_remove": "✅ Ya, putuskan",
   "channel_removed": "✅ Kanal telah diputuskan.",
-
   "admin_stats": "📊 <b>Statistik Anda</b>\n\n📢 Kanal: {channels}\n💳 Pelanggan aktif: <b>{active}</b>\n📈 Semua langganan: {total}\n📥 Permintaan bergabung: {requests}\n🛒 Pembayaran: {payments}\n🎁 Bergabung via referral: {refs}\n\n💵 Penghasilan Anda:\n• Hari ini: {today}\n• 7 hari: {week}\n• 30 hari: {month}\n• Total: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Saldo Anda</b>\n\n📈 Penjualan kotor: {gross}\n🏦 Komisi platform: {commission}%\n💵 Penghasilan Anda: {earned}\n⏳ Ditahan ({hold_days} hr): {hold}\n🕐 Pencairan diproses: {pending}\n✅ Telah dicairkan: {paid}\n\n💎 <b>Tersedia: {available}</b>{ton}\n\n👛 Dompet TON: {wallet}\nPencairan minimum: {min}",
   "wallet_not_set": "belum diatur",
   "btn_withdraw": "💸 Ajukan pencairan",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Riwayat pencairan</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Pencairan #{id} selesai</b>\n\nJumlah: {amount}\nTransaksi: {tx}",
   "wd_rejected_admin": "❌ <b>Pencairan #{id} ditolak</b>\n\nJumlah: {amount}\nAlasan: {reason}\n\nJumlah tersebut telah dikembalikan ke saldo Anda.",
-
   "notify_sale": "💰 <b>Pembayaran baru!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Bagian Anda: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Penjualan di platform</b>\n\n👤 {user}\n🛡 Admin: {admin}\n📢 {title}\n💳 {amount}\n🏦 Komisi: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Akses gratis lewat undangan</b>\n\n👤 {user}\n📢 {title}\n👥 Teman diundang: {n}\n📅 Hingga: {until}",
   "owner_access_request": "📝 <b>Permintaan akses</b>\n\n👤 {user}\n🌐 {lang}\n\nPengguna ini ingin menggunakan bot.",
   "owner_unauthorized_add": "⚠️ {user} mencoba menambahkan bot ke «{title}» tanpa akses. Bot telah keluar dari obrolan.",
   "btn_make_admin": "🛡 Jadikan admin",
-
   "owner_stats": "📊 <b>Statistik platform</b>\n\n👥 Pengguna: <b>{users}</b> (+{today} hari ini, +{week} dalam 7 hari)\n⛔️ Memblokir bot: {blocked}\n🛡 Admin: {admins}\n📢 Kanal: {channels} (berfungsi: {channels_ok})\n💳 Langganan aktif: <b>{subs}</b>\n📥 Permintaan bergabung: {requests} (menunggu: {pending_req})\n\n💰 Pendapatan hari ini: {rev_today}\n💰 Pendapatan 7 hari: {rev_week}\n💰 Pendapatan 30 hari: {rev_month}\n💰 Total pendapatan: <b>{rev_all}</b>\n⭐ Stars diterima: {stars} ⭐\n💎 Kripto diterima: {crypto}\n🏦 Komisi diperoleh: <b>{commission}</b>\n\n💸 Pencairan tertunda: {wd_pending}\n✅ Telah dicairkan: {wd_paid}\n📌 Utang ke admin: {owed}",
   "admins_screen": "🛡 <b>Admin</b> ({n})\n\nAdmin adalah orang yang membeli akses: mereka menghubungkan kanal sendiri, dan pendapatan mereka (dikurangi komisi) masuk ke saldo mereka.",
   "btn_add_admin": "➕ Tambah admin",
@@ -300,7 +280,6 @@
   "already_processed": "Permintaan ini sudah diproses.",
   "wd_marked_paid": "✅ Pencairan #{id} ditandai sebagai dibayar. Admin telah diberi tahu.",
   "wd_marked_rejected": "❌ Pencairan #{id} ditolak. Admin telah diberi tahu.",
-
   "find_user_prompt": "🔎 Kirim ID atau @username pengguna, atau teruskan pesan darinya.",
   "user_card": "👤 <b>Pengguna</b>\n\n{user}\nPeran: {role}\nBahasa: {lang}\nBergabung: {since}\nTerakhir dilihat: {seen}\n\n💳 Langganan aktif: {subs}\n💰 Dibelanjakan: {spent}\n🎁 Diundang: {refs}\n🚫 Diblokir: {banned}\n⛔️ Memblokir bot: {blocked}",
   "role_owner": "👑 Pemilik",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Blokir",
   "btn_unban": "✅ Buka blokir",
   "btn_find_another": "🔎 Cari lainnya",
-
   "settings_screen": "⚙️ <b>Pengaturan</b>\n\n🌐 Bahasa default: {lang} · aktif: {langs}\n🏦 Komisi platform: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Pencairan minimum: {min}\n⏳ Penahanan penghasilan: {hold} hr\n🔔 Pengingat kedaluwarsa (hari sebelumnya): {reminders}\n👤 Kontak pemilik: {contact}\n💎 Crypto Bot: {crypto}\n📨 Notifikasi penjualan: {notify}\n🛠 Pemeliharaan: {maintenance}",
   "btn_languages": "🌐 Bahasa",
   "btn_set_commission": "🏦 Komisi",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Teks penjualan</b>\n\nInilah yang dilihat orang asing (tanpa akses) saat membuka bot. Atur teks default dan, jika perlu, versi untuk setiap bahasa.",
   "sales_prompt": "📝 <b>Teks penjualan: {lang}</b>\n\nSaat ini:\n{current}\n\nKirim teks baru (format tetap dipertahankan).",
   "sales_builtin": "teks bawaan",
-
   "bc_choose": "📣 <b>Siaran</b>\n\nPilih siapa yang akan menerima pesan:",
   "bc_all": "👥 Semua pengguna",
   "bc_admins": "🛡 Admin",

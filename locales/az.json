@@ -15,12 +15,10 @@
   "cmd_withdraw": "Çıxarış sorğusu",
   "cmd_subscriptions": "Abunəliklərim",
   "cmd_invite": "Dost dəvət et, pulsuz qoşul",
-
   "dur_forever": "Ömürlük",
   "dur_days": "{n} gün",
   "dur_months": "{n} ay",
   "dur_years": "{n} il",
-
   "btn_back": "⬅️ Geri",
   "btn_cancel": "✖️ Ləğv et",
   "btn_confirm": "✅ Təsdiqlə",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistika",
   "btn_settings": "⚙️ Ayarlar",
   "btn_broadcast": "📣 Toplu mesaj",
-
   "choose_language": "🌐 <b>Dili seçin</b>",
   "language_set": "✅ Dil dəyişdirildi",
   "banned": "⛔️ Bu bota girişiniz məhdudlaşdırılıb.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ 0-dan 100-ə qədər ədəd göndərin.",
   "invalid_value": "⚠️ Bu dəyər yanlışdır. Yenidən cəhd edin.",
   "text_expected": "⚠️ Mətn mesajı göndərin.",
-
   "sales_default": "👋 Salam, {name}!\n\n<b>Accessly</b> Telegram kanalınızı və ya qrupunuzu pullu abunəlik biznesinə çevirir:\n\n• 🔐 Qoşulma sorğularının avtomatik təsdiqi\n• ⭐ Telegram Stars ilə ödəniş\n• 💎 Crypto Bot vasitəsilə kriptovalyuta ilə ödəniş\n• 🎁 «Dostlarını dəvət et — pulsuz qoşul» referal proqramı\n• ⏳ Müddətli abunəliklər, avtomatik çıxarma və xatırlatmalar\n• 📊 Statistika, toplu mesajlar və TON ilə ödənişlər\n\nBot yalnız dəvətlə istifadə olunur. Giriş əldə etmək üçün sahibi ilə əlaqə saxlayın 👇",
   "btn_contact_owner": "💬 Sahibi ilə əlaqə",
   "btn_request_access": "📝 Giriş üçün müraciət et",
   "request_sent": "✅ Müraciətiniz göndərildi. Sahib tezliklə sizinlə əlaqə saxlayacaq.",
   "request_already": "⏳ Artıq müraciət göndərmisiniz. Sahibin cavabını gözləyin.",
   "help_guest": "ℹ️ <b>Accessly</b> Telegram kanal və qruplarına giriş satmaq üçün botdur.\n\nİstifadə etmək üçün sahibi ilə əlaqə saxlayıb giriş əldə edin. Əgər kanala dəvət olunmusunuzsa, kanaldan aldığınız linki açın.",
-
   "user_home": "👋 Salam, {name}!\n\nBurada abunəliklərinizi idarə edə və pulsuz giriş üçün dostlarınızı dəvət edə bilərsiniz.",
   "btn_my_subs": "📋 Abunəliklərim",
   "btn_invite": "🎁 Dost dəvət et",
   "help_user": "ℹ️ <b>Necə işləyir</b>\n\n1. Kanala qoşulma sorğusu göndərin — bot sizə seçimləri yazacaq.\n2. ⭐ Telegram Stars və ya 💎 kriptovalyuta ilə ödəyin, yaxud dostlarınızı dəvət edib pulsuz qoşulun.\n3. Ödənişdən dərhal sonra sorğunuz avtomatik təsdiqlənir.\n\n/subscriptions — abunəlikləriniz və bitmə tarixləri\n/invite — dəvət linkləriniz\n/language — dili dəyiş",
-
   "subs_title": "📋 <b>Abunəlikləriniz</b>",
   "subs_empty": "Hələ heç bir abunəliyiniz yoxdur.\n\nBaşlamaq üçün bu botdan istifadə edən kanala qoşulma sorğusu göndərin.",
   "sub_until": "{date} tarixinədək aktivdir",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Admin tərəfindən verilib",
   "invite_choose": "🎁 <b>Dost dəvət et</b>\n\nŞəxsi dəvət linkinizi almaq üçün kanal seçin:",
   "invite_empty": "Hələ sizin üçün dəvət proqramı olan kanal yoxdur.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nQoşulmaq üçün aşağıdakı seçimlərdən birini seçin 👇",
   "offer_unavailable": "⏳ Qoşulma müvəqqəti olaraq mümkün deyil. Bir az sonra yenidən cəhd edin.",
   "btn_free": "🎁 Pulsuz — {n} dost dəvət et",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Hesab yaratmaq alınmadı. Bir az sonra yenidən cəhd edin.",
   "pay_invalid": "Bu hesab artıq etibarlı deyil. Yenisini yaradın.",
   "pay_success": "🎉 <b>Ödəniş qəbul olundu!</b>\n\n📢 {title}\n📅 Bitmə tarixi: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>«{title}» kanalına pulsuz qoşul</b>\n\nŞəxsi linkinizlə <b>{need}</b> dost dəvət edin və <b>{days}</b> pulsuz giriş qazanın.\n\nİrəliləyiş: {bar}\n\n🔗 Linkiniz:\n<code>{link}</code>\n\nYalnız botu sizin linkinizlə ilk dəfə açan yeni istifadəçilər sayılır.",
   "ref_share_text": "Mənimlə «{title}» kanalına qoşul 👇",
   "ref_already_active": "✅ Aktiv abunəliyiniz var — yeni dəvətlər onu uzadacaq.",
   "btn_share": "📤 Linki paylaş",
   "ref_new": "👤 {name} sizin linkinizlə «{title}» üçün qoşuldu.\nİrəliləyiş: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Kifayət qədər dost dəvət etdiniz!</b>\n\n📢 {title}\n📅 Pulsuz giriş: <b>{until}</b> tarixinədək",
-
   "access_granted": "✅ <b>Giriş verildi!</b> Artıq «{title}» kanalının üzvüsünüz.",
   "access_link": "✅ <b>Giriş verildi!</b>\n\n«{title}» kanalına qoşulmaq üçün bu şəxsi birdəfəlik linkdən istifadə edin (24 saat etibarlıdır):",
   "access_failed": "⚠️ Ödəniş qəbul olundu, lakin bot sizi «{title}» kanalına avtomatik əlavə edə bilmədi. Kanalın admini ilə əlaqə saxlayın — abunəliyiniz yadda saxlanılıb.",
   "btn_open_channel": "📢 Kanalı aç",
   "btn_join_now": "🚪 İndi qoşul",
-
+  "link_used_by_other": "⚠️ «{title}» üçün şəxsi linkinizdən başqası istifadə etdi. O şəxs çıxarıldı — budur, yalnız sizin üçün yeni link.",
   "sub_reminder": "⏰ <b>{title}</b> abunəliyiniz <b>{days}</b> gün sonra bitir — {date}.\n\nGirişi itirməmək üçün indi yeniləyin.",
   "sub_expired": "⌛️ <b>{title}</b> abunəliyiniz bitdi və giriş bağlandı.\n\nİstənilən vaxt yeniləyə bilərsiniz 👇",
-
   "owner_panel": "👑 <b>Sahib paneli</b>\n\n👥 İstifadəçilər: <b>{users}</b>\n🛡 Adminlər: <b>{admins}</b>\n📢 Kanallar: <b>{channels}</b>\n💳 Aktiv abunəliklər: <b>{subs}</b>\n💸 Gözləyən çıxarışlar: <b>{pending}</b>",
   "btn_admins": "🛡 Adminlər",
   "btn_all_channels": "📢 Bütün kanallar",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Kanallarım",
   "btn_add_channel": "➕ Kanal əlavə et",
   "help_owner": "ℹ️ <b>Sahib üçün bələdçi</b>\n\n• /admins — admin əlavə et (girişi satın alan şəxslər), komissiyalarını təyin et, blokla\n• /channels — qoşulmuş bütün kanallar\n• /withdrawals — çıxarışları təsdiqlə: TON-u əllə göndər, sonra «ödənildi» kimi qeyd et\n• /settings — dillər, komissiya, Stars məzənnəsi, Crypto Bot, mətnlər, texniki iş rejimi\n• /stats — platforma statistikası\n• /broadcast — istifadəçilərə, adminlərə və ya abunəçilərə mesaj\n• /users — istifadəçi tap, blokla, admin et\n\nÖz kanallarınızı da qoşa bilərsiniz — onların gəliri 100% sizindir.",
-
   "admin_panel": "🛡 <b>Admin paneli</b>\n\n📢 Kanallar: <b>{channels}</b>\n💳 Aktiv abunəçilər: <b>{subs}</b>\n💰 Mövcud balans: <b>{balance}</b>",
   "btn_balance": "💰 Balans",
   "help_admin": "ℹ️ <b>Başlanğıc</b>\n\n1. /addchannel — botu kanalınıza «İstifadəçi dəvət et» və «İstifadəçiləri blokla» hüquqları ilə admin kimi əlavə edin.\n2. Kanal ayarlarını açın: media, mətn və abunəlik planları əlavə edin (Stars və/və ya USD).\n3. «🔗 Linklər» bölməsindən botun qoşulma linkini paylaşın. Hər qoşulma sorğusuna təklifiniz avtomatik göndərilir.\n4. Ödənişdən sonra istifadəçi təsdiqlənir, abunəlik bitəndə isə avtomatik çıxarılır.\n\n💰 Gəlir balansınıza yazılır (platforma komissiyası çıxılmaqla). TON ilə çıxarış üçün /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Paneli aç",
   "you_blocked": "⛔️ Admin girişiniz dayandırıldı. Ətraflı məlumat üçün sahib ilə əlaqə saxlayın.",
   "you_unblocked": "✅ Admin girişiniz bərpa olundu.",
-
   "my_channels": "📢 <b>Kanallarınız</b> ({n})\n\n🟢 işləyir · 🔴 diqqət tələb edir · ⏸ dayandırılıb",
   "my_channels_empty": "📢 Hələ heç bir kanal qoşmamısınız.\n\nBaşlamaq üçün «Kanal əlavə et» düyməsinə toxunun.",
   "add_channel_help": "➕ <b>Kanal və ya qrup qoş</b>\n\n1. Aşağıdakı düyməyə toxunub kanalınızı/qrupunuzu seçin.\n2. Botu bu hüquqlarla admin edin:\n   • <b>Link ilə istifadəçi dəvət etmək</b> (mütləqdir)\n   • <b>İstifadəçiləri bloklamaq</b> (müddəti bitənləri çıxarmaq üçün)\n3. Bot hər şeyi yoxlayıb sizə yazacaq.\n\nVə ya kanaldan istənilən postu bura yönləndirin, yaxud onun @username-ni və ya ID-sini göndərin.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: botun hüquqları dəyişdi</b>",
   "bot_lost_rights": "⚠️ Bot <b>{title}</b> kanalında admin hüquqlarını itirdi və ya çıxarıldı. Qoşulma sorğuları artıq işlənmir. Botu yenidən admin kimi əlavə edin.",
   "btn_open_settings": "⚙️ Kanal ayarları",
-
+  "channel_share_link": "🔗 <b>Qoşulma linkiniz</b> («qoşulma sorğusu» linki — bot hər sorğunu avtomatik işləyir):\n<code>{link}</code>\n\n🤖 Bot linki (təklifi birbaşa açır):\n<code>{botlink}</code>\n\nAbunəçi qazanmağa başlamaq üçün bu linklərdən birini paylaşın.",
+  "btn_share_link": "📤 Linki paylaş",
   "chk_admin": "Bot admindir və qoşulma sorğularını təsdiqləyə bilir",
   "chk_ban": "Bot müddəti bitən abunəçiləri çıxara bilir («İstifadəçiləri blokla»)",
   "chk_plans": "Aktiv planlar: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Kanala",
   "recheck_ok": "✅ Hər şey qaydasındadır",
   "recheck_bad": "⚠️ Bota «Link ilə istifadəçi dəvət etmək» hüququ olan admin statusu lazımdır.",
-
   "media_prompt": "🖼 <b>Təklifin mediası</b>\n\nHazırkı: {current}\n\nFoto, video və ya GIF göndərin. Altına mətn yazsanız, o standart mətn kimi yadda saxlanılacaq.",
   "media_none": "yoxdur",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media yadda saxlanıldı.",
   "media_saved_with_caption": "✅ Media və mətn yadda saxlanıldı.",
   "btn_remove_media": "🗑 Medianı sil",
-
   "caption_langs": "✏️ <b>Təklif mətni — {title}</b>\n\nStandart mətn və istəsəniz, hər dil üçün ayrıca mətn təyin edin. İstifadəçilər mətni öz dillərində, yoxdursa standart mətni görür.",
   "lang_default_all": "🌍 Standart (bütün dillər)",
   "caption_prompt": "✏️ <b>Mətn: {lang}</b>\n\nHazırkı:\n{current}\n\nYeni mətni göndərin. Formatlama (qalın, kursiv, linklər və s.) saxlanılır. Maksimum {limit} simvol.",
   "caption_not_set": "təyin olunmayıb — standart mətn istifadə olunur",
   "caption_too_long": "⚠️ Çox uzundur: {len} simvol (maksimum {limit}).",
   "caption_saved": "✅ Mətn yadda saxlanıldı. Yuxarıda necə görünəcəyini görürsünüz.",
-
   "plans_screen": "💳 <b>Planlar — {title}</b>\n\n{list}\n\nHər planın müddəti və ⭐ Stars və/və ya USD (kripto ilə ödənilir) qiyməti var. Bir ödəniş üsulu üçün qiyməti olmayan plan həmin üsulda göstərilmir.",
   "plans_empty": "Hələ plan yoxdur.",
   "btn_add_plan": "➕ Plan əlavə et",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Yeni müddəti gün ilə göndərin (0 = ömürlük):",
   "plan_edit_stars": "⭐ Yeni qiyməti Stars ilə göndərin (0 = Stars qəbul etmə):",
   "plan_edit_usd": "💵 Yeni qiyməti USD ilə göndərin (0 = kripto qəbul etmə):",
-
   "ref_settings": "🎁 <b>Dəvət proqramı — {title}</b>\n\nStatus: {status}\nTələb olunan dost sayı: <b>{need}</b>\nPulsuz giriş: <b>{days}</b>\n\n👥 Dəvət olunanlar: {invited}\n🎟 Verilən pulsuz girişlər: {rewarded}",
   "btn_ref_toggle": "Dəvət proqramı",
   "btn_ref_need": "👥 Dostlar: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Kripto ödənişlər sahib tərəfindən hələ qurulmayıb. Qurulan kimi düymə görünəcək.",
   "preview_sent": "👁 Önizləmə göndərildi",
   "preview_failed": "⚠️ Önizləməni göstərmək alınmadı: {error}",
-
   "channel_stats": "📊 <b>Statistika — {title}</b>\n\n💳 Aktiv abunəçilər: <b>{active}</b>\n📈 Bütün abunəliklər: {total} (bitmiş: {expired})\n📥 Qoşulma sorğuları: {requests} (gözləyən: {pending})\n🎯 Konversiya: {conv}\n🎁 Referal ilə dəvət olunanlar: {refs}\n\n⭐ Stars ödənişləri: {stars_n} ({stars_sum} ⭐)\n💎 Kripto ödənişləri: {crypto_n} ({crypto_sum})\n\n💰 Bu günün gəliri: {today}\n💰 30 günlük gəlir: {month}\n💰 Ümumi gəlir: <b>{gross}</b>\n💵 Sizin payınız: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Abunəçilər — {title}</b>\n\nAktiv: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 CSV ixrac et",
@@ -228,7 +212,6 @@
   "grant_done": "✅ {user} istifadəçisinə {until} tarixinədək giriş verildi.",
   "grant_link_for_admin": "İstifadəçi botu başlatmayıbsa, ona bu birdəfəlik linki göndərin:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Sizə «{title}» kanalına giriş verildi</b> — {until} tarixinədək.",
-
   "links_screen": "🔗 <b>Linklər — {title}</b>\n\n<b>Qoşulma linki (sorğuları bot işləyir):</b>\n<code>{link}</code>\n\n<b>Bot linki (təklifi birbaşa açır):</b>\n<code>{botlink}</code>\n\nİstənilənini paylaşın. Kanalın digər «qoşulma sorğusu» linkləri də işləyir.",
   "link_missing": "yaradılmayıb — botun hüquqlarını yoxlayın",
   "btn_regenerate": "♻️ Yeni qoşulma linki yarat",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 <b>{title}</b> ayrılsın?\n\nBot kanalı tərk edəcək və qoşulma sorğularını işləməyəcək. Mövcud üzvlər çıxarılmayacaq.",
   "btn_yes_remove": "✅ Bəli, ayır",
   "channel_removed": "✅ Kanal ayrıldı.",
-
   "admin_stats": "📊 <b>Statistikanız</b>\n\n📢 Kanallar: {channels}\n💳 Aktiv abunəçilər: <b>{active}</b>\n📈 Bütün abunəliklər: {total}\n📥 Qoşulma sorğuları: {requests}\n🛒 Ödənişlər: {payments}\n🎁 Referal ilə qoşulanlar: {refs}\n\n💵 Qazancınız:\n• Bu gün: {today}\n• 7 gün: {week}\n• 30 gün: {month}\n• Cəmi: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Balansınız</b>\n\n📈 Ümumi satış: {gross}\n🏦 Platforma komissiyası: {commission}%\n💵 Qazancınız: {earned}\n⏳ Saxlanılır ({hold_days} gün): {hold}\n🕐 İcrada olan çıxarışlar: {pending}\n✅ Ödənilib: {paid}\n\n💎 <b>Mövcud: {available}</b>{ton}\n\n👛 TON pul kisəsi: {wallet}\nMinimum çıxarış: {min}",
   "wallet_not_set": "təyin olunmayıb",
   "btn_withdraw": "💸 Çıxarış istə",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Çıxarış tarixçəsi</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>#{id} çıxarışı tamamlandı</b>\n\nMəbləğ: {amount}\nƏməliyyat: {tx}",
   "wd_rejected_admin": "❌ <b>#{id} çıxarışı rədd edildi</b>\n\nMəbləğ: {amount}\nSəbəb: {reason}\n\nMəbləğ balansınıza qaytarıldı.",
-
   "notify_sale": "💰 <b>Yeni ödəniş!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Sizin payınız: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Platformada satış</b>\n\n👤 {user}\n🛡 Admin: {admin}\n📢 {title}\n💳 {amount}\n🏦 Komissiya: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Dəvətlərlə pulsuz giriş</b>\n\n👤 {user}\n📢 {title}\n👥 Dəvət olunan dostlar: {n}\n📅 Bitmə tarixi: {until}",
   "owner_access_request": "📝 <b>Giriş müraciəti</b>\n\n👤 {user}\n🌐 {lang}\n\nBu istifadəçi botdan istifadə etmək istəyir.",
   "owner_unauthorized_add": "⚠️ {user} girişi olmadan botu «{title}» çatına əlavə etməyə cəhd etdi. Bot çatı tərk etdi.",
   "btn_make_admin": "🛡 Admin et",
-
   "owner_stats": "📊 <b>Platforma statistikası</b>\n\n👥 İstifadəçilər: <b>{users}</b> (bu gün +{today}, 7 gündə +{week})\n⛔️ Botu bloklayanlar: {blocked}\n🛡 Adminlər: {admins}\n📢 Kanallar: {channels} (işləyən: {channels_ok})\n💳 Aktiv abunəliklər: <b>{subs}</b>\n📥 Qoşulma sorğuları: {requests} (gözləyən: {pending_req})\n\n💰 Bu günün gəliri: {rev_today}\n💰 7 günlük gəlir: {rev_week}\n💰 30 günlük gəlir: {rev_month}\n💰 Ümumi gəlir: <b>{rev_all}</b>\n⭐ Alınan Stars: {stars} ⭐\n💎 Alınan kripto: {crypto}\n🏦 Qazanılan komissiya: <b>{commission}</b>\n\n💸 Gözləyən çıxarışlar: {wd_pending}\n✅ Ödənilib: {wd_paid}\n📌 Adminlərə borc: {owed}",
   "admins_screen": "🛡 <b>Adminlər</b> ({n})\n\nAdminlər girişi satın alan şəxslərdir: öz kanallarını qoşurlar, gəlirləri isə (komissiya çıxılmaqla) balanslarına yazılır.",
   "btn_add_admin": "➕ Admin əlavə et",
@@ -300,7 +280,6 @@
   "already_processed": "Bu sorğu artıq işlənib.",
   "wd_marked_paid": "✅ #{id} çıxarışı ödənildi kimi qeyd edildi. Adminə xəbər verildi.",
   "wd_marked_rejected": "❌ #{id} çıxarışı rədd edildi. Adminə xəbər verildi.",
-
   "find_user_prompt": "🔎 İstifadəçinin ID-sini və ya @username-ni göndərin, yaxud ondan mesaj yönləndirin.",
   "user_card": "👤 <b>İstifadəçi</b>\n\n{user}\nRol: {role}\nDil: {lang}\nQoşulub: {since}\nSon aktivlik: {seen}\n\n💳 Aktiv abunəliklər: {subs}\n💰 Xərcləyib: {spent}\n🎁 Dəvət edib: {refs}\n🚫 Bloklanıb: {banned}\n⛔️ Botu bloklayıb: {blocked}",
   "role_owner": "👑 Sahib",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Blokla",
   "btn_unban": "✅ Blokdan çıxar",
   "btn_find_another": "🔎 Başqasını tap",
-
   "settings_screen": "⚙️ <b>Ayarlar</b>\n\n🌐 Standart dil: {lang} · aktiv: {langs}\n🏦 Platforma komissiyası: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minimum çıxarış: {min}\n⏳ Qazancın saxlanması: {hold} gün\n🔔 Bitmə xatırlatmaları (neçə gün əvvəl): {reminders}\n👤 Sahibin kontaktı: {contact}\n💎 Crypto Bot: {crypto}\n📨 Satış bildirişləri: {notify}\n🛠 Texniki iş rejimi: {maintenance}",
   "btn_languages": "🌐 Dillər",
   "btn_set_commission": "🏦 Komissiya",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Satış mətni</b>\n\nBotu açan kənar şəxslər (girişi olmayanlar) bu mətni görür. Standart mətn və istəsəniz, hər dil üçün ayrıca versiya təyin edin.",
   "sales_prompt": "📝 <b>Satış mətni: {lang}</b>\n\nHazırkı:\n{current}\n\nYeni mətni göndərin (formatlama saxlanılır).",
   "sales_builtin": "daxili mətn",
-
   "bc_choose": "📣 <b>Toplu mesaj</b>\n\nMesajı kimin alacağını seçin:",
   "bc_all": "👥 Bütün istifadəçilər",
   "bc_admins": "🛡 Adminlər",

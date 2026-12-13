@@ -18,7 +18,7 @@ async function main() {
   scheduler.start(bot.telegram);
   console.log(`✅ Accessly is running as @${me.username} (owner ${OWNER_ID})`);
   await bot.launch({
-    allowedUpdates: ['message', 'callback_query', 'my_chat_member', 'chat_join_request', 'pre_checkout_query'],
+    allowedUpdates: ['message', 'callback_query', 'my_chat_member', 'chat_member', 'chat_join_request', 'pre_checkout_query'],
   });
 }
 

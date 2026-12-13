@@ -178,6 +178,10 @@ const step = (name) => console.log(`• ${name}`);
   });
   const ch = db.get('SELECT * FROM channels WHERE chat_id = ?', CHAT);
   assert(ch && ch.owner_id === ADMIN && ch.bot_ok === 1 && ch.invite_link);
+  const report = last('sendMessage', ADMIN);
+  assert(report.payload.text.includes(ch.invite_link), 'admin receives the join link');
+  assert(buttons(report).some((b) => b.startsWith('https://t.me/share/url')), 'share button');
+  assert(calls.some((c) => c.method === 'createChatInviteLink' && c.payload.creates_join_request === true), 'join-request type link');
 
   // 5. Plans
   step('admin creates plan 30d / 100⭐ / $2.50');
@@ -255,6 +259,7 @@ const step = (name) => console.log(`• ${name}`);
   assert.strictEqual(db.val('SELECT COUNT(*) AS c FROM referrals WHERE inviter_id = ?', BUYER), 3);
   const sub2 = db.get('SELECT * FROM subscriptions WHERE id = ?', sub.id);
   assert(sub2.expires_at >= sub.expires_at + 7 * 86400 - 5, 'referral reward extended subscription');
+  assert(last('sendMessage', ADMIN).payload.text.includes('🎁'), 'admin notified about referral reward');
   step('existing user via ref link is not counted');
   await send(OWNER, `/start r${ch.id}_${BUYER}`);
   assert.strictEqual(db.val('SELECT COUNT(*) AS c FROM referrals WHERE inviter_id = ?', BUYER), 3);
@@ -340,6 +345,34 @@ const step = (name) => console.log(`• ${name}`);
   await press(ADMIN, `c:ug:${ch.id}`);
   await send(ADMIN, `${BUYER} 0`);
   assert(db.get(`SELECT * FROM subscriptions WHERE user_id = ? AND status = 'active' AND expires_at IS NULL`, BUYER));
+  const personal = db.get(`SELECT * FROM invite_links WHERE user_id = ? AND status = 'active'`, BUYER);
+  assert(personal, 'personal one-time link recorded');
+  assert(calls.some((c) => c.method === 'createChatInviteLink' && c.payload.member_limit === 1 && c.payload.name === `u${BUYER}`));
+
+  step('someone else uses the personal link → removed, owner of the link gets a new one');
+  const chatMember = (uid, link) =>
+    bot.handleUpdate({
+      update_id: updateId++,
+      chat_member: {
+        chat: { id: CHAT, type: 'channel', title: 'Premium Signals' },
+        from: user(uid),
+        date: 0,
+        old_chat_member: { status: 'left', user: user(uid) },
+        new_chat_member: { status: 'member', user: user(uid) },
+        invite_link: { invite_link: link, creator: bot.botInfo, creates_join_request: false, is_primary: false, is_revoked: false, member_limit: 1 },
+      },
+    });
+  members[`${CHAT}:888`] = 'member';
+  await chatMember(888, personal.link);
+  assert.strictEqual(db.get('SELECT status FROM invite_links WHERE link = ?', personal.link).status, 'abused');
+  assert(calls.some((c) => c.method === 'banChatMember' && c.payload.user_id === 888), 'intruder removed');
+  const fresh = db.get(`SELECT * FROM invite_links WHERE user_id = ? AND status = 'active'`, BUYER);
+  assert(fresh && fresh.link !== personal.link, 'new personal link issued');
+  assert(last('sendMessage', BUYER).payload.text.includes('⚠️'));
+
+  step('rightful user joins with the new link → marked used');
+  await chatMember(BUYER, fresh.link);
+  assert.strictEqual(db.get('SELECT status FROM invite_links WHERE link = ?', fresh.link).status, 'used');
 
   step('crypto: owner connects Crypto Pay, user pays via CryptoBot, check button grants access');
   const invoices = {};

@@ -1,6 +1,6 @@
 // "Invite N friends → join for free" mechanics.
 const { get, run, val, tx } = require('../db');
-const { now, esc, fmtDate, displayName } = require('../utils');
+const { now, esc, fmtDate, displayName, mention } = require('../utils');
 const { t } = require('../i18n');
 const { safeSend } = require('../ui');
 const users = require('./users');
@@ -50,6 +50,17 @@ async function register(telegram, ch, inviterId, invitee) {
   if (rewarded) {
     const until = rewarded.expires_at ? fmtDate(rewarded.expires_at) : t(lang, 'dur_forever');
     await access.deliver(telegram, inviterId, ch, lang, { prefix: t(lang, 'ref_reward', { title: esc(ch.title), until }) });
+    const al = users.langOf(ch.owner_id);
+    await safeSend(
+      telegram,
+      ch.owner_id,
+      t(al, 'notify_ref_reward', {
+        user: mention(inviter),
+        title: esc(ch.title),
+        n: ch.ref_required,
+        until: rewarded.expires_at ? fmtDate(rewarded.expires_at) : t(al, 'dur_forever'),
+      }),
+    );
   } else {
     const p = progress(inviterId, ch);
     await safeSend(telegram, inviterId, t(lang, 'ref_new', { name: esc(displayName(invitee)), have: p.have, need: p.need, title: esc(ch.title) }));

@@ -15,12 +15,10 @@
   "cmd_withdraw": "Solicită o plată",
   "cmd_subscriptions": "Abonamentele mele",
   "cmd_invite": "Invită prieteni și intră gratuit",
-
   "dur_forever": "Pe viață",
   "dur_days": "{n} zile",
   "dur_months": "{n} lun.",
   "dur_years": "{n} an(i)",
-
   "btn_back": "⬅️ Înapoi",
   "btn_cancel": "✖️ Anulează",
   "btn_confirm": "✅ Confirmă",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistici",
   "btn_settings": "⚙️ Setări",
   "btn_broadcast": "📣 Mesaj în masă",
-
   "choose_language": "🌐 <b>Alege limba</b>",
   "language_set": "✅ Limba a fost schimbată",
   "banned": "⛔️ Accesul tău la acest bot a fost restricționat.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Trimite un număr de la 0 la 100.",
   "invalid_value": "⚠️ Această valoare nu este validă. Încearcă din nou.",
   "text_expected": "⚠️ Trimite un mesaj text.",
-
   "sales_default": "👋 Salut, {name}!\n\n<b>Accessly</b> transformă canalul sau grupul tău Telegram într-o afacere cu abonamente plătite:\n\n• 🔐 Aprobarea automată a cererilor de aderare\n• ⭐ Plăți cu Telegram Stars\n• 💎 Plăți în cripto prin Crypto Bot\n• 🎁 Program de recomandare «Invită prieteni — intră gratuit»\n• ⏳ Abonamente cu termen, cu eliminare automată și mementouri\n• 📊 Statistici, mesaje în masă și plăți în TON\n\nAcest bot este disponibil doar pe bază de invitație. Contactează proprietarul pentru a obține acces 👇",
   "btn_contact_owner": "💬 Contactează proprietarul",
   "btn_request_access": "📝 Solicită acces",
   "request_sent": "✅ Cererea ta a fost trimisă. Proprietarul te va contacta în curând.",
   "request_already": "⏳ Ai trimis deja o cerere. Te rugăm să aștepți răspunsul proprietarului.",
   "help_guest": "ℹ️ <b>Accessly</b> este un bot pentru vânzarea accesului la canale și grupuri Telegram.\n\nPentru a-l folosi, contactează proprietarul și obține acces. Dacă ai fost invitat într-un canal, deschide linkul primit de la canal.",
-
   "user_home": "👋 Salut, {name}!\n\nAici îți poți gestiona abonamentele și poți invita prieteni pentru a primi acces gratuit.",
   "btn_my_subs": "📋 Abonamentele mele",
   "btn_invite": "🎁 Invită prieteni",
   "help_user": "ℹ️ <b>Cum funcționează</b>\n\n1. Trimite o cerere de aderare la un canal — botul îți va scrie cu opțiunile.\n2. Plătește cu ⭐ Telegram Stars sau 💎 cripto, ori invită prieteni ca să intri gratuit.\n3. Cererea ta este aprobată automat imediat după plată.\n\n/subscriptions — abonamentele tale și datele lor de expirare\n/invite — linkurile tale de invitație\n/language — schimbă limba",
-
   "subs_title": "📋 <b>Abonamentele tale</b>",
   "subs_empty": "Nu ai încă niciun abonament.\n\nTrimite o cerere de aderare la un canal care folosește acest bot pentru a începe.",
   "sub_until": "activ până la {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Acordat de admin",
   "invite_choose": "🎁 <b>Invită prieteni</b>\n\nAlege un canal pentru a obține linkul tău personal de invitație:",
   "invite_empty": "Încă nu există canale cu program de invitații disponibile pentru tine.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nPentru a te alătura, alege una dintre opțiunile de mai jos 👇",
   "offer_unavailable": "⏳ Aderarea este temporar indisponibilă. Încearcă din nou mai târziu.",
   "btn_free": "🎁 Gratuit — invită {n} prieteni",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Factura nu a putut fi creată. Încearcă din nou mai târziu.",
   "pay_invalid": "Această factură nu mai este valabilă. Creează una nouă.",
   "pay_success": "🎉 <b>Plată primită!</b>\n\n📢 {title}\n📅 Valabil până la: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Intră gratuit în «{title}»</b>\n\nInvită <b>{need}</b> prieteni folosind linkul tău personal și primești <b>{days}</b> de acces gratuit.\n\nProgres: {bar}\n\n🔗 Linkul tău:\n<code>{link}</code>\n\nSunt luați în calcul doar utilizatorii noi care deschid botul prin linkul tău.",
   "ref_share_text": "Intră în «{title}» împreună cu mine 👇",
   "ref_already_active": "✅ Ai deja un abonament activ — invitațiile noi îl vor prelungi.",
   "btn_share": "📤 Distribuie linkul",
   "ref_new": "👤 {name} a intrat în «{title}» prin linkul tău.\nProgres: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Ai invitat suficienți prieteni!</b>\n\n📢 {title}\n📅 Acces gratuit până la: <b>{until}</b>",
-
   "access_granted": "✅ <b>Acces acordat!</b> Acum ești membru al «{title}».",
   "access_link": "✅ <b>Acces acordat!</b>\n\nFolosește acest link personal de unică folosință pentru a intra în «{title}» (valabil 24 de ore):",
   "access_failed": "⚠️ Plata a fost primită, dar botul nu te-a putut adăuga automat în «{title}». Contactează adminul canalului — abonamentul tău este salvat.",
   "btn_open_channel": "📢 Deschide canalul",
   "btn_join_now": "🚪 Intră acum",
-
+  "link_used_by_other": "⚠️ Linkul tău personal către «{title}» a fost folosit de altcineva. Acea persoană a fost eliminată — iată un link nou doar pentru tine.",
   "sub_reminder": "⏰ Abonamentul tău la <b>{title}</b> se încheie în <b>{days}</b> zi(le) — {date}.\n\nReînnoiește-l acum ca să nu pierzi accesul.",
   "sub_expired": "⌛️ Abonamentul tău la <b>{title}</b> s-a încheiat și accesul a fost închis.\n\nÎl poți reînnoi oricând 👇",
-
   "owner_panel": "👑 <b>Panoul proprietarului</b>\n\n👥 Utilizatori: <b>{users}</b>\n🛡 Admini: <b>{admins}</b>\n📢 Canale: <b>{channels}</b>\n💳 Abonamente active: <b>{subs}</b>\n💸 Plăți în așteptare: <b>{pending}</b>",
   "btn_admins": "🛡 Admini",
   "btn_all_channels": "📢 Toate canalele",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Canalele mele",
   "btn_add_channel": "➕ Adaugă canal",
   "help_owner": "ℹ️ <b>Ghidul proprietarului</b>\n\n• /admins — adaugă admini (persoane care au cumpărat acces), setează-le comisionul, blochează-i\n• /channels — toate canalele conectate\n• /withdrawals — aprobă plățile: trimite TON manual, apoi marchează ca plătit\n• /settings — limbi, comision, cursul Stars, Crypto Bot, texte, mentenanță\n• /stats — statisticile platformei\n• /broadcast — scrie utilizatorilor, adminilor sau abonaților\n• /users — găsește un utilizator, interzice, fă admin\n\nPoți conecta și propriile canale — veniturile lor sunt 100% ale tale.",
-
   "admin_panel": "🛡 <b>Panoul adminului</b>\n\n📢 Canale: <b>{channels}</b>\n💳 Abonați activi: <b>{subs}</b>\n💰 Sold disponibil: <b>{balance}</b>",
   "btn_balance": "💰 Sold",
   "help_admin": "ℹ️ <b>Primii pași</b>\n\n1. /addchannel — adaugă botul în canalul tău ca admin cu drepturile «Invitare utilizatori» și «Blocare utilizatori».\n2. Deschide setările canalului: adaugă media, un text și planuri de abonament (Stars și/sau USD).\n3. Distribuie linkul de aderare al botului din «🔗 Linkuri». Fiecare cerere de aderare primește automat oferta ta.\n4. După plată, utilizatorul este aprobat; când abonamentul se încheie, este eliminat automat.\n\n💰 Veniturile ajung în soldul tău (minus comisionul platformei). Solicită o plată în TON cu /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Deschide panoul",
   "you_blocked": "⛔️ Accesul tău de admin a fost suspendat. Contactează proprietarul pentru detalii.",
   "you_unblocked": "✅ Accesul tău de admin a fost restabilit.",
-
   "my_channels": "📢 <b>Canalele tale</b> ({n})\n\n🟢 funcționează · 🔴 necesită atenție · ⏸ în pauză",
   "my_channels_empty": "📢 Nu ai conectat încă niciun canal.\n\nApasă «Adaugă canal» pentru a începe.",
   "add_channel_help": "➕ <b>Conectează un canal sau un grup</b>\n\n1. Apasă un buton de mai jos și alege canalul/grupul tău.\n2. Adaugă botul ca admin cu aceste drepturi:\n   • <b>Invitare utilizatori prin link</b> (obligatoriu)\n   • <b>Blocare utilizatori</b> (pentru a elimina abonații expirați)\n3. Botul va verifica totul și îți va scrie.\n\nAlternativ, redirecționează aici orice postare din canal sau trimite @username-ul ori ID-ul acestuia.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: drepturile botului s-au schimbat</b>",
   "bot_lost_rights": "⚠️ Botul a pierdut drepturile de admin în <b>{title}</b> sau a fost eliminat. Cererile de aderare nu mai sunt procesate. Adaugă din nou botul ca admin.",
   "btn_open_settings": "⚙️ Setările canalului",
-
+  "channel_share_link": "🔗 <b>Linkul tău de aderare</b> (un link cu cerere de aderare — botul procesează automat fiecare cerere):\n<code>{link}</code>\n\n🤖 Linkul botului (deschide direct oferta):\n<code>{botlink}</code>\n\nDistribuie unul dintre aceste linkuri ca să începi să obții abonați.",
+  "btn_share_link": "📤 Distribuie linkul",
   "chk_admin": "Botul este admin și poate aproba cererile de aderare",
   "chk_ban": "Botul poate elimina abonații expirați («Blocare utilizatori»)",
   "chk_plans": "Planuri active: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ La canal",
   "recheck_ok": "✅ Totul este în regulă",
   "recheck_bad": "⚠️ Botul are nevoie de drepturi de admin cu «Invitare utilizatori prin link».",
-
   "media_prompt": "🖼 <b>Media ofertei</b>\n\nActual: {current}\n\nTrimite o fotografie, un videoclip sau un GIF. Dacă adaugi o descriere, aceasta va fi salvată ca text implicit.",
   "media_none": "niciunul",
   "media_photo": "fotografie",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media salvată.",
   "media_saved_with_caption": "✅ Media și textul au fost salvate.",
   "btn_remove_media": "🗑 Elimină media",
-
   "caption_langs": "✏️ <b>Textul ofertei — {title}</b>\n\nSetează un text implicit și, opțional, texte separate pentru fiecare limbă. Utilizatorii văd textul în limba lor, altfel pe cel implicit.",
   "lang_default_all": "🌍 Implicit (toate limbile)",
   "caption_prompt": "✏️ <b>Text: {lang}</b>\n\nActual:\n{current}\n\nTrimite noul text. Formatarea (îngroșat, cursiv, linkuri etc.) se păstrează. Maximum {limit} caractere.",
   "caption_not_set": "nesetat — se folosește textul standard",
   "caption_too_long": "⚠️ Prea lung: {len} caractere (max. {limit}).",
   "caption_saved": "✅ Text salvat. Mai sus vezi cum va arăta.",
-
   "plans_screen": "💳 <b>Planuri — {title}</b>\n\n{list}\n\nFiecare plan are o perioadă și prețuri în ⭐ Stars și/sau USD (plătite în cripto). Un plan fără preț pentru o metodă nu va fi afișat pentru aceasta.",
   "plans_empty": "Încă nu există planuri.",
   "btn_add_plan": "➕ Adaugă plan",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Trimite noua perioadă în zile (0 = pe viață):",
   "plan_edit_stars": "⭐ Trimite noul preț în Stars (0 = nu accepta Stars):",
   "plan_edit_usd": "💵 Trimite noul preț în USD (0 = nu accepta cripto):",
-
   "ref_settings": "🎁 <b>Program de invitații — {title}</b>\n\nStare: {status}\nPrieteni necesari: <b>{need}</b>\nAcces gratuit: <b>{days}</b>\n\n👥 Utilizatori invitați: {invited}\n🎟 Accese gratuite acordate: {rewarded}",
   "btn_ref_toggle": "Program de invitații",
   "btn_ref_need": "👥 Prieteni: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Plățile în cripto nu au fost încă configurate de proprietar. Butonul va apărea după configurare.",
   "preview_sent": "👁 Previzualizare trimisă",
   "preview_failed": "⚠️ Previzualizarea nu a putut fi afișată: {error}",
-
   "channel_stats": "📊 <b>Statistici — {title}</b>\n\n💳 Abonați activi: <b>{active}</b>\n📈 Toate abonamentele: {total} (încheiate: {expired})\n📥 Cereri de aderare: {requests} (în așteptare: {pending})\n🎯 Conversie: {conv}\n🎁 Invitați prin recomandare: {refs}\n\n⭐ Plăți în Stars: {stars_n} ({stars_sum} ⭐)\n💎 Plăți în cripto: {crypto_n} ({crypto_sum})\n\n💰 Venituri azi: {today}\n💰 Venituri 30 de zile: {month}\n💰 Venituri totale: <b>{gross}</b>\n💵 Partea ta: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Abonați — {title}</b>\n\nActivi: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Exportă CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Acces acordat lui {user} până la {until}.",
   "grant_link_for_admin": "Dacă utilizatorul nu a pornit botul, trimite-i acest link de unică folosință:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Ți s-a acordat acces la «{title}»</b> până la {until}.",
-
   "links_screen": "🔗 <b>Linkuri — {title}</b>\n\n<b>Link de aderare (cererile sunt procesate de bot):</b>\n<code>{link}</code>\n\n<b>Linkul botului (deschide direct oferta):</b>\n<code>{botlink}</code>\n\nDistribuie oricare dintre ele. Funcționează și orice alt link de tip «cerere de aderare» al canalului.",
   "link_missing": "necreat — verifică drepturile botului",
   "btn_regenerate": "♻️ Creează un nou link de aderare",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Deconectezi <b>{title}</b>?\n\nBotul va părăsi canalul și nu va mai procesa cererile de aderare. Membrii existenți nu vor fi eliminați.",
   "btn_yes_remove": "✅ Da, deconectează",
   "channel_removed": "✅ Canalul a fost deconectat.",
-
   "admin_stats": "📊 <b>Statisticile tale</b>\n\n📢 Canale: {channels}\n💳 Abonați activi: <b>{active}</b>\n📈 Toate abonamentele: {total}\n📥 Cereri de aderare: {requests}\n🛒 Plăți: {payments}\n🎁 Aderări prin recomandare: {refs}\n\n💵 Câștigurile tale:\n• Azi: {today}\n• 7 zile: {week}\n• 30 de zile: {month}\n• Total: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Soldul tău</b>\n\n📈 Vânzări brute: {gross}\n🏦 Comisionul platformei: {commission}%\n💵 Câștigurile tale: {earned}\n⏳ Reținut ({hold_days} z): {hold}\n🕐 Plăți în curs: {pending}\n✅ Plătit: {paid}\n\n💎 <b>Disponibil: {available}</b>{ton}\n\n👛 Portofel TON: {wallet}\nPlată minimă: {min}",
   "wallet_not_set": "nesetat",
   "btn_withdraw": "💸 Solicită plata",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Istoricul plăților</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Plata nr. {id} a fost efectuată</b>\n\nSumă: {amount}\nTranzacție: {tx}",
   "wd_rejected_admin": "❌ <b>Plata nr. {id} a fost respinsă</b>\n\nSumă: {amount}\nMotiv: {reason}\n\nSuma a fost returnată în soldul tău.",
-
   "notify_sale": "💰 <b>Plată nouă!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Partea ta: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Vânzare pe platformă</b>\n\n👤 {user}\n🛡 Admin: {admin}\n📢 {title}\n💳 {amount}\n🏦 Comision: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Acces gratuit prin invitații</b>\n\n👤 {user}\n📢 {title}\n👥 Prieteni invitați: {n}\n📅 Până la: {until}",
   "owner_access_request": "📝 <b>Cerere de acces</b>\n\n👤 {user}\n🌐 {lang}\n\nAcest utilizator vrea să folosească botul.",
   "owner_unauthorized_add": "⚠️ {user} a încercat să adauge botul în «{title}» fără acces. Botul a părăsit chatul.",
   "btn_make_admin": "🛡 Fă admin",
-
   "owner_stats": "📊 <b>Statisticile platformei</b>\n\n👥 Utilizatori: <b>{users}</b> (+{today} azi, +{week} în 7 zile)\n⛔️ Au blocat botul: {blocked}\n🛡 Admini: {admins}\n📢 Canale: {channels} (funcționale: {channels_ok})\n💳 Abonamente active: <b>{subs}</b>\n📥 Cereri de aderare: {requests} (în așteptare: {pending_req})\n\n💰 Venituri azi: {rev_today}\n💰 Venituri 7 zile: {rev_week}\n💰 Venituri 30 de zile: {rev_month}\n💰 Venituri totale: <b>{rev_all}</b>\n⭐ Stars primite: {stars} ⭐\n💎 Cripto primite: {crypto}\n🏦 Comision câștigat: <b>{commission}</b>\n\n💸 Plăți în așteptare: {wd_pending}\n✅ Plătit: {wd_paid}\n📌 Datorat adminilor: {owed}",
   "admins_screen": "🛡 <b>Admini</b> ({n})\n\nAdminii sunt persoane care au cumpărat acces: își conectează propriile canale, iar veniturile lor (minus comisionul) ajung în soldul lor.",
   "btn_add_admin": "➕ Adaugă admin",
@@ -300,7 +280,6 @@
   "already_processed": "Această cerere a fost deja procesată.",
   "wd_marked_paid": "✅ Plata nr. {id} a fost marcată ca plătită. Adminul a fost notificat.",
   "wd_marked_rejected": "❌ Plata nr. {id} a fost respinsă. Adminul a fost notificat.",
-
   "find_user_prompt": "🔎 Trimite ID-ul sau @username-ul unui utilizator ori redirecționează un mesaj de la el.",
   "user_card": "👤 <b>Utilizator</b>\n\n{user}\nRol: {role}\nLimbă: {lang}\nÎnscris: {since}\nVăzut ultima dată: {seen}\n\n💳 Abonamente active: {subs}\n💰 Cheltuit: {spent}\n🎁 Invitați: {refs}\n🚫 Interzis: {banned}\n⛔️ A blocat botul: {blocked}",
   "role_owner": "👑 Proprietar",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Interzice",
   "btn_unban": "✅ Ridică interdicția",
   "btn_find_another": "🔎 Caută altul",
-
   "settings_screen": "⚙️ <b>Setări</b>\n\n🌐 Limba implicită: {lang} · activate: {langs}\n🏦 Comisionul platformei: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Plată minimă: {min}\n⏳ Reținerea câștigurilor: {hold} z\n🔔 Mementouri de expirare (zile înainte): {reminders}\n👤 Contactul proprietarului: {contact}\n💎 Crypto Bot: {crypto}\n📨 Notificări de vânzare: {notify}\n🛠 Mentenanță: {maintenance}",
   "btn_languages": "🌐 Limbi",
   "btn_set_commission": "🏦 Comision",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Text de vânzare</b>\n\nAcesta este ce văd străinii (persoanele fără acces) când deschid botul. Setează un text implicit și, opțional, versiuni pentru fiecare limbă.",
   "sales_prompt": "📝 <b>Text de vânzare: {lang}</b>\n\nActual:\n{current}\n\nTrimite noul text (formatarea se păstrează).",
   "sales_builtin": "text încorporat",
-
   "bc_choose": "📣 <b>Mesaj în masă</b>\n\nAlege cine va primi mesajul:",
   "bc_all": "👥 Toți utilizatorii",
   "bc_admins": "🛡 Admini",

@@ -15,12 +15,10 @@
   "cmd_withdraw": "Sol·licita un pagament",
   "cmd_subscriptions": "Les meves subscripcions",
   "cmd_invite": "Convida amics i entra gratis",
-
   "dur_forever": "De per vida",
   "dur_days": "{n} dies",
   "dur_months": "{n} mes.",
   "dur_years": "{n} any.",
-
   "btn_back": "⬅️ Enrere",
   "btn_cancel": "✖️ Cancel·la",
   "btn_confirm": "✅ Confirma",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Estadístiques",
   "btn_settings": "⚙️ Configuració",
   "btn_broadcast": "📣 Difusió",
-
   "choose_language": "🌐 <b>Tria el teu idioma</b>",
   "language_set": "✅ Idioma canviat",
   "banned": "⛔️ El teu accés a aquest bot s'ha restringit.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Envia un nombre del 0 al 100.",
   "invalid_value": "⚠️ Aquest valor no és vàlid. Torna-ho a provar.",
   "text_expected": "⚠️ Envia un missatge de text.",
-
   "sales_default": "👋 Hola, {name}!\n\n<b>Accessly</b> converteix el teu canal o grup de Telegram en un negoci de subscripcions de pagament:\n\n• 🔐 Aprovació automàtica de les sol·licituds per unir-se\n• ⭐ Pagaments amb Telegram Stars\n• 💎 Pagaments en cripto amb Crypto Bot\n• 🎁 Programa de referits «Convida amics — entra gratis»\n• ⏳ Subscripcions temporals amb expulsió automàtica i recordatoris\n• 📊 Estadístiques, difusions i pagaments en TON\n\nAquest bot només està disponible amb invitació. Contacta amb el propietari per obtenir accés 👇",
   "btn_contact_owner": "💬 Contacta amb el propietari",
   "btn_request_access": "📝 Sol·licita accés",
   "request_sent": "✅ S'ha enviat la sol·licitud. El propietari et contactarà aviat.",
   "request_already": "⏳ Ja has enviat una sol·licitud. Espera la resposta del propietari.",
   "help_guest": "ℹ️ <b>Accessly</b> és un bot per vendre l'accés a canals i grups de Telegram.\n\nPer fer-lo servir, contacta amb el propietari i obtén accés. Si t'han convidat a un canal, obre l'enllaç que has rebut del canal.",
-
   "user_home": "👋 Hola, {name}!\n\nAquí pots gestionar les teves subscripcions i convidar amics per obtenir accés gratuït.",
   "btn_my_subs": "📋 Les meves subscripcions",
   "btn_invite": "🎁 Convida amics",
   "help_user": "ℹ️ <b>Com funciona</b>\n\n1. Envia una sol·licitud per unir-te a un canal — el bot t'escriurà amb les opcions.\n2. Paga amb ⭐ Telegram Stars o 💎 cripto, o convida amics per entrar gratis.\n3. La teva sol·licitud s'aprova automàticament just després del pagament.\n\n/subscriptions — les teves subscripcions i les dates de venciment\n/invite — els teus enllaços d'invitació\n/language — canvia l'idioma",
-
   "subs_title": "📋 <b>Les teves subscripcions</b>",
   "subs_empty": "Encara no tens cap subscripció.\n\nEnvia una sol·licitud per unir-te a un canal que faci servir aquest bot per començar.",
   "sub_until": "activa fins al {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Concedit per un administrador",
   "invite_choose": "🎁 <b>Convida amics</b>\n\nTria un canal per obtenir el teu enllaç d'invitació personal:",
   "invite_empty": "Encara no hi ha canals amb programa d'invitacions disponibles per a tu.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nPer unir-te, tria una de les opcions següents 👇",
   "offer_unavailable": "⏳ Ara mateix no és possible unir-se. Torna-ho a provar més tard.",
   "btn_free": "🎁 Gratis — convida {n} amics",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ No s'ha pogut crear la factura. Torna-ho a provar més tard.",
   "pay_invalid": "Aquesta factura ja no és vàlida. Crea'n una de nova.",
   "pay_success": "🎉 <b>Pagament rebut!</b>\n\n📢 {title}\n📅 Vàlid fins al: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Uneix-te a «{title}» gratis</b>\n\nConvida <b>{need}</b> amics amb el teu enllaç personal i obtén <b>{days}</b> d'accés gratuït.\n\nProgrés: {bar}\n\n🔗 El teu enllaç:\n<code>{link}</code>\n\nNomés es compten els usuaris nous que obren el bot amb el teu enllaç.",
   "ref_share_text": "Uneix-te a «{title}» amb mi 👇",
   "ref_already_active": "✅ Ja tens una subscripció activa — les noves invitacions l'allargaran.",
   "btn_share": "📤 Comparteix l'enllaç",
   "ref_new": "👤 {name} s'ha unit a «{title}» amb el teu enllaç.\nProgrés: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Has convidat prou amics!</b>\n\n📢 {title}\n📅 Accés gratuït fins al: <b>{until}</b>",
-
   "access_granted": "✅ <b>Accés concedit!</b> Ara ets membre de «{title}».",
   "access_link": "✅ <b>Accés concedit!</b>\n\nFes servir aquest enllaç personal d'un sol ús per unir-te a «{title}» (vàlid durant 24 hores):",
   "access_failed": "⚠️ Hem rebut el pagament, però el bot no t'ha pogut afegir a «{title}» automàticament. Contacta amb l'administrador del canal — la teva subscripció està desada.",
   "btn_open_channel": "📢 Obre el canal",
   "btn_join_now": "🚪 Uneix-t'hi ara",
-
+  "link_used_by_other": "⚠️ Algú altre ha fet servir el teu enllaç personal a «{title}». Aquesta persona ha estat expulsada — aquí tens un enllaç nou només per a tu.",
   "sub_reminder": "⏰ La teva subscripció a <b>{title}</b> s'acaba d'aquí a <b>{days}</b> dia/dies — {date}.\n\nRenova-la ara per no perdre l'accés.",
   "sub_expired": "⌛️ La teva subscripció a <b>{title}</b> s'ha acabat i s'ha tancat l'accés.\n\nPots renovar-la en qualsevol moment 👇",
-
   "owner_panel": "👑 <b>Tauler del propietari</b>\n\n👥 Usuaris: <b>{users}</b>\n🛡 Administradors: <b>{admins}</b>\n📢 Canals: <b>{channels}</b>\n💳 Subscripcions actives: <b>{subs}</b>\n💸 Pagaments pendents: <b>{pending}</b>",
   "btn_admins": "🛡 Administradors",
   "btn_all_channels": "📢 Tots els canals",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Els meus canals",
   "btn_add_channel": "➕ Afegeix un canal",
   "help_owner": "ℹ️ <b>Guia del propietari</b>\n\n• /admins — afegeix administradors (persones que han comprat l'accés), defineix-ne la comissió, bloqueja'ls\n• /channels — tots els canals connectats\n• /withdrawals — aprova pagaments: envia TON manualment i després marca'l com a pagat\n• /settings — idiomes, comissió, tipus de canvi de Stars, Crypto Bot, textos, manteniment\n• /stats — estadístiques de la plataforma\n• /broadcast — escriu a usuaris, administradors o subscriptors\n• /users — cerca un usuari, bandeja'l, fes-lo administrador\n\nTambé pots connectar els teus propis canals — el 100% dels ingressos és teu.",
-
   "admin_panel": "🛡 <b>Tauler d'administrador</b>\n\n📢 Canals: <b>{channels}</b>\n💳 Subscriptors actius: <b>{subs}</b>\n💰 Saldo disponible: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Primers passos</b>\n\n1. /addchannel — afegeix el bot al teu canal com a administrador amb els permisos «Convidar usuaris» i «Bandejar usuaris».\n2. Obre la configuració del canal: afegeix multimèdia, un text i plans de subscripció (Stars i/o USD).\n3. Comparteix l'enllaç d'unió del bot des de «🔗 Enllaços». Cada sol·licitud per unir-se rep la teva oferta automàticament.\n4. Després del pagament, l'usuari s'aprova; quan s'acaba la subscripció, s'expulsa automàticament.\n\n💰 Els ingressos van al teu saldo (menys la comissió de la plataforma). Sol·licita un pagament en TON amb /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Obre el tauler",
   "you_blocked": "⛔️ El teu accés d'administrador s'ha suspès. Contacta amb el propietari per a més detalls.",
   "you_unblocked": "✅ S'ha restablert el teu accés d'administrador.",
-
   "my_channels": "📢 <b>Els teus canals</b> ({n})\n\n🟢 funciona · 🔴 requereix atenció · ⏸ en pausa",
   "my_channels_empty": "📢 Encara no has connectat cap canal.\n\nToca «Afegeix un canal» per començar.",
   "add_channel_help": "➕ <b>Connecta un canal o grup</b>\n\n1. Toca un dels botons de sota i tria el teu canal/grup.\n2. Afegeix el bot com a administrador amb aquests permisos:\n   • <b>Convidar usuaris amb enllaç</b> (obligatori)\n   • <b>Bandejar usuaris</b> (per expulsar subscriptors vençuts)\n3. El bot ho comprovarà tot i t'escriurà.\n\nTambé pots reenviar aquí qualsevol publicació del canal, o enviar-ne l'@username o l'ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>«{title}»: han canviat els permisos del bot</b>",
   "bot_lost_rights": "⚠️ El bot ha perdut els permisos d'administrador a <b>{title}</b> o n'ha estat eliminat. Les sol·licituds per unir-se ja no es processen. Torna a afegir el bot com a administrador.",
   "btn_open_settings": "⚙️ Configuració del canal",
-
+  "channel_share_link": "🔗 <b>El teu enllaç d'unió</b> (un enllaç amb sol·licitud d'unió — el bot gestiona cada sol·licitud automàticament):\n<code>{link}</code>\n\n🤖 Enllaç del bot (obre l'oferta directament):\n<code>{botlink}</code>\n\nComparteix un d'aquests enllaços per començar a aconseguir subscriptors.",
+  "btn_share_link": "📤 Compartir l'enllaç",
   "chk_admin": "El bot és administrador i pot aprovar sol·licituds per unir-se",
   "chk_ban": "El bot pot expulsar subscriptors vençuts («Bandejar usuaris»)",
   "chk_plans": "Plans actius: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Al canal",
   "recheck_ok": "✅ Tot és correcte",
   "recheck_bad": "⚠️ El bot necessita permisos d'administrador amb «Convidar usuaris amb enllaç».",
-
   "media_prompt": "🖼 <b>Multimèdia de l'oferta</b>\n\nActual: {current}\n\nEnvia una foto, un vídeo o un GIF. Si hi afegeixes una llegenda, es desarà com a text per defecte.",
   "media_none": "cap",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Multimèdia desada.",
   "media_saved_with_caption": "✅ Multimèdia i text desats.",
   "btn_remove_media": "🗑 Elimina la multimèdia",
-
   "caption_langs": "✏️ <b>Text de l'oferta — {title}</b>\n\nDefineix un text per defecte i, opcionalment, textos diferents per a cada idioma. Els usuaris veuen el text en el seu idioma o, si no n'hi ha, el text per defecte.",
   "lang_default_all": "🌍 Per defecte (tots els idiomes)",
   "caption_prompt": "✏️ <b>Text: {lang}</b>\n\nActual:\n{current}\n\nEnvia el text nou. Es conserva el format (negreta, cursiva, enllaços, etc.). Màxim {limit} caràcters.",
   "caption_not_set": "no definit — s'utilitza el text estàndard",
   "caption_too_long": "⚠️ Massa llarg: {len} caràcters (màxim {limit}).",
   "caption_saved": "✅ Text desat. A dalt pots veure com quedarà.",
-
   "plans_screen": "💳 <b>Plans — {title}</b>\n\n{list}\n\nCada pla té un període i preus en ⭐ Stars i/o USD (pagats en cripto). Un pla sense preu per a un mètode no es mostrarà per a aquest mètode.",
   "plans_empty": "Encara no hi ha plans.",
   "btn_add_plan": "➕ Afegeix un pla",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Envia el període nou en dies (0 = de per vida):",
   "plan_edit_stars": "⭐ Envia el preu nou en Stars (0 = no acceptar Stars):",
   "plan_edit_usd": "💵 Envia el preu nou en USD (0 = no acceptar cripto):",
-
   "ref_settings": "🎁 <b>Programa d'invitacions — {title}</b>\n\nEstat: {status}\nAmics necessaris: <b>{need}</b>\nAccés gratuït: <b>{days}</b>\n\n👥 Usuaris convidats: {invited}\n🎟 Accessos gratuïts concedits: {rewarded}",
   "btn_ref_toggle": "Programa d'invitacions",
   "btn_ref_need": "👥 Amics: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ El propietari encara no ha configurat els pagaments en cripto. El botó apareixerà quan estiguin configurats.",
   "preview_sent": "👁 Previsualització enviada",
   "preview_failed": "⚠️ No s'ha pogut mostrar la previsualització: {error}",
-
   "channel_stats": "📊 <b>Estadístiques — {title}</b>\n\n💳 Subscriptors actius: <b>{active}</b>\n📈 Totes les subscripcions: {total} (finalitzades: {expired})\n📥 Sol·licituds per unir-se: {requests} (pendents: {pending})\n🎯 Conversió: {conv}\n🎁 Convidats per referits: {refs}\n\n⭐ Pagaments en Stars: {stars_n} ({stars_sum} ⭐)\n💎 Pagaments en cripto: {crypto_n} ({crypto_sum})\n\n💰 Ingressos d'avui: {today}\n💰 Ingressos de 30 dies: {month}\n💰 Ingressos totals: <b>{gross}</b>\n💵 La teva part: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Subscriptors — {title}</b>\n\nActius: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Exporta CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Accés concedit a {user} fins al {until}.",
   "grant_link_for_admin": "Si l'usuari no ha iniciat el bot, envia-li aquest enllaç d'un sol ús:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>T'han concedit accés a «{title}»</b> fins al {until}.",
-
   "links_screen": "🔗 <b>Enllaços — {title}</b>\n\n<b>Enllaç d'unió (el bot processa les sol·licituds):</b>\n<code>{link}</code>\n\n<b>Enllaç del bot (obre l'oferta directament):</b>\n<code>{botlink}</code>\n\nComparteix-ne qualsevol. També funciona qualsevol altre enllaç de «sol·licitud per unir-se» del canal.",
   "link_missing": "no creat — comprova els permisos del bot",
   "btn_regenerate": "♻️ Crea un enllaç d'unió nou",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Vols desconnectar <b>{title}</b>?\n\nEl bot sortirà del canal i deixarà de processar les sol·licituds per unir-se. Els membres actuals no s'expulsaran.",
   "btn_yes_remove": "✅ Sí, desconnecta",
   "channel_removed": "✅ S'ha desconnectat el canal.",
-
   "admin_stats": "📊 <b>Les teves estadístiques</b>\n\n📢 Canals: {channels}\n💳 Subscriptors actius: <b>{active}</b>\n📈 Totes les subscripcions: {total}\n📥 Sol·licituds per unir-se: {requests}\n🛒 Pagaments: {payments}\n🎁 Unions per referits: {refs}\n\n💵 Els teus guanys:\n• Avui: {today}\n• 7 dies: {week}\n• 30 dies: {month}\n• Total: <b>{all}</b>",
-
   "balance_screen": "💰 <b>El teu saldo</b>\n\n📈 Vendes brutes: {gross}\n🏦 Comissió de la plataforma: {commission}%\n💵 Els teus guanys: {earned}\n⏳ Retinguts ({hold_days} d.): {hold}\n🕐 Pagaments en curs: {pending}\n✅ Pagat: {paid}\n\n💎 <b>Disponible: {available}</b>{ton}\n\n👛 Moneder TON: {wallet}\nPagament mínim: {min}",
   "wallet_not_set": "no definit",
   "btn_withdraw": "💸 Sol·licita un pagament",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Historial de pagaments</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Pagament #{id} completat</b>\n\nImport: {amount}\nTransacció: {tx}",
   "wd_rejected_admin": "❌ <b>Pagament #{id} rebutjat</b>\n\nImport: {amount}\nMotiu: {reason}\n\nL'import s'ha retornat al teu saldo.",
-
   "notify_sale": "💰 <b>Pagament nou!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 La teva part: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Venda a la plataforma</b>\n\n👤 {user}\n🛡 Administrador: {admin}\n📢 {title}\n💳 {amount}\n🏦 Comissió: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Accés gratuït per invitacions</b>\n\n👤 {user}\n📢 {title}\n👥 Amics convidats: {n}\n📅 Fins a: {until}",
   "owner_access_request": "📝 <b>Sol·licitud d'accés</b>\n\n👤 {user}\n🌐 {lang}\n\nAquest usuari vol fer servir el bot.",
   "owner_unauthorized_add": "⚠️ {user} ha intentat afegir el bot a «{title}» sense accés. El bot ha sortit del xat.",
   "btn_make_admin": "🛡 Fes administrador",
-
   "owner_stats": "📊 <b>Estadístiques de la plataforma</b>\n\n👥 Usuaris: <b>{users}</b> (+{today} avui, +{week} en 7 dies)\n⛔️ Han bloquejat el bot: {blocked}\n🛡 Administradors: {admins}\n📢 Canals: {channels} (funcionant: {channels_ok})\n💳 Subscripcions actives: <b>{subs}</b>\n📥 Sol·licituds per unir-se: {requests} (pendents: {pending_req})\n\n💰 Ingressos d'avui: {rev_today}\n💰 Ingressos de 7 dies: {rev_week}\n💰 Ingressos de 30 dies: {rev_month}\n💰 Ingressos totals: <b>{rev_all}</b>\n⭐ Stars rebudes: {stars} ⭐\n💎 Cripto rebuda: {crypto}\n🏦 Comissió guanyada: <b>{commission}</b>\n\n💸 Pagaments pendents: {wd_pending}\n✅ Pagat: {wd_paid}\n📌 Deute amb els administradors: {owed}",
   "admins_screen": "🛡 <b>Administradors</b> ({n})\n\nEls administradors són persones que han comprat l'accés: connecten els seus propis canals i els seus ingressos (menys la comissió) van al seu saldo.",
   "btn_add_admin": "➕ Afegeix administrador",
@@ -300,7 +280,6 @@
   "already_processed": "Aquesta sol·licitud ja s'ha processat.",
   "wd_marked_paid": "✅ Pagament #{id} marcat com a pagat. S'ha avisat l'administrador.",
   "wd_marked_rejected": "❌ Pagament #{id} rebutjat. S'ha avisat l'administrador.",
-
   "find_user_prompt": "🔎 Envia l'ID o l'@username d'un usuari, o reenvia un missatge seu.",
   "user_card": "👤 <b>Usuari</b>\n\n{user}\nRol: {role}\nIdioma: {lang}\nRegistrat: {since}\nÚltima activitat: {seen}\n\n💳 Subscripcions actives: {subs}\n💰 Despesa: {spent}\n🎁 Convidats: {refs}\n🚫 Bandejat: {banned}\n⛔️ Ha bloquejat el bot: {blocked}",
   "role_owner": "👑 Propietari",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Bandeja",
   "btn_unban": "✅ Desbandeja",
   "btn_find_another": "🔎 Cerca'n un altre",
-
   "settings_screen": "⚙️ <b>Configuració</b>\n\n🌐 Idioma per defecte: {lang} · actius: {langs}\n🏦 Comissió de la plataforma: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Pagament mínim: {min}\n⏳ Retenció de guanys: {hold} d.\n🔔 Recordatoris de venciment (dies abans): {reminders}\n👤 Contacte del propietari: {contact}\n💎 Crypto Bot: {crypto}\n📨 Avisos de vendes: {notify}\n🛠 Manteniment: {maintenance}",
   "btn_languages": "🌐 Idiomes",
   "btn_set_commission": "🏦 Comissió",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Text de venda</b>\n\nAixò és el que veuen els desconeguts (persones sense accés) quan obren el bot. Defineix un text per defecte i, opcionalment, versions per idioma.",
   "sales_prompt": "📝 <b>Text de venda: {lang}</b>\n\nActual:\n{current}\n\nEnvia el text nou (es conserva el format).",
   "sales_builtin": "text integrat",
-
   "bc_choose": "📣 <b>Difusió</b>\n\nTria qui rebrà el missatge:",
   "bc_all": "👥 Tots els usuaris",
   "bc_admins": "🛡 Administradors",

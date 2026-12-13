@@ -15,12 +15,10 @@
   "cmd_withdraw": "Begär utbetalning",
   "cmd_subscriptions": "Mina prenumerationer",
   "cmd_invite": "Bjud in vänner och gå med gratis",
-
   "dur_forever": "Livstid",
   "dur_days": "{n} dagar",
   "dur_months": "{n} mån.",
   "dur_years": "{n} år",
-
   "btn_back": "⬅️ Tillbaka",
   "btn_cancel": "✖️ Avbryt",
   "btn_confirm": "✅ Bekräfta",
@@ -33,7 +31,6 @@
   "btn_stats": "📊 Statistik",
   "btn_settings": "⚙️ Inställningar",
   "btn_broadcast": "📣 Massutskick",
-
   "choose_language": "🌐 <b>Välj ditt språk</b>",
   "language_set": "✅ Språket har ändrats",
   "banned": "⛔️ Din åtkomst till den här boten har begränsats.",
@@ -48,19 +45,16 @@
   "invalid_percent": "⚠️ Skicka ett tal från 0 till 100.",
   "invalid_value": "⚠️ Värdet är ogiltigt. Försök igen.",
   "text_expected": "⚠️ Skicka ett textmeddelande.",
-
   "sales_default": "👋 Hej, {name}!\n\n<b>Accessly</b> gör din Telegram-kanal eller grupp till en betald prenumerationsverksamhet:\n\n• 🔐 Automatiskt godkännande av anslutningsförfrågningar\n• ⭐ Betalningar med Telegram Stars\n• 💎 Kryptobetalningar via Crypto Bot\n• 🎁 Värvningsprogrammet ”Bjud in vänner – gå med gratis”\n• ⏳ Tidsbegränsade prenumerationer med automatisk borttagning och påminnelser\n• 📊 Statistik, massutskick och utbetalningar i TON\n\nDen här boten är endast tillgänglig via inbjudan. Kontakta ägaren för att få åtkomst 👇",
   "btn_contact_owner": "💬 Kontakta ägaren",
   "btn_request_access": "📝 Begär åtkomst",
   "request_sent": "✅ Din förfrågan har skickats. Ägaren kontaktar dig snart.",
   "request_already": "⏳ Du har redan skickat en förfrågan. Vänta på ägarens svar.",
   "help_guest": "ℹ️ <b>Accessly</b> är en bot för att sälja åtkomst till Telegram-kanaler och grupper.\n\nFör att använda den, kontakta ägaren och få åtkomst. Om du har blivit inbjuden till en kanal, öppna länken du fick från kanalen.",
-
   "user_home": "👋 Hej, {name}!\n\nHär kan du hantera dina prenumerationer och bjuda in vänner för att få gratis åtkomst.",
   "btn_my_subs": "📋 Mina prenumerationer",
   "btn_invite": "🎁 Bjud in vänner",
   "help_user": "ℹ️ <b>Så fungerar det</b>\n\n1. Skicka en anslutningsförfrågan till en kanal – boten skickar dig ett meddelande med alternativen.\n2. Betala med ⭐ Telegram Stars eller 💎 krypto, eller bjud in vänner för att gå med gratis.\n3. Din förfrågan godkänns automatiskt direkt efter betalning.\n\n/subscriptions – dina prenumerationer och när de löper ut\n/invite – dina inbjudningslänkar\n/language – byt språk",
-
   "subs_title": "📋 <b>Dina prenumerationer</b>",
   "subs_empty": "Du har inga prenumerationer ännu.\n\nSkicka en anslutningsförfrågan till en kanal som använder den här boten för att komma igång.",
   "sub_until": "aktiv till {date}",
@@ -78,7 +72,6 @@
   "src_manual": "🎟 Beviljad av administratör",
   "invite_choose": "🎁 <b>Bjud in vänner</b>\n\nVälj en kanal för att få din personliga inbjudningslänk:",
   "invite_empty": "Det finns inga kanaler med inbjudningsprogram tillgängliga för dig ännu.",
-
   "offer_default": "🔐 <b>{title}</b>\n\nVälj ett av alternativen nedan för att gå med 👇",
   "offer_unavailable": "⏳ Det går tillfälligt inte att gå med. Försök igen senare.",
   "btn_free": "🎁 Gratis – bjud in {n} vänner",
@@ -99,23 +92,20 @@
   "pay_error": "⚠️ Kunde inte skapa fakturan. Försök igen senare.",
   "pay_invalid": "Den här fakturan är inte längre giltig. Skapa en ny.",
   "pay_success": "🎉 <b>Betalning mottagen!</b>\n\n📢 {title}\n📅 Giltig till: <b>{until}</b>",
-
   "ref_screen": "🎁 <b>Gå med i ”{title}” gratis</b>\n\nBjud in <b>{need}</b> vänner via din personliga länk och få <b>{days}</b> åtkomst gratis.\n\nFramsteg: {bar}\n\n🔗 Din länk:\n<code>{link}</code>\n\nEndast nya användare som öppnar boten via din länk räknas.",
   "ref_share_text": "Gå med i ”{title}” med mig 👇",
   "ref_already_active": "✅ Du har redan en aktiv prenumeration – nya inbjudningar förlänger den.",
   "btn_share": "📤 Dela länken",
   "ref_new": "👤 {name} gick med i ”{title}” via din länk.\nFramsteg: <b>{have}/{need}</b>",
   "ref_reward": "🎉 <b>Du har bjudit in tillräckligt många vänner!</b>\n\n📢 {title}\n📅 Gratis åtkomst till: <b>{until}</b>",
-
   "access_granted": "✅ <b>Åtkomst beviljad!</b> Du är nu medlem i ”{title}”.",
   "access_link": "✅ <b>Åtkomst beviljad!</b>\n\nAnvänd den här personliga engångslänken för att gå med i ”{title}” (giltig i 24 timmar):",
   "access_failed": "⚠️ Betalningen är mottagen, men boten kunde inte lägga till dig i ”{title}” automatiskt. Kontakta kanalens administratör – din prenumeration är sparad.",
   "btn_open_channel": "📢 Öppna kanalen",
   "btn_join_now": "🚪 Gå med nu",
-
+  "link_used_by_other": "⚠️ Din personliga länk till «{title}» användes av någon annan. Den personen har tagits bort — här är en ny länk bara för dig.",
   "sub_reminder": "⏰ Din prenumeration på <b>{title}</b> löper ut om <b>{days}</b> dag(ar) – {date}.\n\nFörnya nu så att du inte förlorar åtkomsten.",
   "sub_expired": "⌛️ Din prenumeration på <b>{title}</b> har löpt ut och åtkomsten har stängts.\n\nDu kan förnya den när som helst 👇",
-
   "owner_panel": "👑 <b>Ägarpanel</b>\n\n👥 Användare: <b>{users}</b>\n🛡 Administratörer: <b>{admins}</b>\n📢 Kanaler: <b>{channels}</b>\n💳 Aktiva prenumerationer: <b>{subs}</b>\n💸 Väntande utbetalningar: <b>{pending}</b>",
   "btn_admins": "🛡 Administratörer",
   "btn_all_channels": "📢 Alla kanaler",
@@ -124,7 +114,6 @@
   "btn_my_channels": "📢 Mina kanaler",
   "btn_add_channel": "➕ Lägg till kanal",
   "help_owner": "ℹ️ <b>Guide för ägaren</b>\n\n• /admins – lägg till administratörer (personer som köpt åtkomst), ställ in deras provision, blockera dem\n• /channels – alla anslutna kanaler\n• /withdrawals – godkänn utbetalningar: skicka TON manuellt och markera sedan som betald\n• /settings – språk, provision, Stars-kurs, Crypto Bot, texter, underhåll\n• /stats – plattformsstatistik\n• /broadcast – skicka meddelanden till användare, administratörer eller prenumeranter\n• /users – hitta en användare, banna, gör till administratör\n\nDu kan också ansluta dina egna kanaler – deras intäkter är 100 % dina.",
-
   "admin_panel": "🛡 <b>Administratörspanel</b>\n\n📢 Kanaler: <b>{channels}</b>\n💳 Aktiva prenumeranter: <b>{subs}</b>\n💰 Tillgängligt saldo: <b>{balance}</b>",
   "btn_balance": "💰 Saldo",
   "help_admin": "ℹ️ <b>Kom igång</b>\n\n1. /addchannel – lägg till boten i din kanal som administratör med rättigheterna ”Bjuda in användare” och ”Banna användare”.\n2. Öppna kanalinställningarna: lägg till media, en text och prenumerationsplaner (Stars och/eller USD).\n3. Dela botens anslutningslänk från ”🔗 Länkar”. Varje anslutningsförfrågan får ditt erbjudande automatiskt.\n4. Efter betalning godkänns användaren; när prenumerationen löper ut tas hen bort automatiskt.\n\n💰 Intäkterna går till ditt saldo (minus plattformens provision). Begär en utbetalning i TON med /withdraw.",
@@ -132,7 +121,6 @@
   "btn_open_panel": "🚀 Öppna panelen",
   "you_blocked": "⛔️ Din administratörsåtkomst har stängts av. Kontakta ägaren för mer information.",
   "you_unblocked": "✅ Din administratörsåtkomst har återställts.",
-
   "my_channels": "📢 <b>Dina kanaler</b> ({n})\n\n🟢 fungerar · 🔴 behöver åtgärdas · ⏸ pausad",
   "my_channels_empty": "📢 Du har inte anslutit några kanaler ännu.\n\nTryck på ”Lägg till kanal” för att komma igång.",
   "add_channel_help": "➕ <b>Anslut en kanal eller grupp</b>\n\n1. Tryck på en knapp nedan och välj din kanal/grupp.\n2. Lägg till boten som administratör med dessa rättigheter:\n   • <b>Bjuda in användare via länk</b> (krävs)\n   • <b>Banna användare</b> (för att ta bort utgångna prenumeranter)\n3. Boten kontrollerar allt och skickar ett meddelande till dig.\n\nDu kan också vidarebefordra ett inlägg från kanalen hit, eller skicka dess @username eller ID.",
@@ -147,7 +135,8 @@
   "channel_rechecked": "🔄 <b>”{title}”: botens rättigheter har ändrats</b>",
   "bot_lost_rights": "⚠️ Boten har förlorat administratörsrättigheterna i <b>{title}</b> eller tagits bort. Anslutningsförfrågningar behandlas inte längre. Lägg till boten som administratör igen.",
   "btn_open_settings": "⚙️ Kanalinställningar",
-
+  "channel_share_link": "🔗 <b>Din anslutningslänk</b> (en länk med anslutningsförfrågan — boten hanterar varje förfrågan automatiskt):\n<code>{link}</code>\n\n🤖 Botlänk (öppnar ditt erbjudande direkt):\n<code>{botlink}</code>\n\nDela en av dessa länkar för att börja få prenumeranter.",
+  "btn_share_link": "📤 Dela länken",
   "chk_admin": "Boten är administratör och kan godkänna anslutningsförfrågningar",
   "chk_ban": "Boten kan ta bort utgångna prenumeranter (”Banna användare”)",
   "chk_plans": "Aktiva planer: {n}",
@@ -174,7 +163,6 @@
   "btn_back_channel": "⬅️ Till kanalen",
   "recheck_ok": "✅ Allt är i ordning",
   "recheck_bad": "⚠️ Boten behöver administratörsrättigheter med ”Bjuda in användare via länk”.",
-
   "media_prompt": "🖼 <b>Media för erbjudandet</b>\n\nNuvarande: {current}\n\nSkicka ett foto, en video eller en GIF. Om du lägger till en bildtext sparas den som standardtext.",
   "media_none": "ingen",
   "media_photo": "foto",
@@ -184,14 +172,12 @@
   "media_saved": "✅ Media sparad.",
   "media_saved_with_caption": "✅ Media och text sparade.",
   "btn_remove_media": "🗑 Ta bort media",
-
   "caption_langs": "✏️ <b>Erbjudandetext – {title}</b>\n\nAnge en standardtext och, om du vill, separata texter för varje språk. Användare ser texten på sitt språk, annars standardtexten.",
   "lang_default_all": "🌍 Standard (alla språk)",
   "caption_prompt": "✏️ <b>Text: {lang}</b>\n\nNuvarande:\n{current}\n\nSkicka den nya texten. Formatering (fetstil, kursiv, länkar osv.) behålls. Max {limit} tecken.",
   "caption_not_set": "inte angiven – standardtexten används",
   "caption_too_long": "⚠️ För lång: {len} tecken (max {limit}).",
   "caption_saved": "✅ Texten har sparats. Ovan ser du hur den kommer att se ut.",
-
   "plans_screen": "💳 <b>Planer – {title}</b>\n\n{list}\n\nVarje plan har en period och priser i ⭐ Stars och/eller USD (betalas i krypto). En plan utan pris för en betalningsmetod visas inte för den.",
   "plans_empty": "Inga planer ännu.",
   "btn_add_plan": "➕ Lägg till plan",
@@ -208,7 +194,6 @@
   "plan_edit_days": "📅 Skicka den nya perioden i dagar (0 = livstid):",
   "plan_edit_stars": "⭐ Skicka det nya priset i Stars (0 = ta inte emot Stars):",
   "plan_edit_usd": "💵 Skicka det nya priset i USD (0 = ta inte emot krypto):",
-
   "ref_settings": "🎁 <b>Inbjudningsprogram – {title}</b>\n\nStatus: {status}\nVänner som krävs: <b>{need}</b>\nGratis åtkomst: <b>{days}</b>\n\n👥 Inbjudna användare: {invited}\n🎟 Gratis åtkomster utdelade: {rewarded}",
   "btn_ref_toggle": "Inbjudningsprogram",
   "btn_ref_need": "👥 Vänner: {n}",
@@ -218,7 +203,6 @@
   "crypto_not_configured_admin": "ℹ️ Kryptobetalningar har inte konfigurerats av ägaren ännu. Knappen visas när de har ställts in.",
   "preview_sent": "👁 Förhandsvisning skickad",
   "preview_failed": "⚠️ Kunde inte visa förhandsvisningen: {error}",
-
   "channel_stats": "📊 <b>Statistik – {title}</b>\n\n💳 Aktiva prenumeranter: <b>{active}</b>\n📈 Alla prenumerationer: {total} (avslutade: {expired})\n📥 Anslutningsförfrågningar: {requests} (väntande: {pending})\n🎯 Konvertering: {conv}\n🎁 Inbjudna via värvning: {refs}\n\n⭐ Stars-betalningar: {stars_n} ({stars_sum} ⭐)\n💎 Kryptobetalningar: {crypto_n} ({crypto_sum})\n\n💰 Intäkter i dag: {today}\n💰 Intäkter 30 dagar: {month}\n💰 Intäkter totalt: <b>{gross}</b>\n💵 Din andel: <b>{net}</b>",
   "subscribers_screen": "👥 <b>Prenumeranter – {title}</b>\n\nAktiva: <b>{n}</b>\n\n{list}",
   "btn_export_csv": "📥 Exportera CSV",
@@ -228,7 +212,6 @@
   "grant_done": "✅ Åtkomst beviljad till {user} till och med {until}.",
   "grant_link_for_admin": "Om användaren inte har startat boten, skicka den här engångslänken:\n<code>{link}</code>",
   "grant_user_notice": "🎟 <b>Du har fått åtkomst till ”{title}”</b> till och med {until}.",
-
   "links_screen": "🔗 <b>Länkar – {title}</b>\n\n<b>Anslutningslänk (förfrågningar behandlas av boten):</b>\n<code>{link}</code>\n\n<b>Botlänk (öppnar erbjudandet direkt):</b>\n<code>{botlink}</code>\n\nDela vilken som helst av dem. Alla andra länkar till kanalen som kräver förfrågan fungerar också.",
   "link_missing": "inte skapad – kontrollera botens rättigheter",
   "btn_regenerate": "♻️ Skapa ny anslutningslänk",
@@ -236,9 +219,7 @@
   "remove_confirm": "🗑 Koppla från <b>{title}</b>?\n\nBoten lämnar kanalen och slutar behandla anslutningsförfrågningar. Befintliga medlemmar tas inte bort.",
   "btn_yes_remove": "✅ Ja, koppla från",
   "channel_removed": "✅ Kanalen har kopplats från.",
-
   "admin_stats": "📊 <b>Din statistik</b>\n\n📢 Kanaler: {channels}\n💳 Aktiva prenumeranter: <b>{active}</b>\n📈 Alla prenumerationer: {total}\n📥 Anslutningsförfrågningar: {requests}\n🛒 Betalningar: {payments}\n🎁 Anslutna via värvning: {refs}\n\n💵 Dina intäkter:\n• I dag: {today}\n• 7 dagar: {week}\n• 30 dagar: {month}\n• Totalt: <b>{all}</b>",
-
   "balance_screen": "💰 <b>Ditt saldo</b>\n\n📈 Bruttoförsäljning: {gross}\n🏦 Plattformens provision: {commission}%\n💵 Dina intäkter: {earned}\n⏳ Innehållet ({hold_days} d.): {hold}\n🕐 Pågående utbetalningar: {pending}\n✅ Utbetalt: {paid}\n\n💎 <b>Tillgängligt: {available}</b>{ton}\n\n👛 TON-plånbok: {wallet}\nMinsta utbetalning: {min}",
   "wallet_not_set": "inte angiven",
   "btn_withdraw": "💸 Begär utbetalning",
@@ -257,13 +238,12 @@
   "withdraw_history": "📜 <b>Utbetalningshistorik</b>\n\n{list}",
   "wd_paid_admin": "✅ <b>Utbetalning #{id} genomförd</b>\n\nBelopp: {amount}\nTransaktion: {tx}",
   "wd_rejected_admin": "❌ <b>Utbetalning #{id} avvisad</b>\n\nBelopp: {amount}\nAnledning: {reason}\n\nBeloppet har återförts till ditt saldo.",
-
   "notify_sale": "💰 <b>Ny betalning!</b>\n\n👤 {user}\n📢 {title}\n📅 {dur}\n💳 {amount}\n💵 Din andel: <b>{net}</b>",
   "notify_sale_owner": "💰 <b>Försäljning på plattformen</b>\n\n👤 {user}\n🛡 Administratör: {admin}\n📢 {title}\n💳 {amount}\n🏦 Provision: <b>{commission}</b>",
+  "notify_ref_reward": "🎁 <b>Gratis åtkomst via inbjudningar</b>\n\n👤 {user}\n📢 {title}\n👥 Inbjudna vänner: {n}\n📅 Till: {until}",
   "owner_access_request": "📝 <b>Åtkomstförfrågan</b>\n\n👤 {user}\n🌐 {lang}\n\nDen här användaren vill använda boten.",
   "owner_unauthorized_add": "⚠️ {user} försökte lägga till boten i ”{title}” utan åtkomst. Boten lämnade chatten.",
   "btn_make_admin": "🛡 Gör till administratör",
-
   "owner_stats": "📊 <b>Plattformsstatistik</b>\n\n👥 Användare: <b>{users}</b> (+{today} i dag, +{week} på 7 dagar)\n⛔️ Har blockerat boten: {blocked}\n🛡 Administratörer: {admins}\n📢 Kanaler: {channels} (fungerande: {channels_ok})\n💳 Aktiva prenumerationer: <b>{subs}</b>\n📥 Anslutningsförfrågningar: {requests} (väntande: {pending_req})\n\n💰 Intäkter i dag: {rev_today}\n💰 Intäkter 7 dagar: {rev_week}\n💰 Intäkter 30 dagar: {rev_month}\n💰 Intäkter totalt: <b>{rev_all}</b>\n⭐ Mottagna Stars: {stars} ⭐\n💎 Mottagen krypto: {crypto}\n🏦 Intjänad provision: <b>{commission}</b>\n\n💸 Väntande utbetalningar: {wd_pending}\n✅ Utbetalt: {wd_paid}\n📌 Skuld till administratörer: {owed}",
   "admins_screen": "🛡 <b>Administratörer</b> ({n})\n\nAdministratörer är personer som har köpt åtkomst: de ansluter sina egna kanaler och deras intäkter (minus provision) går till deras saldo.",
   "btn_add_admin": "➕ Lägg till administratör",
@@ -300,7 +280,6 @@
   "already_processed": "Den här förfrågan har redan behandlats.",
   "wd_marked_paid": "✅ Utbetalning #{id} markerad som betald. Administratören har meddelats.",
   "wd_marked_rejected": "❌ Utbetalning #{id} avvisad. Administratören har meddelats.",
-
   "find_user_prompt": "🔎 Skicka ett användar-ID eller @username, eller vidarebefordra ett meddelande från användaren.",
   "user_card": "👤 <b>Användare</b>\n\n{user}\nRoll: {role}\nSpråk: {lang}\nGick med: {since}\nSenast sedd: {seen}\n\n💳 Aktiva prenumerationer: {subs}\n💰 Spenderat: {spent}\n🎁 Inbjudna: {refs}\n🚫 Bannad: {banned}\n⛔️ Har blockerat boten: {blocked}",
   "role_owner": "👑 Ägare",
@@ -310,7 +289,6 @@
   "btn_ban": "🚫 Banna",
   "btn_unban": "✅ Häv bannlysning",
   "btn_find_another": "🔎 Hitta en annan",
-
   "settings_screen": "⚙️ <b>Inställningar</b>\n\n🌐 Standardspråk: {lang} · aktiverade: {langs}\n🏦 Plattformens provision: <b>{commission}%</b>\n⭐ 1 Star = <b>${rate}</b>\n💵 Minsta utbetalning: {min}\n⏳ Innehållning av intäkter: {hold} d.\n🔔 Påminnelser om utgång (dagar före): {reminders}\n👤 Ägarens kontakt: {contact}\n💎 Crypto Bot: {crypto}\n📨 Försäljningsaviseringar: {notify}\n🛠 Underhåll: {maintenance}",
   "btn_languages": "🌐 Språk",
   "btn_set_commission": "🏦 Provision",
@@ -348,7 +326,6 @@
   "sales_screen": "📝 <b>Säljtext</b>\n\nDet här ser främlingar (personer utan åtkomst) när de öppnar boten. Ange en standardtext och, om du vill, versioner per språk.",
   "sales_prompt": "📝 <b>Säljtext: {lang}</b>\n\nNuvarande:\n{current}\n\nSkicka den nya texten (formateringen behålls).",
   "sales_builtin": "inbyggd text",
-
   "bc_choose": "📣 <b>Massutskick</b>\n\nVälj vem som ska få meddelandet:",
   "bc_all": "👥 Alla användare",
   "bc_admins": "🛡 Administratörer",
