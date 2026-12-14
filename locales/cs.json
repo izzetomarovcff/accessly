@@ -492,5 +492,14 @@
   "color_success": "Zelená",
   "color_primary": "Modrá",
   "color_danger": "Červená",
-  "color_none": "Standardní"
+  "color_none": "Standardní",
+  "btn_main_channel": "📢 Hlavní kanál",
+  "btn_ch_main": "📢 „Hlavní kanál“",
+  "chm_screen": "📢 <b>Tlačítko „Hlavní kanál“</b> · {title}\n\nZobrazuje se na konci nabídky, pod možnostmi platby. Otevře odkaz, který nastavíte, např. váš bezplatný hlavní kanál.\n\nTlačítko: {status}\nOdkaz: {link}\nBarva: {color}",
+  "btn_chm_link": "🔗 Odkaz",
+  "btn_chm_remove": "🗑 Odstranit odkaz",
+  "chm_need_link": "Nejprve přidejte odkaz na hlavní kanál.",
+  "chm_link_prompt": "🔗 Pošlete odkaz na hlavní kanál: <code>https://t.me/yourchannel</code> nebo <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Tohle nevypadá jako odkaz. Pošlete <code>https://t.me/yourchannel</code> nebo <code>@yourchannel</code>.",
+  "chm_saved": "✅ Uloženo. Tlačítko „Hlavní kanál“ se nyní zobrazuje na konci nabídky."
 }

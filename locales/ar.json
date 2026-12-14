@@ -492,5 +492,14 @@
   "color_success": "أخضر",
   "color_primary": "أزرق",
   "color_danger": "أحمر",
-  "color_none": "افتراضي"
+  "color_none": "افتراضي",
+  "btn_main_channel": "📢 القناة الرئيسية",
+  "btn_ch_main": "📢 زر «القناة الرئيسية»",
+  "chm_screen": "📢 <b>زر «القناة الرئيسية»</b> · {title}\n\nيظهر في نهاية عرض الاشتراك، أسفل خيارات الدفع. يفتح الرابط الذي تحدده، مثل قناتك الرئيسية المجانية.\n\nالزر: {status}\nالرابط: {link}\nاللون: {color}",
+  "btn_chm_link": "🔗 الرابط",
+  "btn_chm_remove": "🗑 حذف الرابط",
+  "chm_need_link": "أضف أولًا رابط القناة الرئيسية.",
+  "chm_link_prompt": "🔗 أرسل رابط القناة الرئيسية: <code>https://t.me/yourchannel</code> أو <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ لا يبدو هذا رابطًا. أرسل <code>https://t.me/yourchannel</code> أو <code>@yourchannel</code>.",
+  "chm_saved": "✅ تم الحفظ. يظهر زر «القناة الرئيسية» الآن في نهاية عرض الاشتراك."
 }

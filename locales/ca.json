@@ -492,5 +492,14 @@
   "color_success": "Verd",
   "color_primary": "Blau",
   "color_danger": "Vermell",
-  "color_none": "Estàndard"
+  "color_none": "Estàndard",
+  "btn_main_channel": "📢 Canal principal",
+  "btn_ch_main": "📢 Botó «Canal principal»",
+  "chm_screen": "📢 <b>Botó «Canal principal»</b> · {title}\n\nEs mostra al final de l’oferta, sota les opcions de pagament. Obre l’enllaç que configuris, per exemple el teu canal principal gratuït.\n\nBotó: {status}\nEnllaç: {link}\nColor: {color}",
+  "btn_chm_link": "🔗 Enllaç",
+  "btn_chm_remove": "🗑 Treu l’enllaç",
+  "chm_need_link": "Primer afegeix l’enllaç del canal principal.",
+  "chm_link_prompt": "🔗 Envia l’enllaç del canal principal: <code>https://t.me/yourchannel</code> o <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Això no sembla un enllaç. Envia <code>https://t.me/yourchannel</code> o <code>@yourchannel</code>.",
+  "chm_saved": "✅ Desat. El botó «Canal principal» ara es mostra al final de l’oferta."
 }

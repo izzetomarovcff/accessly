@@ -492,5 +492,14 @@
   "color_success": "Zöld",
   "color_primary": "Kék",
   "color_danger": "Piros",
-  "color_none": "Alapértelmezett"
+  "color_none": "Alapértelmezett",
+  "btn_main_channel": "📢 Fő csatorna",
+  "btn_ch_main": "📢 „Fő csatorna” gomb",
+  "chm_screen": "📢 <b>„Fő csatorna” gomb</b> · {title}\n\nAz ajánlat végén, a fizetési lehetőségek alatt jelenik meg. Az általad megadott linket nyitja meg, például az ingyenes fő csatornádat.\n\nGomb: {status}\nLink: {link}\nSzín: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Link törlése",
+  "chm_need_link": "Először add meg a fő csatorna linkjét.",
+  "chm_link_prompt": "🔗 Küldd el a fő csatorna linkjét: <code>https://t.me/yourchannel</code> vagy <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Ez nem tűnik linknek. Küldj ilyet: <code>https://t.me/yourchannel</code> vagy <code>@yourchannel</code>.",
+  "chm_saved": "✅ Mentve. A „Fő csatorna” gomb mostantól megjelenik az ajánlat végén."
 }

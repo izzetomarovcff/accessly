@@ -492,5 +492,14 @@
   "color_success": "हरा",
   "color_primary": "नीला",
   "color_danger": "लाल",
-  "color_none": "स्टैंडर्ड"
+  "color_none": "स्टैंडर्ड",
+  "btn_main_channel": "📢 मुख्य चैनल",
+  "btn_ch_main": "📢 “मुख्य चैनल” बटन",
+  "chm_screen": "📢 <b>“मुख्य चैनल” बटन</b> · {title}\n\nयह ऑफ़र के अंत में, भुगतान विकल्पों के नीचे दिखाया जाता है। यह आपका सेट किया हुआ लिंक खोलता है, जैसे आपका मुफ़्त मुख्य चैनल।\n\nबटन: {status}\nलिंक: {link}\nरंग: {color}",
+  "btn_chm_link": "🔗 लिंक",
+  "btn_chm_remove": "🗑 लिंक हटाएँ",
+  "chm_need_link": "पहले मुख्य चैनल का लिंक जोड़ें।",
+  "chm_link_prompt": "🔗 मुख्य चैनल का लिंक भेजें: <code>https://t.me/yourchannel</code> या <code>@yourchannel</code>।",
+  "chm_link_invalid": "⚠️ यह लिंक जैसा नहीं लगता। <code>https://t.me/yourchannel</code> या <code>@yourchannel</code> भेजें।",
+  "chm_saved": "✅ सेव हो गया। “मुख्य चैनल” बटन अब ऑफ़र के अंत में दिखाया जाता है।"
 }

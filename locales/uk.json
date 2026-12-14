@@ -492,5 +492,14 @@
   "color_success": "Зелений",
   "color_primary": "Синій",
   "color_danger": "Червоний",
-  "color_none": "Стандартний"
+  "color_none": "Стандартний",
+  "btn_main_channel": "📢 Основний канал",
+  "btn_ch_main": "📢 «Основний канал»",
+  "chm_screen": "📢 <b>Кнопка «Основний канал»</b> · {title}\n\nПоказується в кінці пропозиції, під варіантами оплати. Відкриває вказане вами посилання, наприклад на ваш безкоштовний основний канал.\n\nКнопка: {status}\nПосилання: {link}\nКолір: {color}",
+  "btn_chm_link": "🔗 Посилання",
+  "btn_chm_remove": "🗑 Видалити посилання",
+  "chm_need_link": "Спочатку додайте посилання на основний канал.",
+  "chm_link_prompt": "🔗 Надішліть посилання на основний канал: <code>https://t.me/yourchannel</code> або <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Це не схоже на посилання. Надішліть <code>https://t.me/yourchannel</code> або <code>@yourchannel</code>.",
+  "chm_saved": "✅ Збережено. Кнопка «Основний канал» тепер показується в кінці пропозиції."
 }

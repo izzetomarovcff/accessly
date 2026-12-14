@@ -492,5 +492,14 @@
   "color_success": "Hijau",
   "color_primary": "Biru",
   "color_danger": "Merah",
-  "color_none": "Standar"
+  "color_none": "Standar",
+  "btn_main_channel": "📢 Saluran utama",
+  "btn_ch_main": "📢 Tombol “Saluran utama”",
+  "chm_screen": "📢 <b>Tombol “Saluran utama”</b> · {title}\n\nDitampilkan di akhir penawaran, di bawah opsi pembayaran. Tombol ini membuka tautan yang Anda atur, misalnya saluran utama gratis Anda.\n\nTombol: {status}\nTautan: {link}\nWarna: {color}",
+  "btn_chm_link": "🔗 Tautan",
+  "btn_chm_remove": "🗑 Hapus tautan",
+  "chm_need_link": "Tambahkan tautan saluran utama terlebih dahulu.",
+  "chm_link_prompt": "🔗 Kirim tautan saluran utama: <code>https://t.me/yourchannel</code> atau <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Ini tidak terlihat seperti tautan. Kirim <code>https://t.me/yourchannel</code> atau <code>@yourchannel</code>.",
+  "chm_saved": "✅ Tersimpan. Tombol “Saluran utama” kini ditampilkan di akhir penawaran."
 }

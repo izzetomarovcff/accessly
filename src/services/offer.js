@@ -1,7 +1,7 @@
 // The message a user sees when they request to join a channel: media + caption + payment options.
 const { t } = require('../i18n');
 const { esc } = require('../utils');
-const { btn, styled, kb, sendMedia, show } = require('../ui');
+const { btn, url, styled, kb, sendMedia, show } = require('../ui');
 const channels = require('./channels');
 const crypto = require('./cryptopay');
 
@@ -15,6 +15,7 @@ function methods(ch) {
 }
 
 const hasPreview = (ch) => Boolean(ch.preview_on && ch.preview_id);
+const hasMain = (ch) => Boolean(ch.main_on && ch.main_url);
 
 function caption(ch, lang) {
   const c = channels.captions(ch);
@@ -31,8 +32,10 @@ function build(ch, lang) {
   if (m.ref) rows.push([btn(t(lang, 'btn_free', { n: ch.ref_required }), `j:f:${ch.id}`)]);
   if (m.stars) rows.push([btn(t(lang, 'btn_stars'), `j:s:${ch.id}`)]);
   if (m.crypto) rows.push([btn(t(lang, 'btn_crypto'), `j:c:${ch.id}`)]);
+  const paid = rows.length - (hasPreview(ch) ? 1 : 0);
+  if (hasMain(ch)) rows.push([styled(url(t(lang, 'btn_main_channel'), ch.main_url), ch.main_style)]);
   let text = caption(ch, lang);
-  if (!rows.length) text += `\n\n${t(lang, 'offer_unavailable')}`;
+  if (!paid) text += `\n\n${t(lang, 'offer_unavailable')}`;
   return { text, markup: kb(rows) };
 }
 
@@ -48,4 +51,4 @@ function render(ctx, ch, lang) {
   return show(ctx, text, markup);
 }
 
-module.exports = { methods, hasPreview, caption, build, send, render };
+module.exports = { methods, hasPreview, hasMain, caption, build, send, render };

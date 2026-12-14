@@ -492,5 +492,14 @@
   "color_success": "Yashil",
   "color_primary": "Ko‘k",
   "color_danger": "Qizil",
-  "color_none": "Standart"
+  "color_none": "Standart",
+  "btn_main_channel": "📢 Asosiy kanal",
+  "btn_ch_main": "📢 «Asosiy kanal» tugmasi",
+  "chm_screen": "📢 <b>«Asosiy kanal» tugmasi</b> · {title}\n\nTaklif oxirida, to‘lov variantlari ostida ko‘rsatiladi. Siz belgilagan havolani ochadi, masalan, bepul asosiy kanalingizni.\n\nTugma: {status}\nHavola: {link}\nRang: {color}",
+  "btn_chm_link": "🔗 Havola",
+  "btn_chm_remove": "🗑 Havolani o‘chirish",
+  "chm_need_link": "Avval asosiy kanal havolasini qo‘shing.",
+  "chm_link_prompt": "🔗 Asosiy kanal havolasini yuboring: <code>https://t.me/yourchannel</code> yoki <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Bu havolaga o‘xshamaydi. <code>https://t.me/yourchannel</code> yoki <code>@yourchannel</code> yuboring.",
+  "chm_saved": "✅ Saqlandi. «Asosiy kanal» tugmasi endi taklif oxirida ko‘rsatiladi."
 }

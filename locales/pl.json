@@ -492,5 +492,14 @@
   "color_success": "Zielony",
   "color_primary": "Niebieski",
   "color_danger": "Czerwony",
-  "color_none": "Standardowy"
+  "color_none": "Standardowy",
+  "btn_main_channel": "📢 Kanał główny",
+  "btn_ch_main": "📢 „Kanał główny”",
+  "chm_screen": "📢 <b>Przycisk „Kanał główny”</b> · {title}\n\nWyświetlany na końcu oferty, pod opcjami płatności. Otwiera ustawiony przez ciebie link, np. do twojego darmowego kanału głównego.\n\nPrzycisk: {status}\nLink: {link}\nKolor: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Usuń link",
+  "chm_need_link": "Najpierw dodaj link do kanału głównego.",
+  "chm_link_prompt": "🔗 Wyślij link do kanału głównego: <code>https://t.me/yourchannel</code> lub <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ To nie wygląda na link. Wyślij <code>https://t.me/yourchannel</code> lub <code>@yourchannel</code>.",
+  "chm_saved": "✅ Zapisano. Przycisk „Kanał główny” jest teraz wyświetlany na końcu oferty."
 }

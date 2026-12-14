@@ -492,5 +492,14 @@
   "color_success": "Grün",
   "color_primary": "Blau",
   "color_danger": "Rot",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Hauptkanal",
+  "btn_ch_main": "📢 Button „Hauptkanal“",
+  "chm_screen": "📢 <b>Button „Hauptkanal“</b> · {title}\n\nDer Button erscheint am Ende des Angebots unter den Zahlungsoptionen und öffnet den von dir festgelegten Link, z. B. deinen kostenlosen Hauptkanal.\n\nButton: {status}\nLink: {link}\nFarbe: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Link entfernen",
+  "chm_need_link": "Füge zuerst den Link zum Hauptkanal hinzu.",
+  "chm_link_prompt": "🔗 Sende den Link zum Hauptkanal: <code>https://t.me/yourchannel</code> oder <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Das sieht nicht wie ein Link aus. Sende <code>https://t.me/yourchannel</code> oder <code>@yourchannel</code>.",
+  "chm_saved": "✅ Gespeichert. Der Button „Hauptkanal“ wird jetzt am Ende des Angebots angezeigt."
 }

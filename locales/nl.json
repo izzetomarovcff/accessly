@@ -492,5 +492,14 @@
   "color_success": "Groen",
   "color_primary": "Blauw",
   "color_danger": "Rood",
-  "color_none": "Standaard"
+  "color_none": "Standaard",
+  "btn_main_channel": "📢 Hoofdkanaal",
+  "btn_ch_main": "📢 Knop “Hoofdkanaal”",
+  "chm_screen": "📢 <b>Knop “Hoofdkanaal”</b> · {title}\n\nWordt aan het einde van het aanbod getoond, onder de betaalopties. De knop opent de link die je instelt, bijvoorbeeld je gratis hoofdkanaal.\n\nKnop: {status}\nLink: {link}\nKleur: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Link verwijderen",
+  "chm_need_link": "Voeg eerst de link van het hoofdkanaal toe.",
+  "chm_link_prompt": "🔗 Stuur de link van het hoofdkanaal: <code>https://t.me/yourchannel</code> of <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Dit lijkt geen link. Stuur <code>https://t.me/yourchannel</code> of <code>@yourchannel</code>.",
+  "chm_saved": "✅ Opgeslagen. De knop “Hoofdkanaal” wordt nu aan het einde van het aanbod getoond."
 }

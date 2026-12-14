@@ -492,5 +492,14 @@
   "color_success": "Yaşıl",
   "color_primary": "Mavi",
   "color_danger": "Qırmızı",
-  "color_none": "Standart"
+  "color_none": "Standart",
+  "btn_main_channel": "📢 Əsas kanal",
+  "btn_ch_main": "📢 «Əsas kanal» düyməsi",
+  "chm_screen": "📢 <b>«Əsas kanal» düyməsi</b> · {title}\n\nTəklifin sonunda, ödəniş variantlarının altında göstərilir. Təyin etdiyiniz linki açır, məsələn, pulsuz əsas kanalınızı.\n\nDüymə: {status}\nLink: {link}\nRəng: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Linki sil",
+  "chm_need_link": "Əvvəlcə əsas kanalın linkini əlavə edin.",
+  "chm_link_prompt": "🔗 Əsas kanalın linkini göndərin: <code>https://t.me/yourchannel</code> və ya <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Bu, linkə oxşamır. <code>https://t.me/yourchannel</code> və ya <code>@yourchannel</code> göndərin.",
+  "chm_saved": "✅ Yadda saxlanıldı. «Əsas kanal» düyməsi artıq təklifin sonunda göstərilir."
 }

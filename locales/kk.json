@@ -492,5 +492,14 @@
   "color_success": "Жасыл",
   "color_primary": "Көк",
   "color_danger": "Қызыл",
-  "color_none": "Стандартты"
+  "color_none": "Стандартты",
+  "btn_main_channel": "📢 Негізгі арна",
+  "btn_ch_main": "📢 «Негізгі арна» түймесі",
+  "chm_screen": "📢 <b>«Негізгі арна» түймесі</b> · {title}\n\nҰсыныстың соңында, төлем нұсқаларының астында көрсетіледі. Сіз орнатқан сілтемені ашады, мысалы, тегін негізгі арнаңызды.\n\nТүйме: {status}\nСілтеме: {link}\nТүс: {color}",
+  "btn_chm_link": "🔗 Сілтеме",
+  "btn_chm_remove": "🗑 Сілтемені өшіру",
+  "chm_need_link": "Алдымен негізгі арнаның сілтемесін қосыңыз.",
+  "chm_link_prompt": "🔗 Негізгі арнаның сілтемесін жіберіңіз: <code>https://t.me/yourchannel</code> немесе <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Бұл сілтемеге ұқсамайды. <code>https://t.me/yourchannel</code> немесе <code>@yourchannel</code> жіберіңіз.",
+  "chm_saved": "✅ Сақталды. «Негізгі арна» түймесі енді ұсыныстың соңында көрсетіледі."
 }

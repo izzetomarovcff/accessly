@@ -9,6 +9,7 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
   - ⭐ **Telegram Stars** (XTR) ilə ödəniş
   - 💎 **Crypto Bot** (Crypto Pay: USDT, TON, BTC və s.) ilə ödəniş
 - **«Kanala baxın» düyməsi:** təklifin altında, ödəniş düymələrinin üstündə görünür. İstifadəçi onu basanda kanalın içindən şəkil və ya video (və istəsəniz mətn) görür. "⬅️ Geri" düyməsi ilə təklifə qayıdıb ödəniş edə bilir. Admin hər kanal üçün bu düyməni açıb-bağlayır, media qoyur və düymənin rəngini seçir: yaşıl (default), mavi, qırmızı və ya standart. Rəngli düymələr Telegram-ın yeni versiyalarında görünür.
+- **«Əsas kanal» düyməsi:** təklifin ən sonunda, ödəniş düymələrinin altında görünür və adminin yazdığı linki açır (məsələn, pulsuz əsas kanalı). Admin onu açıb-bağlayır, linki (`https://t.me/...` və ya `@username`) yazır və rəngini seçir.
 - Kanal qoşulan kimi adminə kanalın **«qoşulma sorğusu» tipli linki** və "Paylaş" düyməsi göndərilir.
 - Ödənişdən və ya dəvət sayı tamamlandıqdan sonra istək **avtomatik təsdiqlənir**. İstək yoxdursa, istifadəçiyə **yalnız onun üçün birdəfəlik link** verilir (24 saat etibarlı). Link başqası tərəfindən istifadə olunsa, həmin şəxs kanaldan çıxarılır və əsl istifadəçiyə yeni link göndərilir.
 - **Müddətli abunəlik:**

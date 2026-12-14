@@ -492,5 +492,14 @@
   "color_success": "Yeşil",
   "color_primary": "Mavi",
   "color_danger": "Kırmızı",
-  "color_none": "Standart"
+  "color_none": "Standart",
+  "btn_main_channel": "📢 Ana kanal",
+  "btn_ch_main": "📢 “Ana kanal” butonu",
+  "chm_screen": "📢 <b>“Ana kanal” butonu</b> · {title}\n\nTeklifin sonunda, ödeme seçeneklerinin altında gösterilir. Belirlediğiniz bağlantıyı açar, örneğin ücretsiz ana kanalınızı.\n\nButon: {status}\nBağlantı: {link}\nRenk: {color}",
+  "btn_chm_link": "🔗 Bağlantı",
+  "btn_chm_remove": "🗑 Bağlantıyı kaldır",
+  "chm_need_link": "Önce ana kanalın bağlantısını ekleyin.",
+  "chm_link_prompt": "🔗 Ana kanalın bağlantısını gönderin: <code>https://t.me/yourchannel</code> veya <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Bu bir bağlantıya benzemiyor. <code>https://t.me/yourchannel</code> veya <code>@yourchannel</code> gönderin.",
+  "chm_saved": "✅ Kaydedildi. “Ana kanal” butonu artık teklifin sonunda gösteriliyor."
 }

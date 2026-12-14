@@ -492,5 +492,14 @@
   "color_success": "Vihreä",
   "color_primary": "Sininen",
   "color_danger": "Punainen",
-  "color_none": "Vakio"
+  "color_none": "Vakio",
+  "btn_main_channel": "📢 Pääkanava",
+  "btn_ch_main": "📢 ”Pääkanava” -painike",
+  "chm_screen": "📢 <b>”Pääkanava” -painike</b> · {title}\n\nNäkyy tarjouksen lopussa maksuvaihtoehtojen alla. Se avaa asettamasi linkin, esimerkiksi ilmaisen pääkanavasi.\n\nPainike: {status}\nLinkki: {link}\nVäri: {color}",
+  "btn_chm_link": "🔗 Linkki",
+  "btn_chm_remove": "🗑 Poista linkki",
+  "chm_need_link": "Lisää ensin pääkanavan linkki.",
+  "chm_link_prompt": "🔗 Lähetä pääkanavan linkki: <code>https://t.me/yourchannel</code> tai <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Tämä ei näytä linkiltä. Lähetä <code>https://t.me/yourchannel</code> tai <code>@yourchannel</code>.",
+  "chm_saved": "✅ Tallennettu. ”Pääkanava” -painike näkyy nyt tarjouksen lopussa."
 }

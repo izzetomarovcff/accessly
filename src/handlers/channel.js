@@ -90,6 +90,7 @@ function view(ctx, ch) {
       [btn(`${onOff(ch.stars_enabled)} ${ctx.t('btn_stars_short')}`, `c:st:${ch.id}`), btn(`${onOff(ch.crypto_enabled)} ${ctx.t('btn_crypto_short')}`, `c:ct:${ch.id}`)],
       [btn(ctx.t('btn_preview'), `c:pv:${ch.id}`), btn(ctx.t('btn_stats'), `c:s:${ch.id}`)],
       [btn(`${onOff(offer.hasPreview(ch))} ${ctx.t('btn_ch_preview')}`, `c:cp:${ch.id}`)],
+      [btn(`${onOff(offer.hasMain(ch))} ${ctx.t('btn_ch_main')}`, `c:mc:${ch.id}`)],
       [btn(ctx.t('btn_subscribers'), `c:u:${ch.id}`), btn(ctx.t('btn_links'), `c:l:${ch.id}`)],
       [btn(ctx.t('btn_recheck'), `c:rc:${ch.id}`), btn(ctx.t(ch.active ? 'btn_pause' : 'btn_resume'), `c:tg:${ch.id}`)],
       [btn(ctx.t('btn_remove_channel'), `c:del:${ch.id}`)],
@@ -461,7 +462,7 @@ bot.action(/^c:pv:(\d+)$/, async (ctx) => {
 
 // ---------- "View channel" preview for users ----------
 const STYLE_ICON = { success: '🟢', primary: '🔵', danger: '🔴', none: '⚪️' };
-const styleOf = (ch) => (BUTTON_STYLES.includes(ch.preview_style) ? ch.preview_style : 'none');
+const styleOf = (ch, field = 'preview_style') => (BUTTON_STYLES.includes(ch[field]) ? ch[field] : 'none');
 
 function previewScreen(ctx, ch) {
   users.clearState(ctx.from.id);
@@ -532,24 +533,103 @@ bot.action(/^c:cpr:(\d+)$/, (ctx) => {
   return previewScreen(ctx, channels.getChannel(ch.id));
 });
 
-// Color picker: each option is drawn in its own color.
-bot.action(/^c:cpc:(\d+)$/, (ctx) => {
-  const ch = load(ctx);
+// Color pickers: each option is drawn in its own color. p = preview button, m = main channel button.
+const COLOR_TARGET = {
+  cp: { field: 'preview_style', back: 'c:cp', screen: (ctx, ch) => previewScreen(ctx, ch) },
+  mc: { field: 'main_style', back: 'c:mc', screen: (ctx, ch) => mainScreen(ctx, ch) },
+};
+
+bot.action(/^c:(cp|mc)c:(\d+)$/, (ctx) => {
+  const target = COLOR_TARGET[ctx.match[1]];
+  const ch = load(ctx, Number(ctx.match[2]));
   if (!ch) return;
-  const cur = styleOf(ch);
-  const opt = (style) => styled(btn(`${cur === style ? '✅ ' : ''}${STYLE_ICON[style]} ${ctx.t(`color_${style}`)}`, `c:cps:${ch.id}:${style}`), style);
+  const cur = styleOf(ch, target.field);
+  const opt = (style) => styled(btn(`${cur === style ? '✅ ' : ''}${STYLE_ICON[style]} ${ctx.t(`color_${style}`)}`, `c:${ctx.match[1]}s:${ch.id}:${style}`), style);
   return show(
     ctx,
     ctx.t('chp_color_prompt'),
-    kb([[opt('success')], [opt('primary')], [opt('danger')], [opt('none')], [btn(ctx.t('btn_back'), `c:cp:${ch.id}`)]]),
+    kb([[opt('success')], [opt('primary')], [opt('danger')], [opt('none')], [btn(ctx.t('btn_back'), `${target.back}:${ch.id}`)]]),
   );
 });
 
-bot.action(/^c:cps:(\d+):(success|primary|danger|none)$/, (ctx) => {
+bot.action(/^c:(cp|mc)s:(\d+):(success|primary|danger|none)$/, (ctx) => {
+  const target = COLOR_TARGET[ctx.match[1]];
+  const ch = load(ctx, Number(ctx.match[2]));
+  if (!ch) return;
+  channels.update(ch.id, { [target.field]: ctx.match[3] });
+  return target.screen(ctx, channels.getChannel(ch.id));
+});
+
+// ---------- "Main channel" link button ----------
+function mainScreen(ctx, ch) {
+  users.clearState(ctx.from.id);
+  const style = styleOf(ch, 'main_style');
+  return show(
+    ctx,
+    ctx.t('chm_screen', {
+      title: esc(ch.title),
+      status: onOff(offer.hasMain(ch)),
+      link: ch.main_url ? esc(ch.main_url) : '—',
+      color: `${STYLE_ICON[style]} ${ctx.t(`color_${style}`)}`,
+    }),
+    kb([
+      [btn(`${onOff(ch.main_on)} ${ctx.t('btn_chp_show')}`, `c:mct:${ch.id}`)],
+      [btn(ctx.t('btn_chm_link'), `c:mcl:${ch.id}`), btn(`${STYLE_ICON[style]} ${ctx.t('btn_chp_color')}`, `c:mcc:${ch.id}`)],
+      ch.main_url ? [styled(url(ctx.t('btn_main_channel'), ch.main_url), ch.main_style), btn(ctx.t('btn_chm_remove'), `c:mcr:${ch.id}`)] : null,
+      [btn(ctx.t('btn_back'), `c:v:${ch.id}`)],
+    ]),
+  );
+}
+
+bot.action(/^c:mc:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (ch) return mainScreen(ctx, ch);
+});
+
+bot.action(/^c:mct:(\d+)$/, (ctx) => {
   const ch = load(ctx);
   if (!ch) return;
-  channels.update(ch.id, { preview_style: ctx.match[2] });
-  return previewScreen(ctx, channels.getChannel(ch.id));
+  if (!ch.main_on && !ch.main_url) return ctx.answerCbQuery(ctx.t('chm_need_link'), { show_alert: true });
+  channels.update(ch.id, { main_on: ch.main_on ? 0 : 1 });
+  return mainScreen(ctx, channels.getChannel(ch.id));
+});
+
+bot.action(/^c:mcl:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  return states.ask(ctx, ctx.t('chm_link_prompt'), { k: 'ch_mlink', cid: ch.id }, [[btn(ctx.t('btn_back'), `c:mc:${ch.id}`)]]);
+});
+
+/** Accepts https://… links, t.me/… and @username; returns a normalized https URL or null. */
+function normalizeLink(raw) {
+  const s = String(raw || '').trim();
+  const at = /^@([A-Za-z0-9_]{4,32})$/.exec(s);
+  if (at) return `https://t.me/${at[1]}`;
+  if (/^t\.me\//i.test(s)) return `https://${s}`;
+  if (/^https?:\/\/[^\s]+$/i.test(s) && s.length <= 512) return s.replace(/^http:\/\//i, 'https://');
+  return null;
+}
+
+states.register(
+  'ch_mlink',
+  (ctx, st) => {
+    const ch = channels.getChannel(st.cid);
+    if (!channels.canManage(ctx.from.id, ch)) return;
+    const link = normalizeLink(ctx.message.text);
+    if (!link) return ctx.reply(ctx.t('chm_link_invalid'), HTML);
+    // Turn the button on automatically the first time a link is added.
+    channels.update(ch.id, { main_url: link, ...(ch.main_url ? {} : { main_on: 1 }) });
+    users.clearState(ctx.from.id);
+    return ctx.reply(ctx.t('chm_saved'), { ...HTML, ...kb([[btn(ctx.t('btn_ch_main'), `c:mc:${ch.id}`)]]) });
+  },
+  'admin',
+);
+
+bot.action(/^c:mcr:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  channels.update(ch.id, { main_on: 0, main_url: null });
+  return mainScreen(ctx, channels.getChannel(ch.id));
 });
 
 // What users see after pressing the button.

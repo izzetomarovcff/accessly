@@ -492,5 +492,14 @@
   "color_success": "Hijau",
   "color_primary": "Biru",
   "color_danger": "Merah",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Saluran utama",
+  "btn_ch_main": "📢 Butang “Saluran utama”",
+  "chm_screen": "📢 <b>Butang “Saluran utama”</b> · {title}\n\nDipaparkan di hujung tawaran, di bawah pilihan pembayaran. Ia membuka pautan yang anda tetapkan, contohnya saluran utama percuma anda.\n\nButang: {status}\nPautan: {link}\nWarna: {color}",
+  "btn_chm_link": "🔗 Pautan",
+  "btn_chm_remove": "🗑 Buang pautan",
+  "chm_need_link": "Tambah pautan saluran utama terlebih dahulu.",
+  "chm_link_prompt": "🔗 Hantar pautan saluran utama: <code>https://t.me/yourchannel</code> atau <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Ini tidak kelihatan seperti pautan. Hantar <code>https://t.me/yourchannel</code> atau <code>@yourchannel</code>.",
+  "chm_saved": "✅ Disimpan. Butang “Saluran utama” kini dipaparkan di hujung tawaran."
 }

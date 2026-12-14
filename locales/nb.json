@@ -492,5 +492,14 @@
   "color_success": "Grønn",
   "color_primary": "Blå",
   "color_danger": "Rød",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Hovedkanal",
+  "btn_ch_main": "📢 Knappen «Hovedkanal»",
+  "chm_screen": "📢 <b>Knappen «Hovedkanal»</b> · {title}\n\nVises på slutten av tilbudet, under betalingsalternativene. Den åpner lenken du angir, for eksempel den gratis hovedkanalen din.\n\nKnapp: {status}\nLenke: {link}\nFarge: {color}",
+  "btn_chm_link": "🔗 Lenke",
+  "btn_chm_remove": "🗑 Fjern lenken",
+  "chm_need_link": "Legg først til lenken til hovedkanalen.",
+  "chm_link_prompt": "🔗 Send lenken til hovedkanalen: <code>https://t.me/yourchannel</code> eller <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Dette ser ikke ut som en lenke. Send <code>https://t.me/yourchannel</code> eller <code>@yourchannel</code>.",
+  "chm_saved": "✅ Lagret. Knappen «Hovedkanal» vises nå på slutten av tilbudet."
 }

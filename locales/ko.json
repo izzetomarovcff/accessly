@@ -492,5 +492,14 @@
   "color_success": "초록색",
   "color_primary": "파란색",
   "color_danger": "빨간색",
-  "color_none": "기본"
+  "color_none": "기본",
+  "btn_main_channel": "📢 메인 채널",
+  "btn_ch_main": "📢 ‘메인 채널’ 버튼",
+  "chm_screen": "📢 <b>‘메인 채널’ 버튼</b> · {title}\n\n구매 안내 끝부분, 결제 옵션 아래에 표시됩니다. 설정한 링크(예: 무료 메인 채널)를 엽니다.\n\n버튼: {status}\n링크: {link}\n색상: {color}",
+  "btn_chm_link": "🔗 링크",
+  "btn_chm_remove": "🗑 링크 삭제",
+  "chm_need_link": "먼저 메인 채널 링크를 추가하세요.",
+  "chm_link_prompt": "🔗 메인 채널 링크를 보내 주세요: <code>https://t.me/yourchannel</code> 또는 <code>@yourchannel</code>",
+  "chm_link_invalid": "⚠️ 링크가 아닌 것 같습니다. <code>https://t.me/yourchannel</code> 또는 <code>@yourchannel</code> 형식으로 보내 주세요.",
+  "chm_saved": "✅ 저장되었습니다. 이제 구매 안내 끝에 ‘메인 채널’ 버튼이 표시됩니다."
 }

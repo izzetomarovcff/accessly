@@ -492,5 +492,14 @@
   "color_success": "Zelena",
   "color_primary": "Plava",
   "color_danger": "Crvena",
-  "color_none": "Standardna"
+  "color_none": "Standardna",
+  "btn_main_channel": "📢 Glavni kanal",
+  "btn_ch_main": "📢 Gumb „Glavni kanal“",
+  "chm_screen": "📢 <b>Gumb „Glavni kanal“</b> · {title}\n\nPrikazuje se na kraju ponude, ispod opcija plaćanja. Otvara poveznicu koju postavite, npr. vaš besplatni glavni kanal.\n\nGumb: {status}\nPoveznica: {link}\nBoja: {color}",
+  "btn_chm_link": "🔗 Poveznica",
+  "btn_chm_remove": "🗑 Ukloni poveznicu",
+  "chm_need_link": "Najprije dodajte poveznicu glavnog kanala.",
+  "chm_link_prompt": "🔗 Pošaljite poveznicu glavnog kanala: <code>https://t.me/yourchannel</code> ili <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Ovo ne izgleda kao poveznica. Pošaljite <code>https://t.me/yourchannel</code> ili <code>@yourchannel</code>.",
+  "chm_saved": "✅ Spremljeno. Gumb „Glavni kanal“ sada se prikazuje na kraju ponude."
 }

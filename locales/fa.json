@@ -492,5 +492,14 @@
   "color_success": "سبز",
   "color_primary": "آبی",
   "color_danger": "قرمز",
-  "color_none": "پیش‌فرض"
+  "color_none": "پیش‌فرض",
+  "btn_main_channel": "📢 کانال اصلی",
+  "btn_ch_main": "📢 دکمه «کانال اصلی»",
+  "chm_screen": "📢 <b>دکمه «کانال اصلی»</b> · {title}\n\nدر انتهای پیشنهاد خرید، زیر گزینه‌های پرداخت نمایش داده می‌شود. لینکی را که تعیین می‌کنید باز می‌کند، مثلاً کانال اصلی رایگان شما.\n\nدکمه: {status}\nلینک: {link}\nرنگ: {color}",
+  "btn_chm_link": "🔗 لینک",
+  "btn_chm_remove": "🗑 حذف لینک",
+  "chm_need_link": "ابتدا لینک کانال اصلی را اضافه کنید.",
+  "chm_link_prompt": "🔗 لینک کانال اصلی را بفرستید: <code>https://t.me/yourchannel</code> یا <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ این شبیه لینک نیست. <code>https://t.me/yourchannel</code> یا <code>@yourchannel</code> را بفرستید.",
+  "chm_saved": "✅ ذخیره شد. دکمه «کانال اصلی» اکنون در انتهای پیشنهاد خرید نمایش داده می‌شود."
 }

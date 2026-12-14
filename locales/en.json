@@ -492,5 +492,14 @@
   "color_success": "Green",
   "color_primary": "Blue",
   "color_danger": "Red",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Main channel",
+  "btn_ch_main": "📢 «Main channel» button",
+  "chm_screen": "📢 <b>«Main channel» button</b> · {title}\n\nShown at the end of the offer, under the payment options. It opens the link you set, e.g. your free main channel.\n\nButton: {status}\nLink: {link}\nColor: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Remove link",
+  "chm_need_link": "First add the link of the main channel.",
+  "chm_link_prompt": "🔗 Send the link of the main channel: <code>https://t.me/yourchannel</code> or <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ This doesn't look like a link. Send <code>https://t.me/yourchannel</code> or <code>@yourchannel</code>.",
+  "chm_saved": "✅ Saved. The «Main channel» button is now shown at the end of the offer."
 }

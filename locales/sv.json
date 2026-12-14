@@ -492,5 +492,14 @@
   "color_success": "Grön",
   "color_primary": "Blå",
   "color_danger": "Röd",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Huvudkanal",
+  "btn_ch_main": "📢 Knappen ”Huvudkanal”",
+  "chm_screen": "📢 <b>Knappen ”Huvudkanal”</b> · {title}\n\nVisas i slutet av erbjudandet, under betalningsalternativen. Den öppnar länken du anger, till exempel din gratis huvudkanal.\n\nKnapp: {status}\nLänk: {link}\nFärg: {color}",
+  "btn_chm_link": "🔗 Länk",
+  "btn_chm_remove": "🗑 Ta bort länken",
+  "chm_need_link": "Lägg först till länken till huvudkanalen.",
+  "chm_link_prompt": "🔗 Skicka länken till huvudkanalen: <code>https://t.me/yourchannel</code> eller <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Det här ser inte ut som en länk. Skicka <code>https://t.me/yourchannel</code> eller <code>@yourchannel</code>.",
+  "chm_saved": "✅ Sparat. Knappen ”Huvudkanal” visas nu i slutet av erbjudandet."
 }

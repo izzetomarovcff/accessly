@@ -492,5 +492,14 @@
   "color_success": "Verde",
   "color_primary": "Albastru",
   "color_danger": "Roșu",
-  "color_none": "Standard"
+  "color_none": "Standard",
+  "btn_main_channel": "📢 Canal principal",
+  "btn_ch_main": "📢 „Canal principal”",
+  "chm_screen": "📢 <b>Butonul „Canal principal”</b> · {title}\n\nApare la finalul ofertei, sub opțiunile de plată. Deschide linkul pe care îl setezi, de exemplu canalul tău principal gratuit.\n\nButon: {status}\nLink: {link}\nCuloare: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Elimină linkul",
+  "chm_need_link": "Mai întâi adaugă linkul canalului principal.",
+  "chm_link_prompt": "🔗 Trimite linkul canalului principal: <code>https://t.me/yourchannel</code> sau <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Acesta nu pare a fi un link. Trimite <code>https://t.me/yourchannel</code> sau <code>@yourchannel</code>.",
+  "chm_saved": "✅ Salvat. Butonul „Canal principal” apare acum la finalul ofertei."
 }

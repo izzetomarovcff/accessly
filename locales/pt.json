@@ -492,5 +492,14 @@
   "color_success": "Verde",
   "color_primary": "Azul",
   "color_danger": "Vermelho",
-  "color_none": "Padrão"
+  "color_none": "Padrão",
+  "btn_main_channel": "📢 Canal principal",
+  "btn_ch_main": "📢 Botão “Canal principal”",
+  "chm_screen": "📢 <b>Botão “Canal principal”</b> · {title}\n\nAparece no final da oferta, abaixo das opções de pagamento. Ele abre o link que você definir, por exemplo, seu canal principal gratuito.\n\nBotão: {status}\nLink: {link}\nCor: {color}",
+  "btn_chm_link": "🔗 Link",
+  "btn_chm_remove": "🗑 Remover link",
+  "chm_need_link": "Primeiro adicione o link do canal principal.",
+  "chm_link_prompt": "🔗 Envie o link do canal principal: <code>https://t.me/yourchannel</code> ou <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Isso não parece um link. Envie <code>https://t.me/yourchannel</code> ou <code>@yourchannel</code>.",
+  "chm_saved": "✅ Salvo. O botão “Canal principal” agora aparece no final da oferta."
 }

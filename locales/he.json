@@ -492,5 +492,14 @@
   "color_success": "ירוק",
   "color_primary": "כחול",
   "color_danger": "אדום",
-  "color_none": "רגיל"
+  "color_none": "רגיל",
+  "btn_main_channel": "📢 ערוץ ראשי",
+  "btn_ch_main": "📢 כפתור “ערוץ ראשי”",
+  "chm_screen": "📢 <b>כפתור “ערוץ ראשי”</b> · {title}\n\nמוצג בסוף ההצעה, מתחת לאפשרויות התשלום. הוא פותח את הקישור שהגדרת, למשל הערוץ הראשי החינמי שלך.\n\nכפתור: {status}\nקישור: {link}\nצבע: {color}",
+  "btn_chm_link": "🔗 קישור",
+  "btn_chm_remove": "🗑 הסרת הקישור",
+  "chm_need_link": "יש להוסיף תחילה את הקישור לערוץ הראשי.",
+  "chm_link_prompt": "🔗 יש לשלוח את הקישור לערוץ הראשי: <code>https://t.me/yourchannel</code> או <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ זה לא נראה כמו קישור. יש לשלוח <code>https://t.me/yourchannel</code> או <code>@yourchannel</code>.",
+  "chm_saved": "✅ נשמר. הכפתור “ערוץ ראשי” מוצג עכשיו בסוף ההצעה."
 }

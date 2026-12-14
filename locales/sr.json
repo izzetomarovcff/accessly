@@ -492,5 +492,14 @@
   "color_success": "Зелена",
   "color_primary": "Плава",
   "color_danger": "Црвена",
-  "color_none": "Стандардна"
+  "color_none": "Стандардна",
+  "btn_main_channel": "📢 Главни канал",
+  "btn_ch_main": "📢 Дугме „Главни канал“",
+  "chm_screen": "📢 <b>Дугме „Главни канал“</b> · {title}\n\nПриказује се на крају понуде, испод опција плаћања. Отвара линк који подесите, на пример ваш бесплатни главни канал.\n\nДугме: {status}\nЛинк: {link}\nБоја: {color}",
+  "btn_chm_link": "🔗 Линк",
+  "btn_chm_remove": "🗑 Уклони линк",
+  "chm_need_link": "Прво додајте линк главног канала.",
+  "chm_link_prompt": "🔗 Пошаљите линк главног канала: <code>https://t.me/yourchannel</code> или <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Ово не изгледа као линк. Пошаљите <code>https://t.me/yourchannel</code> или <code>@yourchannel</code>.",
+  "chm_saved": "✅ Сачувано. Дугме „Главни канал“ сада се приказује на крају понуде."
 }

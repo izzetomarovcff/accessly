@@ -492,5 +492,14 @@
   "color_success": "Зялёны",
   "color_primary": "Сіні",
   "color_danger": "Чырвоны",
-  "color_none": "Стандартны"
+  "color_none": "Стандартны",
+  "btn_main_channel": "📢 Асноўны канал",
+  "btn_ch_main": "📢 «Асноўны канал»",
+  "chm_screen": "📢 <b>Кнопка «Асноўны канал»</b> · {title}\n\nПаказваецца ў канцы прапановы, пад варыянтамі аплаты. Адкрывае зададзеную вамі спасылку, напрыклад на ваш бясплатны асноўны канал.\n\nКнопка: {status}\nСпасылка: {link}\nКолер: {color}",
+  "btn_chm_link": "🔗 Спасылка",
+  "btn_chm_remove": "🗑 Выдаліць спасылку",
+  "chm_need_link": "Спачатку дадайце спасылку на асноўны канал.",
+  "chm_link_prompt": "🔗 Адпраўце спасылку на асноўны канал: <code>https://t.me/yourchannel</code> або <code>@yourchannel</code>.",
+  "chm_link_invalid": "⚠️ Гэта не падобна на спасылку. Адпраўце <code>https://t.me/yourchannel</code> або <code>@yourchannel</code>.",
+  "chm_saved": "✅ Захавана. Кнопка «Асноўны канал» цяпер паказваецца ў канцы прапановы."
 }

@@ -260,6 +260,10 @@ addColumn('channels', 'preview_type', 'TEXT');
 addColumn('channels', 'preview_id', 'TEXT');
 addColumn('channels', 'preview_text', 'TEXT');
 addColumn('channels', 'preview_style', "TEXT NOT NULL DEFAULT 'success'");
+// "Main channel" link button at the end of the offer.
+addColumn('channels', 'main_on', 'INTEGER NOT NULL DEFAULT 0');
+addColumn('channels', 'main_url', 'TEXT');
+addColumn('channels', 'main_style', "TEXT NOT NULL DEFAULT 'success'");
 
 const cache = new Map();
 function stmt(sql) {
