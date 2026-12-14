@@ -41,7 +41,7 @@ async function ownerHome(ctx) {
       [btn(ctx.t('btn_users'), 'o:users'), btn(ctx.t('btn_broadcast'), 'o:bc')],
       [btn(ctx.t('btn_my_channels'), 'a:ch:0'), btn(ctx.t('btn_add_channel'), 'a:add')],
       [btn(ctx.t('btn_settings'), 'o:set'), btn(ctx.t('btn_notifications'), 'n:menu')],
-      [btn(ctx.t('btn_language'), 'l:menu')],
+      [btn(ctx.t('btn_ads'), 'ad:menu'), btn(ctx.t('btn_language'), 'l:menu')],
     ]),
   );
 }
@@ -63,7 +63,8 @@ async function adminHome(ctx) {
       [btn(ctx.t('btn_my_channels'), 'a:ch:0'), btn(ctx.t('btn_add_channel'), 'a:add')],
       [btn(ctx.t('btn_stats'), 'a:stats'), btn(ctx.t('btn_balance'), 'a:bal')],
       [btn(ctx.t('btn_broadcast'), 'a:bc'), btn(ctx.t('btn_notifications'), 'n:menu')],
-      [btn(ctx.t('btn_language'), 'l:menu'), btn(ctx.t('btn_help'), 'help')],
+      [btn(ctx.t('btn_ads'), 'ad:menu'), btn(ctx.t('btn_language'), 'l:menu')],
+      [btn(ctx.t('btn_help'), 'help')],
     ]),
   );
 }

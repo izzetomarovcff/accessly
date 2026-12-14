@@ -22,6 +22,14 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
 - **Bildirişlər** (🔔 düyməsi və ya `/notifications`, hər biri ayrıca açılıb-bağlanır):
   - Admin öz kanalları üzrə xəbər alır: qoşulma sorğusu, yeni üzv, satış, dəvətlə pulsuz giriş, abunəsi bitən və kanaldan çıxarılan üzv, kanalı özü tərk edən üzv (bu sonuncu default olaraq bağlıdır). Kimsə botun linki olmadan, başqa linklə qoşulsa, bu xəbərdarlıqla gəlir.
   - Owner bunlardan əlavə bütün platforma üzrə xəbər alır: yeni bot istifadəçisi (haradan gəldiyi ilə), yeni qoşulan kanal, bütün satışlar, botun hüququnu itirdiyi kanallar, istəsə bütün kanallardakı qoşulma sorğuları.
+- **Reklam** (📣 düyməsi və ya `/ads`):
+  - Reklam şəkil, video, GIF və ya mətndən, altında isə URL düymələrindən ibarət olur. Göndərilməzdən əvvəl müəllif onun önizləməsini görür.
+  - Owner reklamı pulsuzdur və botun bütün istifadəçilərinə gedir.
+  - Admin reklamı pulludur, qiymət hər 1000 alıcı üçün ayarlanır. İstifadəçi artdıqca "hamıya göndər" qiyməti də artır. Admin istəsə öz büdcəsini yazır və büdcəyə uyğun sayda adama göndərilir.
+  - Pul əvvəlcə reklam balansından, çatmasa satış balansından çıxılır. Reklam balansı ⭐ Stars və ya 💎 Crypto Bot ilə artırılır, çıxarıla bilməz. Çatdırıla bilməyən hissənin pulu geri qaytarılır.
+  - Admin reklamları default olaraq ownerin təsdiqindən keçir. Rədd edilsə, pul geri qaytarılır.
+  - **Spama qarşı:** bir istifadəçi N saatda ən çox bir reklam alır. Hər müəllif reklamlar arasında gözləməlidir və eyni anda yalnız bir reklamı ola bilər. Reklamlar növbə ilə, saniyədə ~25 mesaj sürəti ilə göndərilir. Botu bloklayanlar avtomatik çıxarılır.
+  - Owner bütün parametrləri ayarlayır: qiymət, istifadəçi başına limit, fasilələr, minimum büdcə, minimum balans artırma, moderasiya, reklamı açıb-bağlama.
 - **Statistika, yayım (broadcast), CSV export, əllə giriş vermə, texniki iş rejimi** və s.
 
 ## Quraşdırma

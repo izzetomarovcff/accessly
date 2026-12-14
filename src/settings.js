@@ -17,6 +17,14 @@ const DEFAULTS = {
   owner_contact: '', // @username of the owner for the "contact" button
   maintenance: '0',
   notify_sales: '1', // notify the owner about every sale
+  ads_enabled: '1', // admins may buy ads
+  ad_moderation: '1', // admin ads wait for the owner's approval
+  ad_cpm: '2', // USD per 1000 recipients of an admin ad
+  ad_user_hours: '24', // a user gets at most one ad per N hours
+  ad_gap_hours: '24', // min hours between two ads of the same admin
+  ad_owner_gap_hours: '6', // min hours between two owner ads
+  ad_min_budget: '1', // USD
+  ad_min_topup: '1', // USD
 };
 
 const cache = new Map();

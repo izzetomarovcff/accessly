@@ -28,6 +28,7 @@ let msgId = 1;
 let linkN = 1;
 const members = {}; // `${chat}:${user}` -> status
 const problems = [];
+const unreachable = new Set(); // chat ids that answer 403 (blocked the bot)
 
 function checkText(method, text, payload) {
   if (!text) return;
@@ -62,6 +63,12 @@ async function callApi(method, payload = {}) {
       return { id: BOT_ID, is_bot: true, first_name: 'Accessly', username: 'accessly_test_bot' };
     case 'sendMessage':
     case 'sendPhoto':
+      if (unreachable.has(payload.chat_id)) {
+        const e = new Error('Forbidden: bot was blocked by the user');
+        e.response = { ok: false, error_code: 403, description: 'Forbidden: bot was blocked by the user' };
+        throw e;
+      }
+    // falls through
     case 'sendVideo':
     case 'sendAnimation':
     case 'sendDocument':
@@ -481,6 +488,177 @@ const mark = () => calls.length;
   assert(calls.some((c) => c.method === 'approveChatJoinRequest' && c.payload.user_id === cryptoBuyer));
   assert(db.get('SELECT * FROM earnings WHERE payment_id = ?', cp.id).net === 2.37); // $2.50 − 5% admin commission (0.13)
   await press(ADMIN, 'a:bal');
+
+  // ---------------- ads ----------------
+  const ads = require('../src/services/ads');
+  const finance = require('../src/services/finance');
+  for (let i = 1; i <= 10; i++) db.run('INSERT OR IGNORE INTO users(id, first_name, created_at, last_seen) VALUES(?, ?, 0, ?)', 5000 + i, `R${i}`, i);
+  unreachable.add(5010);
+  const lastAlert = () => last('answerCallbackQuery')?.payload?.text || '';
+
+  step('owner ad: media + caption + url buttons → preview → sent to everyone (free)');
+  await press(OWNER, 'ad:menu');
+  assert(buttons(lastTextTo(OWNER)).includes('ad:new'));
+  await press(OWNER, 'ad:new');
+  await send(OWNER, '', { text: undefined, photo: [{ file_id: 'ADPIC_S' }, { file_id: 'ADPIC' }], caption: 'Big sale', caption_entities: [{ type: 'bold', offset: 0, length: 3 }] });
+  let ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, OWNER);
+  assert(ad && ad.media_id === 'ADPIC' && ad.text === '<b>Big</b> sale' && ad.paid === 0);
+  await send(OWNER, 'Site - https://example.com | Channel - t.me/example\nBuy - https://example.com/buy');
+  const pv = last('sendPhoto', OWNER);
+  assert.deepStrictEqual(pv.payload.reply_markup.inline_keyboard.map((r) => r.map((b) => b.url)), [['https://example.com', 'https://t.me/example'], ['https://example.com/buy']]);
+  const eligibleOwner = ads.eligibleCount(OWNER);
+  assert(eligibleOwner >= 10, `eligible ${eligibleOwner}`);
+  assert(buttons(last('sendMessage', OWNER)).includes(`ad:go:${ad.id}`));
+  await press(OWNER, `ad:go:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'queued');
+  m0 = mark();
+  await ads.tick(bot.telegram, { pause: 0 });
+  ad = ads.getAd(ad.id);
+  assert.strictEqual(ad.status, 'done');
+  assert.strictEqual(ad.sent + ad.failed, eligibleOwner);
+  assert.strictEqual(ad.failed, 1, 'blocked user counted as failed');
+  assert(calls.slice(m0).some((c) => c.method === 'sendPhoto' && c.payload.chat_id === BUYER && c.payload.caption === '<b>Big</b> sale'));
+  assert(!calls.slice(m0).some((c) => c.method === 'sendPhoto' && c.payload.chat_id === OWNER), 'author does not get own ad');
+  assert.strictEqual(db.get('SELECT blocked_bot FROM users WHERE id = 5010').blocked_bot, 1);
+  assert(sentSince(m0, OWNER, '✅').length === 1, 'owner gets the report');
+
+  step('anti-spam: author pause and per-user cooldown');
+  await press(OWNER, 'ad:new');
+  assert(/\d/.test(lastAlert()), 'owner must wait before the next ad');
+  settings.setSetting('ad_owner_gap_hours', '0');
+  await press(OWNER, 'ad:new');
+  await send(OWNER, 'Second ad');
+  ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, OWNER);
+  await press(OWNER, `ad:nb:${ad.id}`);
+  assert.strictEqual(ads.eligibleCount(OWNER), 0, 'everyone is in the cooldown');
+  await press(OWNER, `ad:go:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'draft', 'nothing to send while users are in cooldown');
+  await press(OWNER, `ad:del:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'cancelled');
+
+  step('admin ad: not enough money → top up with Stars → budget → owner review → sent, paid per recipient');
+  settings.setSetting('ad_user_hours', '0');
+  settings.setSetting('ad_cpm', '100'); // $0.10 per recipient
+  db.run('DELETE FROM earnings WHERE admin_id = ?', ADMIN); // start the admin with an empty sales balance
+  db.run('DELETE FROM withdrawals WHERE admin_id = ?', ADMIN);
+  await press(ADMIN, 'ad:menu');
+  assert(buttons(lastTextTo(ADMIN)).includes('ad:top'));
+  await press(ADMIN, 'ad:new');
+  await send(ADMIN, 'Join my channel!');
+  ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, ADMIN);
+  assert(ad && ad.paid === 1);
+  await press(ADMIN, `ad:nb:${ad.id}`);
+  assert(buttons(last('sendMessage', ADMIN)).includes(`ad:all:${ad.id}`));
+  await press(ADMIN, `ad:all:${ad.id}`);
+  assert(buttons(lastTextTo(ADMIN)).includes('ad:top'), 'no money yet → top-up offered');
+  await press(ADMIN, 'ad:top');
+  await press(ADMIN, 'ad:tp:5');
+  await press(ADMIN, 'ad:tm:s:5');
+  const tp = db.get(`SELECT * FROM topups WHERE admin_id = ? ORDER BY id DESC`, ADMIN);
+  assert.strictEqual(tp.amount, Math.ceil(5 / 0.013));
+  assert(calls.some((c) => c.method === 'createInvoiceLink' && c.payload.payload === `t${tp.id}` && c.payload.prices[0].amount === tp.amount));
+  await bot.handleUpdate({ update_id: updateId++, pre_checkout_query: { id: 'pcq_t', from: user(ADMIN), currency: 'XTR', total_amount: tp.amount, invoice_payload: `t${tp.id}` } });
+  assert.strictEqual(last('answerPreCheckoutQuery').payload.ok, true);
+  await bot.handleUpdate({ update_id: updateId++, pre_checkout_query: { id: 'pcq_t2', from: user(BUYER), currency: 'XTR', total_amount: tp.amount, invoice_payload: `t${tp.id}` } });
+  assert.strictEqual(last('answerPreCheckoutQuery').payload.ok, false, 'someone else cannot pay this top-up');
+  m0 = mark();
+  const topupPay = { currency: 'XTR', total_amount: tp.amount, invoice_payload: `t${tp.id}`, telegram_payment_charge_id: 'tch_1' };
+  await send(ADMIN, '', { text: undefined, successful_payment: topupPay });
+  await send(ADMIN, '', { text: undefined, successful_payment: topupPay });
+  assert.strictEqual(ads.credit(ADMIN), 5, 'credited once');
+  assert(sentSince(m0, OWNER, '💳').length === 1, 'owner notified about top-up');
+
+  await press(ADMIN, `ad:bud:${ad.id}`);
+  await send(ADMIN, '0.3');
+  assert(!buttons(lastTextTo(ADMIN)).some((b) => b.startsWith('ad:pay')), 'below the minimum budget');
+  settings.setSetting('ad_min_budget', '0.2');
+  await send(ADMIN, '0.3');
+  assert(buttons(lastTextTo(ADMIN)).includes(`ad:pay:${ad.id}:3`));
+  m0 = mark();
+  await press(ADMIN, `ad:pay:${ad.id}:3`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'review');
+  assert.strictEqual(ads.credit(ADMIN), 4.7);
+  assert(sentSince(m0, OWNER, `#${ad.id}`).some((c) => buttons(c).includes(`ad:ok:${ad.id}`)), 'owner gets the ad for review');
+  assert(calls.slice(m0).some((c) => c.method === 'sendMessage' && c.payload.chat_id === OWNER && c.payload.text === 'Join my channel!'), 'owner sees the ad itself');
+  await press(OWNER, `ad:ok:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'queued');
+  m0 = mark();
+  await ads.tick(bot.telegram, { pause: 0 });
+  ad = ads.getAd(ad.id);
+  assert.strictEqual(ad.status, 'done');
+  assert.strictEqual(ad.sent, 3);
+  assert(!calls.slice(m0).some((c) => c.payload.text === 'Join my channel!' && [OWNER, ADMIN].includes(c.payload.chat_id)));
+  assert(sentSince(m0, ADMIN, '✅').length === 1, 'admin gets the report');
+
+  step('rejected ad → money returned');
+  await press(ADMIN, 'ad:new');
+  assert(/\d/.test(lastAlert()), 'admin pause between ads');
+  settings.setSetting('ad_gap_hours', '0');
+  await press(ADMIN, 'ad:new');
+  await send(ADMIN, 'Spammy ad');
+  ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, ADMIN);
+  await press(ADMIN, `ad:nb:${ad.id}`);
+  await press(ADMIN, `ad:all:${ad.id}`);
+  const allN = ads.eligibleCount(ADMIN);
+  await press(ADMIN, `ad:pay:${ad.id}:${allN}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'review');
+  assert(ads.credit(ADMIN) < 4.7);
+  await press(OWNER, `ad:rj:${ad.id}`);
+  await send(OWNER, 'Not allowed');
+  assert.strictEqual(ads.getAd(ad.id).status, 'rejected');
+  assert.strictEqual(ads.credit(ADMIN), 4.7);
+  assert(last('sendMessage', ADMIN).payload.text.includes('Not allowed'));
+
+  step('paying from the sales balance when the ad balance runs out; unused money returned');
+  settings.setSetting('ad_moderation', '0');
+  settings.setSetting('ad_cpm', '1000'); // $1 per recipient
+  db.run('INSERT INTO earnings(admin_id, channel_id, payment_id, gross, commission, net, created_at) VALUES(?, ?, ?, 2, 0, 2, 0)', ADMIN, ch.id, 999999);
+  assert.strictEqual(finance.balance(ADMIN).available, 2);
+  await press(ADMIN, 'ad:new');
+  await send(ADMIN, 'Last ad');
+  ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, ADMIN);
+  await press(ADMIN, `ad:nb:${ad.id}`);
+  await press(ADMIN, `ad:pay:${ad.id}:6`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'queued', 'no review when moderation is off');
+  assert.strictEqual(ads.credit(ADMIN), 0);
+  assert.strictEqual(finance.balance(ADMIN).available, 0.7);
+  // Only 2 users can still be reached → 4 recipients' worth is returned (to the sales balance first).
+  db.run('UPDATE users SET blocked_bot = 1 WHERE id IN (SELECT id FROM users WHERE id NOT IN (?, ?) ORDER BY last_seen DESC LIMIT -1 OFFSET 2)', OWNER, ADMIN);
+  await ads.tick(bot.telegram, { pause: 0 });
+  ad = ads.getAd(ad.id);
+  assert.strictEqual(ad.sent, 2);
+  assert.strictEqual(ad.refunded, 4);
+  assert.strictEqual(finance.balance(ADMIN).available, 2, 'sales balance restored first');
+  assert.strictEqual(ads.credit(ADMIN), 2.7);
+  db.run('UPDATE users SET blocked_bot = 0');
+
+  step('owner can stop a queued ad; admin cannot act on others\' ads; ad settings');
+  await press(ADMIN, 'ad:new');
+  await send(ADMIN, 'Queued ad');
+  ad = db.get(`SELECT * FROM ads WHERE author_id = ? AND status = 'draft'`, ADMIN);
+  await press(ADMIN, `ad:nb:${ad.id}`);
+  await press(ADMIN, `ad:pay:${ad.id}:2`);
+  assert.strictEqual(ads.credit(ADMIN), 0.7);
+  await press(BUYER, `ad:cx:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'queued');
+  await press(OWNER, `ad:v:${ad.id}`);
+  assert(buttons(lastTextTo(OWNER)).includes(`ad:cx:${ad.id}`));
+  await press(OWNER, `ad:cx:${ad.id}`);
+  assert.strictEqual(ads.getAd(ad.id).status, 'cancelled');
+  assert.strictEqual(ads.credit(ADMIN), 2.7);
+  await press(OWNER, 'ad:set');
+  await press(OWNER, 'ad:st:ads_enabled');
+  assert.strictEqual(settings.bool('ads_enabled'), false);
+  await press(ADMIN, 'ad:new');
+  assert(!db.get(`SELECT 1 FROM ads WHERE author_id = ? AND status = 'draft'`, ADMIN));
+  await press(OWNER, 'ad:st:ads_enabled');
+  await press(OWNER, 'ad:se:ad_cpm');
+  await send(OWNER, '3.5');
+  assert.strictEqual(settings.num('ad_cpm'), 3.5);
+  await press(OWNER, 'ad:l:0');
+  await press(ADMIN, 'ad:l:0');
+  await send(ADMIN, '/ads');
+  assert(calls.some((c) => c.method === 'setMyCommands' && c.payload.commands.some((x) => x.command === 'ads')));
 
   step('maintenance mode blocks non-owners');
   settings.setSetting('maintenance', '1');

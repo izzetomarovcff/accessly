@@ -8,7 +8,7 @@ const users = require('./users');
 /** Events about a channel, sent to the admin who owns it. */
 const ADMIN_EVENTS = ['join_request', 'new_member', 'sale', 'referral', 'expired', 'left'];
 /** Platform-wide events, sent to the owner (super admin). */
-const OWNER_EVENTS = ['new_user', 'new_channel', 'sales_all', 'join_all', 'channel_lost'];
+const OWNER_EVENTS = ['new_user', 'new_channel', 'sales_all', 'join_all', 'channel_lost', 'ads'];
 
 const DEFAULTS = {
   join_request: 1,
@@ -22,6 +22,7 @@ const DEFAULTS = {
   sales_all: 1,
   join_all: 0,
   channel_lost: 1,
+  ads: 1,
 };
 
 function enabled(userId, event) {

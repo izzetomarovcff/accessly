@@ -179,6 +179,64 @@ CREATE TABLE IF NOT EXISTS notify_prefs (
   PRIMARY KEY (user_id, event)
 );
 
+-- Ads: owner ads are free, admin ads are paid per recipient from the ad balance or earnings.
+CREATE TABLE IF NOT EXISTS ads (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  author_id   INTEGER NOT NULL,
+  paid        INTEGER NOT NULL DEFAULT 0,
+  media_type  TEXT,
+  media_id    TEXT,
+  text        TEXT NOT NULL DEFAULT '',
+  buttons     TEXT NOT NULL DEFAULT '[]',
+  max_users   INTEGER,
+  price       REAL NOT NULL DEFAULT 0,
+  charged     REAL NOT NULL DEFAULT 0,
+  refunded    REAL NOT NULL DEFAULT 0,
+  status      TEXT NOT NULL DEFAULT 'draft',
+  sent        INTEGER NOT NULL DEFAULT 0,
+  failed      INTEGER NOT NULL DEFAULT 0,
+  note        TEXT,
+  created_at  INTEGER NOT NULL,
+  started_at  INTEGER,
+  finished_at INTEGER
+);
+CREATE INDEX IF NOT EXISTS idx_ads_status ON ads(status, id);
+CREATE INDEX IF NOT EXISTS idx_ads_author ON ads(author_id, id);
+
+CREATE TABLE IF NOT EXISTS ad_deliveries (
+  ad_id   INTEGER NOT NULL,
+  user_id INTEGER NOT NULL,
+  sent_at INTEGER NOT NULL,
+  PRIMARY KEY (ad_id, user_id)
+);
+CREATE INDEX IF NOT EXISTS idx_ad_deliveries_user ON ad_deliveries(user_id, sent_at);
+
+-- Money movements of admins for ads. source: 'credit' (topped-up ad balance) or 'earnings' (sales balance).
+CREATE TABLE IF NOT EXISTS ad_ledger (
+  id         INTEGER PRIMARY KEY AUTOINCREMENT,
+  admin_id   INTEGER NOT NULL,
+  amount     REAL NOT NULL,
+  source     TEXT NOT NULL,
+  kind       TEXT NOT NULL,
+  ad_id      INTEGER,
+  topup_id   INTEGER UNIQUE,
+  created_at INTEGER NOT NULL
+);
+CREATE INDEX IF NOT EXISTS idx_ad_ledger_admin ON ad_ledger(admin_id, source);
+
+CREATE TABLE IF NOT EXISTS topups (
+  id          INTEGER PRIMARY KEY AUTOINCREMENT,
+  admin_id    INTEGER NOT NULL,
+  method      TEXT NOT NULL,
+  amount      REAL NOT NULL,
+  usd         REAL NOT NULL,
+  status      TEXT NOT NULL DEFAULT 'pending',
+  external_id TEXT,
+  url         TEXT,
+  created_at  INTEGER NOT NULL,
+  paid_at     INTEGER
+);
+
 CREATE TABLE IF NOT EXISTS access_requests (
   user_id    INTEGER PRIMARY KEY,
   created_at INTEGER NOT NULL

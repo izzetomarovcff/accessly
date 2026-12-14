@@ -24,7 +24,8 @@ function ownerStats(ctx) {
   const rev = (from) => usd(q('SELECT COALESCE(SUM(gross), 0) AS s FROM earnings WHERE created_at > ?', from));
   const owed =
     q(`SELECT COALESCE(SUM(net), 0) AS s FROM earnings WHERE admin_id != ?`, OWNER_ID) -
-    q(`SELECT COALESCE(SUM(amount), 0) AS s FROM withdrawals WHERE status = 'paid'`);
+    q(`SELECT COALESCE(SUM(amount), 0) AS s FROM withdrawals WHERE status = 'paid'`) +
+    q(`SELECT COALESCE(SUM(amount), 0) AS s FROM ad_ledger WHERE source = 'earnings'`);
   const text = ctx.t('owner_stats', {
     users: q('SELECT COUNT(*) AS c FROM users'),
     today: q('SELECT COUNT(*) AS c FROM users WHERE created_at > ?', ts - DAY),

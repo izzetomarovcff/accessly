@@ -35,13 +35,16 @@ function balance(adminId) {
   const gross = val('SELECT COALESCE(SUM(gross), 0) AS s FROM earnings WHERE admin_id = ?', adminId) || 0;
   const pending = val(`SELECT COALESCE(SUM(amount), 0) AS s FROM withdrawals WHERE admin_id = ? AND status = 'pending'`, adminId) || 0;
   const paid = val(`SELECT COALESCE(SUM(amount), 0) AS s FROM withdrawals WHERE admin_id = ? AND status = 'paid'`, adminId) || 0;
+  // Spent on ads from the sales balance (spends are negative, refunds positive).
+  const ads = -(val(`SELECT COALESCE(SUM(amount), 0) AS s FROM ad_ledger WHERE admin_id = ? AND source = 'earnings'`, adminId) || 0);
   return {
     gross: round2(gross),
     earned: round2(earned),
     onHold: round2(earned - matured),
     pending: round2(pending),
     paid: round2(paid),
-    available: Math.max(0, round2(matured - pending - paid)),
+    ads: round2(ads),
+    available: Math.max(0, round2(matured - pending - paid - ads)),
   };
 }
 

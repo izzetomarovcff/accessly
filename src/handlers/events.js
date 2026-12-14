@@ -11,6 +11,7 @@ const channels = require('../services/channels');
 const offer = require('../services/offer');
 const subs = require('../services/subs');
 const access = require('../services/access');
+const ads = require('../services/ads');
 const notify = require('../services/notify');
 const payments = require('../services/payments');
 
@@ -180,6 +181,13 @@ bot.on('chat_join_request', async (ctx) => {
 // ---------- Telegram Stars ----------
 bot.on('pre_checkout_query', async (ctx) => {
   const q = ctx.preCheckoutQuery;
+  const tm = /^t(\d+)$/.exec(q.invoice_payload || '');
+  if (tm) {
+    // Ad balance top-up
+    const tp = ads.getTopup(Number(tm[1]));
+    const ok = tp && ['pending', 'expired'].includes(tp.status) && tp.method === 'stars' && q.currency === 'XTR' && q.total_amount === tp.amount && tp.admin_id === q.from.id;
+    return ctx.answerPreCheckoutQuery(Boolean(ok), ok ? undefined : ctx.t('pay_invalid'));
+  }
   const m = /^p(\d+)$/.exec(q.invoice_payload || '');
   const p = m && payments.getPayment(Number(m[1]));
   const ch = p && channels.getChannel(p.channel_id);
@@ -197,6 +205,12 @@ bot.on('pre_checkout_query', async (ctx) => {
 
 bot.on(message('successful_payment'), async (ctx) => {
   const sp = ctx.message.successful_payment;
+  const tm = /^t(\d+)$/.exec(sp.invoice_payload || '');
+  if (tm) {
+    const tp = ads.completeTopup(Number(tm[1]), sp.telegram_payment_charge_id);
+    if (tp) await ads.topupDone(ctx.telegram, tp);
+    return;
+  }
   const m = /^p(\d+)$/.exec(sp.invoice_payload || '');
   if (!m) return;
   const done = payments.markPaid(Number(m[1]), { externalId: sp.telegram_payment_charge_id, asset: 'XTR' });

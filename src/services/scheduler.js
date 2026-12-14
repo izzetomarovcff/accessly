@@ -1,4 +1,4 @@
-// Background jobs: subscription expiry + reminders, crypto payment polling.
+// Background jobs: subscription expiry + reminders, crypto payment polling, sending ads.
 const { all, run } = require('../db');
 const settings = require('../settings');
 const { now, DAY, esc, fmtDate } = require('../utils');
@@ -9,6 +9,8 @@ const channels = require('./channels');
 const access = require('./access');
 const payments = require('./payments');
 const notify = require('./notify');
+const ads = require('./ads');
+const runtime = require('../runtime');
 const { mention } = require('../utils');
 
 async function expireSubs(telegram) {
@@ -81,7 +83,13 @@ function start(telegram) {
     await expireSubs(telegram);
     await remind(telegram);
   });
-  const cryptoJob = guard('crypto', () => payments.pollCrypto(telegram));
+  const cryptoJob = guard('crypto', async () => {
+    await payments.pollCrypto(telegram);
+    await ads.pollTopups(telegram);
+  });
+  const adsJob = guard('ads', () => ads.tick(telegram));
+  runtime.kickAds = () => setImmediate(adsJob);
+  setInterval(adsJob, 15 * 1000);
   setInterval(subsJob, 60 * 1000);
   setInterval(cryptoJob, 20 * 1000);
   setTimeout(subsJob, 5000);
