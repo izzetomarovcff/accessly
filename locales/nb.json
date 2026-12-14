@@ -2,6 +2,7 @@
   "cmd_start": "Hovedmeny",
   "cmd_panel": "Kontrollpanel",
   "cmd_stats": "Statistikk",
+  "cmd_system": "Teknisk systemstatus",
   "cmd_admins": "Administrer administratorer",
   "cmd_channels": "Kanaler",
   "cmd_withdrawals": "Utbetalingsforespørsler",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Annonser er slått på igjen.",
   "btn_ads_state_on": "🔔 Annonser: på",
   "btn_ads_state_off": "🔕 Annonser: av",
-  "ads_optout_line": "🔕 Brukere som har slått av annonser: <b>{n}</b>"
+  "ads_optout_line": "🔕 Brukere som har slått av annonser: <b>{n}</b>",
+  "btn_system": "🖥 System",
+  "btn_db_check": "🧪 Sjekk databasen",
+  "system_screen": "🖥 <b>Systemstatus</b>\n\n<b>Bot</b>\n📦 Versjon: <code>{version}</code>\n🟢 Oppetid: <b>{uptime}</b> (siden {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Behandlede oppdateringer: {updates} · snitt {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Serverens oppetid: {server_uptime}\n🧠 Botens minne: {rss} (heap {heap})\n🧠 Serverens minne: {sys_mem}\n🔥 CPU × belastning (1/5/15 min): {cpu}\n💾 Ledig diskplass: {disk}\n\n<b>Database</b>\n🗄 Størrelse: {db}\n📊 {rows}\n🛟 Sikkerhetskopier: {backups}\n\n<b>Tilkoblinger</b>\n✈️ Telegram API: {tg}\n📥 Ventende oppdateringer: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Bakgrunnsjobber</b> (siste kjøring)\n<code>{jobs}</code>\n\n<b>Køer</b>\n📣 Annonser i kø: {ads_queue} · venter på gjennomgang: {ads_review}\n💎 Ubetalte kryptofakturaer: {crypto_pending}\n📥 Ventende forespørsler om å bli med: {join_pending}\n\n<b>Feil siden start</b>: {errors}\n⚠️ Siste: {last_error}",
+  "sys_db_ok": "🧪 Databasesjekk: ✅ ingen problemer ({ms} ms)",
+  "sys_db_bad": "🧪 Databasesjekk: ❌ <code>{result}</code> ({ms} ms). Gjenopprett den nyeste sikkerhetskopien (se DEPLOY.md)."
 }

@@ -2,6 +2,7 @@
   "cmd_start": "Əsas menyu",
   "cmd_panel": "İdarə paneli",
   "cmd_stats": "Statistika",
+  "cmd_system": "Texniki sistem vəziyyəti",
   "cmd_admins": "Adminlərin idarəsi",
   "cmd_channels": "Kanallar",
   "cmd_withdrawals": "Çıxarış sorğuları",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Reklam yenidən açıldı.",
   "btn_ads_state_on": "🔔 Reklam: açıq",
   "btn_ads_state_off": "🔕 Reklam: bağlı",
-  "ads_optout_line": "🔕 Reklamı söndürən istifadəçilər: <b>{n}</b>"
+  "ads_optout_line": "🔕 Reklamı söndürən istifadəçilər: <b>{n}</b>",
+  "btn_system": "🖥 Sistem",
+  "btn_db_check": "🧪 Bazanı yoxla",
+  "system_screen": "🖥 <b>Sistem vəziyyəti</b>\n\n<b>Bot</b>\n📦 Versiya: <code>{version}</code>\n🟢 İş müddəti: <b>{uptime}</b> (başlanğıc: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Emal edilmiş yeniləmələr: {updates} · orta {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Serverin iş müddəti: {server_uptime}\n🧠 Botun yaddaşı: {rss} (heap {heap})\n🧠 Serverin yaddaşı: {sys_mem}\n🔥 CPU × yük (1/5/15 dəq): {cpu}\n💾 Boş disk: {disk}\n\n<b>Verilənlər bazası</b>\n🗄 Ölçü: {db}\n📊 {rows}\n🛟 Ehtiyat nüsxələr: {backups}\n\n<b>Bağlantılar</b>\n✈️ Telegram API: {tg}\n📥 Gözləyən yeniləmələr: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Fon tapşırıqları</b> (son icra)\n<code>{jobs}</code>\n\n<b>Növbələr</b>\n📣 Növbədəki reklamlar: {ads_queue} · yoxlama gözləyir: {ads_review}\n💎 Ödənilməmiş kripto hesablar: {crypto_pending}\n📥 Gözləyən qoşulma sorğuları: {join_pending}\n\n<b>Başlanğıcdan bəri xətalar</b>: {errors}\n⚠️ Sonuncu: {last_error}",
+  "sys_db_ok": "🧪 Bazanın yoxlanışı: ✅ problem yoxdur ({ms} ms)",
+  "sys_db_bad": "🧪 Bazanın yoxlanışı: ❌ <code>{result}</code> ({ms} ms). Ən son ehtiyat nüsxəni bərpa edin (DEPLOY.md-ə baxın)."
 }

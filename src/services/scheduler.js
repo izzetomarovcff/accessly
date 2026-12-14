@@ -11,6 +11,7 @@ const payments = require('./payments');
 const notify = require('./notify');
 const ads = require('./ads');
 const runtime = require('../runtime');
+const system = require('./system');
 const { mention } = require('../utils');
 
 async function expireSubs(telegram) {
@@ -68,9 +69,13 @@ function guard(name, fn) {
   return async () => {
     if (busy) return;
     busy = true;
+    const t0 = Date.now();
     try {
       await fn();
+      system.recordJob(name, t0);
     } catch (e) {
+      system.recordJob(name, t0, e);
+      system.recordError(`job:${name}`, e);
       console.error(`[job:${name}]`, e.message);
     } finally {
       busy = false;

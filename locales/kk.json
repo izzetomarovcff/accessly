@@ -2,6 +2,7 @@
   "cmd_start": "Басты мәзір",
   "cmd_panel": "Басқару панелі",
   "cmd_stats": "Статистика",
+  "cmd_system": "Жүйенің техникалық күйі",
   "cmd_admins": "Әкімшілерді басқару",
   "cmd_channels": "Арналар",
   "cmd_withdrawals": "Төлем сұраулары",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Жарнама қайта қосылды.",
   "btn_ads_state_on": "🔔 Жарнама: қосулы",
   "btn_ads_state_off": "🔕 Жарнама: өшірулі",
-  "ads_optout_line": "🔕 Жарнаманы өшірген пайдаланушылар: <b>{n}</b>"
+  "ads_optout_line": "🔕 Жарнаманы өшірген пайдаланушылар: <b>{n}</b>",
+  "btn_system": "🖥 Жүйе",
+  "btn_db_check": "🧪 Дерекқорды тексеру",
+  "system_screen": "🖥 <b>Жүйе күйі</b>\n\n<b>Бот</b>\n📦 Нұсқа: <code>{version}</code>\n🟢 Жұмыс уақыты: <b>{uptime}</b> (іске қосылды: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Өңделген жаңартулар: {updates} · орташа {avg}\n\n<b>Сервер</b>\n💻 {platform}\n⏱ Сервердің жұмыс уақыты: {server_uptime}\n🧠 Бот жадысы: {rss} (heap {heap})\n🧠 Сервер жадысы: {sys_mem}\n🔥 CPU × жүктеме (1/5/15 мин): {cpu}\n💾 Бос диск: {disk}\n\n<b>Дерекқор</b>\n🗄 Көлемі: {db}\n📊 {rows}\n🛟 Сақтық көшірмелер: {backups}\n\n<b>Қосылымдар</b>\n✈️ Telegram API: {tg}\n📥 Күтудегі жаңартулар: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Фондық тапсырмалар</b> (соңғы іске қосу)\n<code>{jobs}</code>\n\n<b>Кезектер</b>\n📣 Кезектегі жарнамалар: {ads_queue} · тексеруді күтуде: {ads_review}\n💎 Төленбеген крипто-шоттар: {crypto_pending}\n📥 Күтудегі қосылу өтінімдері: {join_pending}\n\n<b>Іске қосылғаннан бергі қателер</b>: {errors}\n⚠️ Соңғысы: {last_error}",
+  "sys_db_ok": "🧪 Дерекқорды тексеру: ✅ ақау жоқ ({ms} мс)",
+  "sys_db_bad": "🧪 Дерекқорды тексеру: ❌ <code>{result}</code> ({ms} мс). Соңғы сақтық көшірмені қалпына келтіріңіз (DEPLOY.md қараңыз)."
 }

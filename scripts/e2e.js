@@ -681,6 +681,22 @@ const mark = () => calls.length;
   await send(ADMIN, '/ads');
   assert(calls.some((c) => c.method === 'setMyCommands' && c.payload.commands.some((x) => x.command === 'ads')));
 
+  step('owner system status + database check; others have no access');
+  require('../src/services/system').recordJob('subs', Date.now() - 5);
+  await press(OWNER, 'o:stats');
+  assert(buttons(lastTextTo(OWNER)).includes('o:sys'));
+  await press(OWNER, 'o:sys');
+  let sys = lastTextTo(OWNER).payload.text;
+  assert(sys.startsWith('🖥') && sys.includes(require('../package.json').version) && sys.includes('subs: ✅'), sys.slice(0, 300));
+  assert(sys.length < 4096);
+  await press(OWNER, 'o:sysdb');
+  assert(lastTextTo(OWNER).payload.text.includes('🧪') && lastTextTo(OWNER).payload.text.includes('✅'));
+  await send(OWNER, '/system');
+  assert(last('sendMessage', OWNER).payload.text.startsWith('🖥'));
+  m0 = mark();
+  await press(ADMIN, 'o:sys');
+  assert(!calls.slice(m0).some((c) => String(c.payload.text || '').startsWith('🖥')), 'admin cannot open system status');
+
   step('maintenance mode blocks non-owners');
   settings.setSetting('maintenance', '1');
   await send(ADMIN, '/start');

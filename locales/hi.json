@@ -2,6 +2,7 @@
   "cmd_start": "मुख्य मेन्यू",
   "cmd_panel": "कंट्रोल पैनल",
   "cmd_stats": "आँकड़े",
+  "cmd_system": "तकनीकी सिस्टम स्थिति",
   "cmd_admins": "एडमिन मैनेज करें",
   "cmd_channels": "चैनल",
   "cmd_withdrawals": "पेआउट अनुरोध",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 विज्ञापन फिर से चालू कर दिए गए हैं।",
   "btn_ads_state_on": "🔔 विज्ञापन: चालू",
   "btn_ads_state_off": "🔕 विज्ञापन: बंद",
-  "ads_optout_line": "🔕 विज्ञापन बंद करने वाले उपयोगकर्ता: <b>{n}</b>"
+  "ads_optout_line": "🔕 विज्ञापन बंद करने वाले उपयोगकर्ता: <b>{n}</b>",
+  "btn_system": "🖥 सिस्टम",
+  "btn_db_check": "🧪 डेटाबेस जाँचें",
+  "system_screen": "🖥 <b>सिस्टम स्थिति</b>\n\n<b>बॉट</b>\n📦 संस्करण: <code>{version}</code>\n🟢 चल रहा है: <b>{uptime}</b> ({started} से)\n⚙️ Node.js {node} · PID {pid}\n📨 संसाधित अपडेट: {updates} · औसत {avg}\n\n<b>सर्वर</b>\n💻 {platform}\n⏱ सर्वर अपटाइम: {server_uptime}\n🧠 बॉट मेमोरी: {rss} (heap {heap})\n🧠 सर्वर मेमोरी: {sys_mem}\n🔥 CPU × लोड (1/5/15 मिनट): {cpu}\n💾 खाली डिस्क: {disk}\n\n<b>डेटाबेस</b>\n🗄 आकार: {db}\n📊 {rows}\n🛟 बैकअप: {backups}\n\n<b>कनेक्शन</b>\n✈️ Telegram API: {tg}\n📥 प्रतीक्षारत अपडेट: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>बैकग्राउंड कार्य</b> (अंतिम रन)\n<code>{jobs}</code>\n\n<b>कतारें</b>\n📣 कतार में विज्ञापन: {ads_queue} · समीक्षा की प्रतीक्षा में: {ads_review}\n💎 अवैतनिक क्रिप्टो इनवॉइस: {crypto_pending}\n📥 लंबित जुड़ने के अनुरोध: {join_pending}\n\n<b>शुरू होने से अब तक त्रुटियाँ</b>: {errors}\n⚠️ अंतिम: {last_error}",
+  "sys_db_ok": "🧪 डेटाबेस जाँच: ✅ कोई समस्या नहीं ({ms} ms)",
+  "sys_db_bad": "🧪 डेटाबेस जाँच: ❌ <code>{result}</code> ({ms} ms)। नवीनतम बैकअप पुनर्स्थापित करें (DEPLOY.md देखें)।"
 }

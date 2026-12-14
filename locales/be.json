@@ -2,6 +2,7 @@
   "cmd_start": "Галоўнае меню",
   "cmd_panel": "Панэль кіравання",
   "cmd_stats": "Статыстыка",
+  "cmd_system": "Тэхнічны стан сістэмы",
   "cmd_admins": "Кіраванне адміністратарамі",
   "cmd_channels": "Каналы",
   "cmd_withdrawals": "Заяўкі на выплату",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Рэклама зноў уключана.",
   "btn_ads_state_on": "🔔 Рэклама: укл.",
   "btn_ads_state_off": "🔕 Рэклама: выкл.",
-  "ads_optout_line": "🔕 Карыстальнікаў, якія адключылі рэкламу: <b>{n}</b>"
+  "ads_optout_line": "🔕 Карыстальнікаў, якія адключылі рэкламу: <b>{n}</b>",
+  "btn_system": "🖥 Сістэма",
+  "btn_db_check": "🧪 Праверыць базу",
+  "system_screen": "🖥 <b>Стан сістэмы</b>\n\n<b>Бот</b>\n📦 Версія: <code>{version}</code>\n🟢 Працуе: <b>{uptime}</b> (з {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Апрацавана абнаўленняў: {updates} · у сярэднім {avg}\n\n<b>Сервер</b>\n💻 {platform}\n⏱ Аптайм сервера: {server_uptime}\n🧠 Памяць бота: {rss} (heap {heap})\n🧠 Памяць сервера: {sys_mem}\n🔥 CPU × нагрузка (1/5/15 хв): {cpu}\n💾 Вольна на дыску: {disk}\n\n<b>База даных</b>\n🗄 Памер: {db}\n📊 {rows}\n🛟 Рэзервовыя копіі: {backups}\n\n<b>Злучэнні</b>\n✈️ Telegram API: {tg}\n📥 Абнаўленняў у чаканні: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Фонавыя задачы</b> (апошні запуск)\n<code>{jobs}</code>\n\n<b>Чэргі</b>\n📣 Рэклама ў чарзе: {ads_queue} · чакае праверкі: {ads_review}\n💎 Неаплачаныя крыпта-рахункі: {crypto_pending}\n📥 Заяўкі на ўступленне ў чаканні: {join_pending}\n\n<b>Памылак з запуску</b>: {errors}\n⚠️ Апошняя: {last_error}",
+  "sys_db_ok": "🧪 Праверка базы даных: ✅ праблем няма ({ms} мс)",
+  "sys_db_bad": "🧪 Праверка базы даных: ❌ <code>{result}</code> ({ms} мс). Аднавіце апошнюю рэзервовую копію (гл. DEPLOY.md)."
 }

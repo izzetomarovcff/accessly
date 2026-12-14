@@ -2,6 +2,7 @@
   "cmd_start": "Ana menü",
   "cmd_panel": "Kontrol paneli",
   "cmd_stats": "İstatistikler",
+  "cmd_system": "Teknik sistem durumu",
   "cmd_admins": "Yöneticileri yönet",
   "cmd_channels": "Kanallar",
   "cmd_withdrawals": "Ödeme talepleri",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Reklamlar tekrar açıldı.",
   "btn_ads_state_on": "🔔 Reklamlar: açık",
   "btn_ads_state_off": "🔕 Reklamlar: kapalı",
-  "ads_optout_line": "🔕 Reklamları kapatan kullanıcılar: <b>{n}</b>"
+  "ads_optout_line": "🔕 Reklamları kapatan kullanıcılar: <b>{n}</b>",
+  "btn_system": "🖥 Sistem",
+  "btn_db_check": "🧪 Veritabanını denetle",
+  "system_screen": "🖥 <b>Sistem durumu</b>\n\n<b>Bot</b>\n📦 Sürüm: <code>{version}</code>\n🟢 Çalışma süresi: <b>{uptime}</b> (başlangıç: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 İşlenen güncellemeler: {updates} · ort. {avg}\n\n<b>Sunucu</b>\n💻 {platform}\n⏱ Sunucu çalışma süresi: {server_uptime}\n🧠 Bot belleği: {rss} (heap {heap})\n🧠 Sunucu belleği: {sys_mem}\n🔥 CPU × yük (1/5/15 dk): {cpu}\n💾 Boş disk: {disk}\n\n<b>Veritabanı</b>\n🗄 Boyut: {db}\n📊 {rows}\n🛟 Yedekler: {backups}\n\n<b>Bağlantılar</b>\n✈️ Telegram API: {tg}\n📥 Bekleyen güncellemeler: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Arka plan görevleri</b> (son çalışma)\n<code>{jobs}</code>\n\n<b>Kuyruklar</b>\n📣 Sıradaki reklamlar: {ads_queue} · inceleme bekleyen: {ads_review}\n💎 Ödenmemiş kripto faturalar: {crypto_pending}\n📥 Bekleyen katılma istekleri: {join_pending}\n\n<b>Başlangıçtan beri hatalar</b>: {errors}\n⚠️ Son: {last_error}",
+  "sys_db_ok": "🧪 Veritabanı denetimi: ✅ sorun yok ({ms} ms)",
+  "sys_db_bad": "🧪 Veritabanı denetimi: ❌ <code>{result}</code> ({ms} ms). En son yedeği geri yükleyin (DEPLOY.md'ye bakın)."
 }

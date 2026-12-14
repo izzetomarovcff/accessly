@@ -2,6 +2,7 @@
   "cmd_start": "Hoofdmenu",
   "cmd_panel": "Configuratiescherm",
   "cmd_stats": "Statistieken",
+  "cmd_system": "Technische systeemstatus",
   "cmd_admins": "Beheerders beheren",
   "cmd_channels": "Kanalen",
   "cmd_withdrawals": "Uitbetalingsverzoeken",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Advertenties staan weer aan.",
   "btn_ads_state_on": "🔔 Advertenties: aan",
   "btn_ads_state_off": "🔕 Advertenties: uit",
-  "ads_optout_line": "🔕 Gebruikers die advertenties hebben uitgezet: <b>{n}</b>"
+  "ads_optout_line": "🔕 Gebruikers die advertenties hebben uitgezet: <b>{n}</b>",
+  "btn_system": "🖥 Systeem",
+  "btn_db_check": "🧪 Database controleren",
+  "system_screen": "🖥 <b>Systeemstatus</b>\n\n<b>Bot</b>\n📦 Versie: <code>{version}</code>\n🟢 Actief: <b>{uptime}</b> (sinds {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Verwerkte updates: {updates} · gem. {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server-uptime: {server_uptime}\n🧠 Botgeheugen: {rss} (heap {heap})\n🧠 Servergeheugen: {sys_mem}\n🔥 CPU × belasting (1/5/15 min): {cpu}\n💾 Vrije schijfruimte: {disk}\n\n<b>Database</b>\n🗄 Grootte: {db}\n📊 {rows}\n🛟 Back-ups: {backups}\n\n<b>Verbindingen</b>\n✈️ Telegram API: {tg}\n📥 Wachtende updates: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Achtergrondtaken</b> (laatste uitvoering)\n<code>{jobs}</code>\n\n<b>Wachtrijen</b>\n📣 Advertenties in wachtrij: {ads_queue} · wachten op beoordeling: {ads_review}\n💎 Onbetaalde crypto-facturen: {crypto_pending}\n📥 Openstaande deelnameverzoeken: {join_pending}\n\n<b>Fouten sinds start</b>: {errors}\n⚠️ Laatste: {last_error}",
+  "sys_db_ok": "🧪 Databasecontrole: ✅ geen problemen ({ms} ms)",
+  "sys_db_bad": "🧪 Databasecontrole: ❌ <code>{result}</code> ({ms} ms). Zet de nieuwste back-up terug (zie DEPLOY.md)."
 }

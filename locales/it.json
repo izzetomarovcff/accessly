@@ -2,6 +2,7 @@
   "cmd_start": "Menu principale",
   "cmd_panel": "Pannello di controllo",
   "cmd_stats": "Statistiche",
+  "cmd_system": "Stato tecnico del sistema",
   "cmd_admins": "Gestisci admin",
   "cmd_channels": "Canali",
   "cmd_withdrawals": "Richieste di pagamento",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Gli annunci sono stati riattivati.",
   "btn_ads_state_on": "🔔 Annunci: attivi",
   "btn_ads_state_off": "🔕 Annunci: disattivati",
-  "ads_optout_line": "🔕 Utenti che hanno disattivato gli annunci: <b>{n}</b>"
+  "ads_optout_line": "🔕 Utenti che hanno disattivato gli annunci: <b>{n}</b>",
+  "btn_system": "🖥 Sistema",
+  "btn_db_check": "🧪 Controlla database",
+  "system_screen": "🖥 <b>Stato del sistema</b>\n\n<b>Bot</b>\n📦 Versione: <code>{version}</code>\n🟢 Attivo da: <b>{uptime}</b> (avvio: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Aggiornamenti gestiti: {updates} · media {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Uptime del server: {server_uptime}\n🧠 Memoria del bot: {rss} (heap {heap})\n🧠 Memoria del server: {sys_mem}\n🔥 CPU × carico (1/5/15 min): {cpu}\n💾 Spazio libero su disco: {disk}\n\n<b>Database</b>\n🗄 Dimensione: {db}\n📊 {rows}\n🛟 Backup: {backups}\n\n<b>Connessioni</b>\n✈️ Telegram API: {tg}\n📥 Aggiornamenti in attesa: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Attività in background</b> (ultima esecuzione)\n<code>{jobs}</code>\n\n<b>Code</b>\n📣 Annunci in coda: {ads_queue} · in attesa di revisione: {ads_review}\n💎 Fatture crypto non pagate: {crypto_pending}\n📥 Richieste di adesione in sospeso: {join_pending}\n\n<b>Errori dall'avvio</b>: {errors}\n⚠️ Ultimo: {last_error}",
+  "sys_db_ok": "🧪 Controllo del database: ✅ nessun problema ({ms} ms)",
+  "sys_db_bad": "🧪 Controllo del database: ❌ <code>{result}</code> ({ms} ms). Ripristina il backup più recente (vedi DEPLOY.md)."
 }

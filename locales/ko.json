@@ -2,6 +2,7 @@
   "cmd_start": "메인 메뉴",
   "cmd_panel": "제어판",
   "cmd_stats": "통계",
+  "cmd_system": "기술 시스템 상태",
   "cmd_admins": "관리자 관리",
   "cmd_channels": "채널",
   "cmd_withdrawals": "출금 요청",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 광고가 다시 켜졌습니다.",
   "btn_ads_state_on": "🔔 광고: 켜짐",
   "btn_ads_state_off": "🔕 광고: 꺼짐",
-  "ads_optout_line": "🔕 광고를 끈 사용자: <b>{n}</b>"
+  "ads_optout_line": "🔕 광고를 끈 사용자: <b>{n}</b>",
+  "btn_system": "🖥 시스템",
+  "btn_db_check": "🧪 데이터베이스 점검",
+  "system_screen": "🖥 <b>시스템 상태</b>\n\n<b>봇</b>\n📦 버전: <code>{version}</code>\n🟢 실행 시간: <b>{uptime}</b> (시작: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 처리된 업데이트: {updates} · 평균 {avg}\n\n<b>서버</b>\n💻 {platform}\n⏱ 서버 가동 시간: {server_uptime}\n🧠 봇 메모리: {rss} (heap {heap})\n🧠 서버 메모리: {sys_mem}\n🔥 CPU × 부하 (1/5/15분): {cpu}\n💾 디스크 여유 공간: {disk}\n\n<b>데이터베이스</b>\n🗄 크기: {db}\n📊 {rows}\n🛟 백업: {backups}\n\n<b>연결</b>\n✈️ Telegram API: {tg}\n📥 대기 중인 업데이트: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>백그라운드 작업</b> (마지막 실행)\n<code>{jobs}</code>\n\n<b>대기열</b>\n📣 대기 중인 광고: {ads_queue} · 검토 대기: {ads_review}\n💎 미결제 암호화폐 청구서: {crypto_pending}\n📥 대기 중인 가입 요청: {join_pending}\n\n<b>시작 이후 오류</b>: {errors}\n⚠️ 마지막: {last_error}",
+  "sys_db_ok": "🧪 데이터베이스 점검: ✅ 문제 없음 ({ms} ms)",
+  "sys_db_bad": "🧪 데이터베이스 점검: ❌ <code>{result}</code> ({ms} ms). 최신 백업을 복원하세요 (DEPLOY.md 참고)."
 }

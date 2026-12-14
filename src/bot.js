@@ -4,10 +4,12 @@ const { BOT_TOKEN } = require('./config');
 const context = require('./handlers/context');
 const common = require('./handlers/common');
 const states = require('./handlers/states');
+const system = require('./services/system');
 
 function createBot(token = BOT_TOKEN) {
   const bot = new Telegraf(token, { handlerTimeout: 120_000 });
 
+  bot.use(system.measure);
   bot.use(context);
   bot.use(require('./handlers/events').composer);
   bot.use(common.composer);
@@ -24,6 +26,7 @@ function createBot(token = BOT_TOKEN) {
   bot.on('message', (ctx) => (ctx.chat.type === 'private' ? common.home(ctx) : undefined));
 
   bot.catch((err, ctx) => {
+    system.recordError(ctx.updateType, err);
     console.error(`[${ctx.updateType}]`, err?.description || err?.message || err);
   });
   return bot;

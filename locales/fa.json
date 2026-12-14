@@ -2,6 +2,7 @@
   "cmd_start": "منوی اصلی",
   "cmd_panel": "پنل مدیریت",
   "cmd_stats": "آمار",
+  "cmd_system": "وضعیت فنی سیستم",
   "cmd_admins": "مدیریت ادمین‌ها",
   "cmd_channels": "کانال‌ها",
   "cmd_withdrawals": "درخواست‌های برداشت",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 تبلیغات دوباره روشن شد.",
   "btn_ads_state_on": "🔔 تبلیغات: روشن",
   "btn_ads_state_off": "🔕 تبلیغات: خاموش",
-  "ads_optout_line": "🔕 کاربرانی که تبلیغات را خاموش کرده‌اند: <b>{n}</b>"
+  "ads_optout_line": "🔕 کاربرانی که تبلیغات را خاموش کرده‌اند: <b>{n}</b>",
+  "btn_system": "🖥 سیستم",
+  "btn_db_check": "🧪 بررسی پایگاه داده",
+  "system_screen": "🖥 <b>وضعیت سیستم</b>\n\n<b>ربات</b>\n📦 نسخه: <code>{version}</code>\n🟢 مدت اجرا: <b>{uptime}</b> (از {started})\n⚙️ Node.js {node} · PID {pid}\n📨 به‌روزرسانی‌های پردازش‌شده: {updates} · میانگین {avg}\n\n<b>سرور</b>\n💻 {platform}\n⏱ مدت فعالیت سرور: {server_uptime}\n🧠 حافظه ربات: {rss} (heap {heap})\n🧠 حافظه سرور: {sys_mem}\n🔥 CPU × بار (1/5/15 دقیقه): {cpu}\n💾 فضای آزاد دیسک: {disk}\n\n<b>پایگاه داده</b>\n🗄 حجم: {db}\n📊 {rows}\n🛟 نسخه‌های پشتیبان: {backups}\n\n<b>اتصال‌ها</b>\n✈️ Telegram API: {tg}\n📥 به‌روزرسانی‌های در انتظار: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>کارهای پس‌زمینه</b> (آخرین اجرا)\n<code>{jobs}</code>\n\n<b>صف‌ها</b>\n📣 تبلیغات در صف: {ads_queue} · در انتظار بررسی: {ads_review}\n💎 صورت‌حساب‌های رمزارزی پرداخت‌نشده: {crypto_pending}\n📥 درخواست‌های عضویت در انتظار: {join_pending}\n\n<b>خطاها از زمان شروع</b>: {errors}\n⚠️ آخرین: {last_error}",
+  "sys_db_ok": "🧪 بررسی پایگاه داده: ✅ مشکلی نیست ({ms} ms)",
+  "sys_db_bad": "🧪 بررسی پایگاه داده: ❌ <code>{result}</code> ({ms} ms). آخرین نسخه پشتیبان را بازیابی کنید (DEPLOY.md را ببینید)."
 }

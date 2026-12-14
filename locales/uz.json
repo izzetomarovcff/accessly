@@ -2,6 +2,7 @@
   "cmd_start": "Bosh menyu",
   "cmd_panel": "Boshqaruv paneli",
   "cmd_stats": "Statistika",
+  "cmd_system": "Tizimning texnik holati",
   "cmd_admins": "Adminlarni boshqarish",
   "cmd_channels": "Kanallar",
   "cmd_withdrawals": "To'lov so'rovlari",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Reklama qayta yoqildi.",
   "btn_ads_state_on": "🔔 Reklama: yoqilgan",
   "btn_ads_state_off": "🔕 Reklama: o'chirilgan",
-  "ads_optout_line": "🔕 Reklamani o'chirgan foydalanuvchilar: <b>{n}</b>"
+  "ads_optout_line": "🔕 Reklamani o'chirgan foydalanuvchilar: <b>{n}</b>",
+  "btn_system": "🖥 Tizim",
+  "btn_db_check": "🧪 Bazani tekshirish",
+  "system_screen": "🖥 <b>Tizim holati</b>\n\n<b>Bot</b>\n📦 Versiya: <code>{version}</code>\n🟢 Ishlash vaqti: <b>{uptime}</b> (ishga tushgan: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Qayta ishlangan yangilanishlar: {updates} · o'rtacha {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server ishlash vaqti: {server_uptime}\n🧠 Bot xotirasi: {rss} (heap {heap})\n🧠 Server xotirasi: {sys_mem}\n🔥 CPU × yuklama (1/5/15 daq): {cpu}\n💾 Bo'sh disk: {disk}\n\n<b>Ma'lumotlar bazasi</b>\n🗄 Hajmi: {db}\n📊 {rows}\n🛟 Zaxira nusxalar: {backups}\n\n<b>Ulanishlar</b>\n✈️ Telegram API: {tg}\n📥 Kutilayotgan yangilanishlar: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Fon vazifalari</b> (oxirgi ishga tushish)\n<code>{jobs}</code>\n\n<b>Navbatlar</b>\n📣 Navbatdagi reklamalar: {ads_queue} · tekshiruv kutmoqda: {ads_review}\n💎 To'lanmagan kripto hisoblar: {crypto_pending}\n📥 Kutilayotgan qo'shilish so'rovlari: {join_pending}\n\n<b>Ishga tushgandan beri xatolar</b>: {errors}\n⚠️ Oxirgisi: {last_error}",
+  "sys_db_ok": "🧪 Bazani tekshirish: ✅ muammo yo'q ({ms} ms)",
+  "sys_db_bad": "🧪 Bazani tekshirish: ❌ <code>{result}</code> ({ms} ms). Eng so'nggi zaxira nusxani tiklang (DEPLOY.md ga qarang)."
 }

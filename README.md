@@ -31,6 +31,12 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
   - **Spama qarşı:** bir istifadəçi N saatda ən çox bir reklam alır. Hər müəllif reklamlar arasında gözləməlidir və eyni anda yalnız bir reklamı ola bilər. Reklamlar növbə ilə, saniyədə ~25 mesaj sürəti ilə göndərilir. Botu bloklayanlar avtomatik çıxarılır.
   - **İstifadəçi reklamı söndürə bilər:** hər reklamın altında "🔕 Reklamı söndür" düyməsi var, əsas menyuda da açıb-bağlama düyməsi var. Reklamı söndürənlərə heç bir reklam getmir və onlar qiymət hesablamasına daxil edilmir.
   - Owner bütün parametrləri ayarlayır: qiymət, istifadəçi başına limit, fasilələr, minimum büdcə, minimum balans artırma, moderasiya, reklamı açıb-bağlama.
+- **Sistem vəziyyəti** (owner: 📊 Statistika → 🖥 Sistem və ya `/system`):
+  - Bot: versiya (commit), iş müddəti, emal olunan yeniləmələr və orta cavab vaxtı.
+  - Server: yaddaş, CPU yükü, boş disk.
+  - Baza: ölçüsü, cədvəllərdəki sətir sayı, ehtiyat nüsxələr. Bir düymə ilə bazanın bütövlüyü yoxlanılır.
+  - Əlaqələr: Telegram API və Crypto Pay cavab vaxtı.
+  - Digər: fon işlərinin son nəticəsi, növbələr, işə düşəndən bəri baş verən xətalar və sonuncu xəta.
 - **Statistika, yayım (broadcast), CSV export, əllə giriş vermə, texniki iş rejimi** və s.
 
 ## Quraşdırma

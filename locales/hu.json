@@ -2,6 +2,7 @@
   "cmd_start": "Főmenü",
   "cmd_panel": "Vezérlőpult",
   "cmd_stats": "Statisztika",
+  "cmd_system": "Technikai rendszerállapot",
   "cmd_admins": "Adminok kezelése",
   "cmd_channels": "Csatornák",
   "cmd_withdrawals": "Kifizetési kérelmek",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 A hirdetések újra be vannak kapcsolva.",
   "btn_ads_state_on": "🔔 Hirdetések: be",
   "btn_ads_state_off": "🔕 Hirdetések: ki",
-  "ads_optout_line": "🔕 Hirdetéseket kikapcsoló felhasználók: <b>{n}</b>"
+  "ads_optout_line": "🔕 Hirdetéseket kikapcsoló felhasználók: <b>{n}</b>",
+  "btn_system": "🖥 Rendszer",
+  "btn_db_check": "🧪 Adatbázis ellenőrzése",
+  "system_screen": "🖥 <b>Rendszerállapot</b>\n\n<b>Bot</b>\n📦 Verzió: <code>{version}</code>\n🟢 Üzemidő: <b>{uptime}</b> (indítás: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Feldolgozott frissítések: {updates} · átlag {avg}\n\n<b>Szerver</b>\n💻 {platform}\n⏱ Szerver üzemideje: {server_uptime}\n🧠 Bot memóriája: {rss} (heap {heap})\n🧠 Szerver memóriája: {sys_mem}\n🔥 CPU × terhelés (1/5/15 perc): {cpu}\n💾 Szabad lemezterület: {disk}\n\n<b>Adatbázis</b>\n🗄 Méret: {db}\n📊 {rows}\n🛟 Biztonsági mentések: {backups}\n\n<b>Kapcsolatok</b>\n✈️ Telegram API: {tg}\n📥 Várakozó frissítések: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Háttérfeladatok</b> (utolsó futás)\n<code>{jobs}</code>\n\n<b>Várólisták</b>\n📣 Sorban álló hirdetések: {ads_queue} · ellenőrzésre vár: {ads_review}\n💎 Kifizetetlen kriptoszámlák: {crypto_pending}\n📥 Függő csatlakozási kérelmek: {join_pending}\n\n<b>Hibák indítás óta</b>: {errors}\n⚠️ Utolsó: {last_error}",
+  "sys_db_ok": "🧪 Adatbázis-ellenőrzés: ✅ nincs probléma ({ms} ms)",
+  "sys_db_bad": "🧪 Adatbázis-ellenőrzés: ❌ <code>{result}</code> ({ms} ms). Állítsd vissza a legutóbbi biztonsági mentést (lásd DEPLOY.md)."
 }

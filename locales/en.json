@@ -2,6 +2,7 @@
   "cmd_start": "Main menu",
   "cmd_panel": "Control panel",
   "cmd_stats": "Statistics",
+  "cmd_system": "Technical system status",
   "cmd_admins": "Manage admins",
   "cmd_channels": "Channels",
   "cmd_withdrawals": "Payout requests",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Ads are turned on again.",
   "btn_ads_state_on": "🔔 Ads: on",
   "btn_ads_state_off": "🔕 Ads: off",
-  "ads_optout_line": "🔕 Users who turned ads off: <b>{n}</b>"
+  "ads_optout_line": "🔕 Users who turned ads off: <b>{n}</b>",
+  "btn_system": "🖥 System",
+  "btn_db_check": "🧪 Check database",
+  "system_screen": "🖥 <b>System status</b>\n\n<b>Bot</b>\n📦 Version: <code>{version}</code>\n🟢 Running for: <b>{uptime}</b> (since {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Updates handled: {updates} · avg {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server uptime: {server_uptime}\n🧠 Bot memory: {rss} (heap {heap})\n🧠 Server memory: {sys_mem}\n🔥 CPU × load (1/5/15 min): {cpu}\n💾 Free disk: {disk}\n\n<b>Database</b>\n🗄 Size: {db}\n📊 {rows}\n🛟 Backups: {backups}\n\n<b>Connections</b>\n✈️ Telegram API: {tg}\n📥 Updates waiting: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Background jobs</b> (last run)\n<code>{jobs}</code>\n\n<b>Queues</b>\n📣 Ads queued: {ads_queue} · waiting for review: {ads_review}\n💎 Unpaid crypto invoices: {crypto_pending}\n📥 Pending join requests: {join_pending}\n\n<b>Errors since start</b>: {errors}\n⚠️ Last: {last_error}",
+  "sys_db_ok": "🧪 Database check: ✅ no problems ({ms} ms)",
+  "sys_db_bad": "🧪 Database check: ❌ <code>{result}</code> ({ms} ms). Restore the latest backup (see DEPLOY.md)."
 }

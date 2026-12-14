@@ -2,6 +2,7 @@
   "cmd_start": "Menu utama",
   "cmd_panel": "Panel kawalan",
   "cmd_stats": "Statistik",
+  "cmd_system": "Status teknikal sistem",
   "cmd_admins": "Urus pentadbir",
   "cmd_channels": "Saluran",
   "cmd_withdrawals": "Permintaan pengeluaran",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Iklan telah dihidupkan semula.",
   "btn_ads_state_on": "🔔 Iklan: hidup",
   "btn_ads_state_off": "🔕 Iklan: mati",
-  "ads_optout_line": "🔕 Pengguna yang mematikan iklan: <b>{n}</b>"
+  "ads_optout_line": "🔕 Pengguna yang mematikan iklan: <b>{n}</b>",
+  "btn_system": "🖥 Sistem",
+  "btn_db_check": "🧪 Semak pangkalan data",
+  "system_screen": "🖥 <b>Status sistem</b>\n\n<b>Bot</b>\n📦 Versi: <code>{version}</code>\n🟢 Berjalan selama: <b>{uptime}</b> (sejak {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Kemas kini diproses: {updates} · purata {avg}\n\n<b>Pelayan</b>\n💻 {platform}\n⏱ Masa aktif pelayan: {server_uptime}\n🧠 Memori bot: {rss} (heap {heap})\n🧠 Memori pelayan: {sys_mem}\n🔥 CPU × beban (1/5/15 min): {cpu}\n💾 Ruang cakera kosong: {disk}\n\n<b>Pangkalan data</b>\n🗄 Saiz: {db}\n📊 {rows}\n🛟 Sandaran: {backups}\n\n<b>Sambungan</b>\n✈️ Telegram API: {tg}\n📥 Kemas kini menunggu: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tugas latar belakang</b> (larian terakhir)\n<code>{jobs}</code>\n\n<b>Baris gilir</b>\n📣 Iklan dalam baris gilir: {ads_queue} · menunggu semakan: {ads_review}\n💎 Invois kripto belum dibayar: {crypto_pending}\n📥 Permintaan sertai belum selesai: {join_pending}\n\n<b>Ralat sejak mula</b>: {errors}\n⚠️ Terakhir: {last_error}",
+  "sys_db_ok": "🧪 Semakan pangkalan data: ✅ tiada masalah ({ms} ms)",
+  "sys_db_bad": "🧪 Semakan pangkalan data: ❌ <code>{result}</code> ({ms} ms). Pulihkan sandaran terkini (lihat DEPLOY.md)."
 }

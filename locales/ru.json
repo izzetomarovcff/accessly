@@ -2,6 +2,7 @@
   "cmd_start": "Главное меню",
   "cmd_panel": "Панель управления",
   "cmd_stats": "Статистика",
+  "cmd_system": "Техническое состояние системы",
   "cmd_admins": "Управление администраторами",
   "cmd_channels": "Каналы",
   "cmd_withdrawals": "Заявки на выплату",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Реклама снова включена.",
   "btn_ads_state_on": "🔔 Реклама: вкл.",
   "btn_ads_state_off": "🔕 Реклама: выкл.",
-  "ads_optout_line": "🔕 Пользователей, отключивших рекламу: <b>{n}</b>"
+  "ads_optout_line": "🔕 Пользователей, отключивших рекламу: <b>{n}</b>",
+  "btn_system": "🖥 Система",
+  "btn_db_check": "🧪 Проверить базу",
+  "system_screen": "🖥 <b>Состояние системы</b>\n\n<b>Бот</b>\n📦 Версия: <code>{version}</code>\n🟢 Работает: <b>{uptime}</b> (с {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Обработано обновлений: {updates} · в среднем {avg}\n\n<b>Сервер</b>\n💻 {platform}\n⏱ Аптайм сервера: {server_uptime}\n🧠 Память бота: {rss} (heap {heap})\n🧠 Память сервера: {sys_mem}\n🔥 CPU × нагрузка (1/5/15 мин): {cpu}\n💾 Свободно на диске: {disk}\n\n<b>База данных</b>\n🗄 Размер: {db}\n📊 {rows}\n🛟 Резервные копии: {backups}\n\n<b>Подключения</b>\n✈️ Telegram API: {tg}\n📥 Обновлений в ожидании: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Фоновые задачи</b> (последний запуск)\n<code>{jobs}</code>\n\n<b>Очереди</b>\n📣 Реклама в очереди: {ads_queue} · ждёт проверки: {ads_review}\n💎 Неоплаченные крипто-счета: {crypto_pending}\n📥 Заявки на вступление в ожидании: {join_pending}\n\n<b>Ошибок с запуска</b>: {errors}\n⚠️ Последняя: {last_error}",
+  "sys_db_ok": "🧪 Проверка базы данных: ✅ проблем нет ({ms} мс)",
+  "sys_db_bad": "🧪 Проверка базы данных: ❌ <code>{result}</code> ({ms} мс). Восстановите последнюю резервную копию (см. DEPLOY.md)."
 }

@@ -2,6 +2,7 @@
   "cmd_start": "תפריט ראשי",
   "cmd_panel": "לוח בקרה",
   "cmd_stats": "סטטיסטיקה",
+  "cmd_system": "מצב טכני של המערכת",
   "cmd_admins": "ניהול מנהלים",
   "cmd_channels": "ערוצים",
   "cmd_withdrawals": "בקשות משיכה",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 הפרסומות הופעלו מחדש.",
   "btn_ads_state_on": "🔔 פרסומות: פועלות",
   "btn_ads_state_off": "🔕 פרסומות: כבויות",
-  "ads_optout_line": "🔕 משתמשים שכיבו פרסומות: <b>{n}</b>"
+  "ads_optout_line": "🔕 משתמשים שכיבו פרסומות: <b>{n}</b>",
+  "btn_system": "🖥 מערכת",
+  "btn_db_check": "🧪 בדיקת מסד נתונים",
+  "system_screen": "🖥 <b>מצב המערכת</b>\n\n<b>בוט</b>\n📦 גרסה: <code>{version}</code>\n🟢 זמן פעילות: <b>{uptime}</b> (מאז {started})\n⚙️ Node.js {node} · PID {pid}\n📨 עדכונים שטופלו: {updates} · ממוצע {avg}\n\n<b>שרת</b>\n💻 {platform}\n⏱ זמן פעילות השרת: {server_uptime}\n🧠 זיכרון הבוט: {rss} (heap {heap})\n🧠 זיכרון השרת: {sys_mem}\n🔥 CPU × עומס (1/5/15 דק׳): {cpu}\n💾 שטח פנוי בדיסק: {disk}\n\n<b>מסד נתונים</b>\n🗄 גודל: {db}\n📊 {rows}\n🛟 גיבויים: {backups}\n\n<b>חיבורים</b>\n✈️ Telegram API: {tg}\n📥 עדכונים ממתינים: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>משימות רקע</b> (הרצה אחרונה)\n<code>{jobs}</code>\n\n<b>תורים</b>\n📣 מודעות בתור: {ads_queue} · ממתינות לבדיקה: {ads_review}\n💎 חשבוניות קריפטו שלא שולמו: {crypto_pending}\n📥 בקשות הצטרפות ממתינות: {join_pending}\n\n<b>שגיאות מאז ההפעלה</b>: {errors}\n⚠️ אחרונה: {last_error}",
+  "sys_db_ok": "🧪 בדיקת מסד הנתונים: ✅ אין בעיות ({ms} ms)",
+  "sys_db_bad": "🧪 בדיקת מסד הנתונים: ❌ <code>{result}</code> ({ms} ms). שחזרו את הגיבוי האחרון (ראו DEPLOY.md)."
 }

@@ -27,5 +27,10 @@ main().catch((e) => {
   process.exit(1);
 });
 
+process.on('unhandledRejection', (e) => {
+  require('./services/system').recordError('unhandled', e);
+  console.error('Unhandled rejection:', e);
+});
+
 process.once('SIGINT', () => bot.stop('SIGINT'));
 process.once('SIGTERM', () => bot.stop('SIGTERM'));

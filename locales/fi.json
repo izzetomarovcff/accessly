@@ -2,6 +2,7 @@
   "cmd_start": "Päävalikko",
   "cmd_panel": "Ohjauspaneeli",
   "cmd_stats": "Tilastot",
+  "cmd_system": "Järjestelmän tekninen tila",
   "cmd_admins": "Hallitse ylläpitäjiä",
   "cmd_channels": "Kanavat",
   "cmd_withdrawals": "Nostopyynnöt",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Mainokset ovat taas käytössä.",
   "btn_ads_state_on": "🔔 Mainokset: päällä",
   "btn_ads_state_off": "🔕 Mainokset: pois",
-  "ads_optout_line": "🔕 Mainokset pois kytkeneet käyttäjät: <b>{n}</b>"
+  "ads_optout_line": "🔕 Mainokset pois kytkeneet käyttäjät: <b>{n}</b>",
+  "btn_system": "🖥 Järjestelmä",
+  "btn_db_check": "🧪 Tarkista tietokanta",
+  "system_screen": "🖥 <b>Järjestelmän tila</b>\n\n<b>Botti</b>\n📦 Versio: <code>{version}</code>\n🟢 Käynnissä: <b>{uptime}</b> (käynnistetty: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Käsitellyt päivitykset: {updates} · keskim. {avg}\n\n<b>Palvelin</b>\n💻 {platform}\n⏱ Palvelimen käyntiaika: {server_uptime}\n🧠 Botin muisti: {rss} (heap {heap})\n🧠 Palvelimen muisti: {sys_mem}\n🔥 CPU × kuorma (1/5/15 min): {cpu}\n💾 Vapaa levytila: {disk}\n\n<b>Tietokanta</b>\n🗄 Koko: {db}\n📊 {rows}\n🛟 Varmuuskopiot: {backups}\n\n<b>Yhteydet</b>\n✈️ Telegram API: {tg}\n📥 Odottavat päivitykset: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Taustatehtävät</b> (viimeisin ajo)\n<code>{jobs}</code>\n\n<b>Jonot</b>\n📣 Mainoksia jonossa: {ads_queue} · odottaa tarkistusta: {ads_review}\n💎 Maksamattomat kryptolaskut: {crypto_pending}\n📥 Odottavat liittymispyynnöt: {join_pending}\n\n<b>Virheet käynnistyksen jälkeen</b>: {errors}\n⚠️ Viimeisin: {last_error}",
+  "sys_db_ok": "🧪 Tietokannan tarkistus: ✅ ei ongelmia ({ms} ms)",
+  "sys_db_bad": "🧪 Tietokannan tarkistus: ❌ <code>{result}</code> ({ms} ms). Palauta uusin varmuuskopio (katso DEPLOY.md)."
 }

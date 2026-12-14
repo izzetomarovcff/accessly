@@ -2,6 +2,7 @@
   "cmd_start": "Hlavní nabídka",
   "cmd_panel": "Ovládací panel",
   "cmd_stats": "Statistiky",
+  "cmd_system": "Technický stav systému",
   "cmd_admins": "Správa správců",
   "cmd_channels": "Kanály",
   "cmd_withdrawals": "Žádosti o výplatu",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Reklamy jsou znovu zapnuté.",
   "btn_ads_state_on": "🔔 Reklamy: zapnuto",
   "btn_ads_state_off": "🔕 Reklamy: vypnuto",
-  "ads_optout_line": "🔕 Uživatelé, kteří vypnuli reklamy: <b>{n}</b>"
+  "ads_optout_line": "🔕 Uživatelé, kteří vypnuli reklamy: <b>{n}</b>",
+  "btn_system": "🖥 Systém",
+  "btn_db_check": "🧪 Kontrola databáze",
+  "system_screen": "🖥 <b>Stav systému</b>\n\n<b>Bot</b>\n📦 Verze: <code>{version}</code>\n🟢 Běží: <b>{uptime}</b> (od {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Zpracované aktualizace: {updates} · průměrně {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Doba běhu serveru: {server_uptime}\n🧠 Paměť bota: {rss} (heap {heap})\n🧠 Paměť serveru: {sys_mem}\n🔥 CPU × zátěž (1/5/15 min): {cpu}\n💾 Volné místo na disku: {disk}\n\n<b>Databáze</b>\n🗄 Velikost: {db}\n📊 {rows}\n🛟 Zálohy: {backups}\n\n<b>Připojení</b>\n✈️ Telegram API: {tg}\n📥 Čekající aktualizace: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Úlohy na pozadí</b> (poslední běh)\n<code>{jobs}</code>\n\n<b>Fronty</b>\n📣 Reklamy ve frontě: {ads_queue} · čekají na kontrolu: {ads_review}\n💎 Nezaplacené kryptofaktury: {crypto_pending}\n📥 Čekající žádosti o připojení: {join_pending}\n\n<b>Chyby od spuštění</b>: {errors}\n⚠️ Poslední: {last_error}",
+  "sys_db_ok": "🧪 Kontrola databáze: ✅ žádné problémy ({ms} ms)",
+  "sys_db_bad": "🧪 Kontrola databáze: ❌ <code>{result}</code> ({ms} ms). Obnovte nejnovější zálohu (viz DEPLOY.md)."
 }

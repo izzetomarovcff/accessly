@@ -10,6 +10,7 @@ const users = require('../services/users');
 const finance = require('../services/finance');
 const crypto = require('../services/cryptopay');
 const commands = require('../services/commands');
+const system = require('../services/system');
 const states = require('./states');
 
 const bot = new Composer();
@@ -48,9 +49,31 @@ function ownerStats(ctx) {
     wd_paid: usd(q(`SELECT COALESCE(SUM(amount), 0) AS s FROM withdrawals WHERE status = 'paid'`)),
     owed: usd(Math.max(0, owed)),
   });
-  return show(ctx, text, kb([[btn(ctx.t('btn_refresh'), 'o:stats')], [btn(ctx.t('btn_back'), 'home')]]));
+  return show(ctx, text, kb([[btn(ctx.t('btn_refresh'), 'o:stats'), btn(ctx.t('btn_system'), 'o:sys')], [btn(ctx.t('btn_back'), 'home')]]));
 }
 bot.action('o:stats', ownerStats);
+
+// ---------- technical system status ----------
+async function systemScreen(ctx, extra = '') {
+  users.clearState(ctx.from.id);
+  const s = await system.collect(ctx.telegram);
+  const text = ctx.t('system_screen', Object.fromEntries(Object.entries(s).map(([k, v]) => [k, esc(v)]))) + extra;
+  return show(
+    ctx,
+    text,
+    kb([
+      [btn(ctx.t('btn_refresh'), 'o:sys'), btn(ctx.t('btn_db_check'), 'o:sysdb')],
+      [btn(ctx.t('btn_back'), 'o:stats')],
+    ]),
+  );
+}
+bot.action('o:sys', (ctx) => systemScreen(ctx));
+bot.command('system', owner((ctx) => systemScreen(ctx)));
+bot.action('o:sysdb', (ctx) => {
+  const r = system.checkDb();
+  const line = ctx.t(r.ok ? 'sys_db_ok' : 'sys_db_bad', { ms: r.ms, result: esc(r.result) });
+  return systemScreen(ctx, `\n\n${line}`);
+});
 
 // ---------- admins ----------
 function adminsList(ctx, page = 0) {

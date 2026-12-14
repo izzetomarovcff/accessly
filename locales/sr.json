@@ -2,6 +2,7 @@
   "cmd_start": "Главни мени",
   "cmd_panel": "Контролна табла",
   "cmd_stats": "Статистика",
+  "cmd_system": "Технички статус система",
   "cmd_admins": "Управљање администраторима",
   "cmd_channels": "Канали",
   "cmd_withdrawals": "Захтеви за исплату",
@@ -465,5 +466,10 @@
   "ads_on_done": "🔔 Рекламе су поново укључене.",
   "btn_ads_state_on": "🔔 Рекламе: укључене",
   "btn_ads_state_off": "🔕 Рекламе: искључене",
-  "ads_optout_line": "🔕 Корисници који су искључили рекламе: <b>{n}</b>"
+  "ads_optout_line": "🔕 Корисници који су искључили рекламе: <b>{n}</b>",
+  "btn_system": "🖥 Систем",
+  "btn_db_check": "🧪 Провера базе",
+  "system_screen": "🖥 <b>Статус система</b>\n\n<b>Бот</b>\n📦 Верзија: <code>{version}</code>\n🟢 Ради: <b>{uptime}</b> (од {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Обрађено ажурирања: {updates} · просечно {avg}\n\n<b>Сервер</b>\n💻 {platform}\n⏱ Време рада сервера: {server_uptime}\n🧠 Меморија бота: {rss} (heap {heap})\n🧠 Меморија сервера: {sys_mem}\n🔥 CPU × оптерећење (1/5/15 мин): {cpu}\n💾 Слободно на диску: {disk}\n\n<b>База података</b>\n🗄 Величина: {db}\n📊 {rows}\n🛟 Резервне копије: {backups}\n\n<b>Везе</b>\n✈️ Telegram API: {tg}\n📥 Ажурирања на чекању: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Позадински задаци</b> (последње покретање)\n<code>{jobs}</code>\n\n<b>Редови</b>\n📣 Огласи у реду: {ads_queue} · чекају преглед: {ads_review}\n💎 Неплаћени крипто рачуни: {crypto_pending}\n📥 Захтеви за придруживање на чекању: {join_pending}\n\n<b>Грешке од покретања</b>: {errors}\n⚠️ Последња: {last_error}",
+  "sys_db_ok": "🧪 Провера базе података: ✅ нема проблема ({ms} мс)",
+  "sys_db_bad": "🧪 Провера базе података: ❌ <code>{result}</code> ({ms} мс). Вратите најновију резервну копију (погледајте DEPLOY.md)."
 }
