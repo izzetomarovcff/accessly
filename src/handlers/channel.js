@@ -4,7 +4,7 @@ const runtime = require('../runtime');
 const { get, all, run, val } = require('../db');
 const { now, esc, usd, round2, fmtDate, mention, parseNum, entitiesToHtml, stripHtml, chunk } = require('../utils');
 const { t, enabledLangs, langLabel } = require('../i18n');
-const { btn, url, kb, show, sendMedia, onOff, HTML } = require('../ui');
+const { btn, styled, BUTTON_STYLES, url, kb, show, sendMedia, onOff, HTML } = require('../ui');
 const users = require('../services/users');
 const channels = require('../services/channels');
 const offer = require('../services/offer');
@@ -89,6 +89,7 @@ function view(ctx, ch) {
       [btn(ctx.t('btn_plans', { n: nPlans }), `c:p:${ch.id}`), btn(ctx.t('btn_referral'), `c:r:${ch.id}`)],
       [btn(`${onOff(ch.stars_enabled)} ${ctx.t('btn_stars_short')}`, `c:st:${ch.id}`), btn(`${onOff(ch.crypto_enabled)} ${ctx.t('btn_crypto_short')}`, `c:ct:${ch.id}`)],
       [btn(ctx.t('btn_preview'), `c:pv:${ch.id}`), btn(ctx.t('btn_stats'), `c:s:${ch.id}`)],
+      [btn(`${onOff(offer.hasPreview(ch))} ${ctx.t('btn_ch_preview')}`, `c:cp:${ch.id}`)],
       [btn(ctx.t('btn_subscribers'), `c:u:${ch.id}`), btn(ctx.t('btn_links'), `c:l:${ch.id}`)],
       [btn(ctx.t('btn_recheck'), `c:rc:${ch.id}`), btn(ctx.t(ch.active ? 'btn_pause' : 'btn_resume'), `c:tg:${ch.id}`)],
       [btn(ctx.t('btn_remove_channel'), `c:del:${ch.id}`)],
@@ -456,6 +457,111 @@ bot.action(/^c:pv:(\d+)$/, async (ctx) => {
   } catch (e) {
     await ctx.reply(ctx.t('preview_failed', { error: esc(e.description || e.message) }), HTML);
   }
+});
+
+// ---------- "View channel" preview for users ----------
+const STYLE_ICON = { success: '🟢', primary: '🔵', danger: '🔴', none: '⚪️' };
+const styleOf = (ch) => (BUTTON_STYLES.includes(ch.preview_style) ? ch.preview_style : 'none');
+
+function previewScreen(ctx, ch) {
+  users.clearState(ctx.from.id);
+  const style = styleOf(ch);
+  const text = ctx.t('chp_screen', {
+    title: esc(ch.title),
+    status: onOff(offer.hasPreview(ch)),
+    media: ch.preview_type ? ctx.t(`media_${ch.preview_type}`) : ctx.t('media_none'),
+    color: `${STYLE_ICON[style]} ${ctx.t(`color_${style}`)}`,
+  });
+  const label = ctx.t(ch.type === 'channel' ? 'btn_view_channel' : 'btn_view_group');
+  return show(
+    ctx,
+    text,
+    kb([
+      [btn(`${onOff(ch.preview_on)} ${ctx.t('btn_chp_show')}`, `c:cpt:${ch.id}`)],
+      [btn(ctx.t('btn_chp_media'), `c:cpm:${ch.id}`), btn(`${STYLE_ICON[style]} ${ctx.t('btn_chp_color')}`, `c:cpc:${ch.id}`)],
+      ch.preview_id ? [styled(btn(label, `c:cpv:${ch.id}`), ch.preview_style), btn(ctx.t('btn_remove_media'), `c:cpr:${ch.id}`)] : null,
+      [btn(ctx.t('btn_back'), `c:v:${ch.id}`)],
+    ]),
+  );
+}
+
+bot.action(/^c:cp:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (ch) return previewScreen(ctx, ch);
+});
+
+bot.action(/^c:cpt:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  if (!ch.preview_on && !ch.preview_id) return ctx.answerCbQuery(ctx.t('chp_need_media'), { show_alert: true });
+  channels.update(ch.id, { preview_on: ch.preview_on ? 0 : 1 });
+  return previewScreen(ctx, channels.getChannel(ch.id));
+});
+
+bot.action(/^c:cpm:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  return states.ask(ctx, ctx.t('chp_media_prompt'), { k: 'ch_pmedia', cid: ch.id }, [[btn(ctx.t('btn_back'), `c:cp:${ch.id}`)]]);
+});
+
+states.register(
+  'ch_pmedia',
+  (ctx, st) => {
+    const ch = channels.getChannel(st.cid);
+    if (!channels.canManage(ctx.from.id, ch)) return;
+    const m = ctx.message;
+    let type = null;
+    let fileId = null;
+    if (m.photo) [type, fileId] = ['photo', m.photo[m.photo.length - 1].file_id];
+    else if (m.video) [type, fileId] = ['video', m.video.file_id];
+    else if (m.animation) [type, fileId] = ['animation', m.animation.file_id];
+    if (!type) return ctx.reply(ctx.t('media_invalid'));
+    const text = m.caption ? entitiesToHtml(m.caption, m.caption_entities) : null;
+    // Turn the button on automatically the first time media is added.
+    channels.update(ch.id, { preview_type: type, preview_id: fileId, preview_text: text, ...(ch.preview_id ? {} : { preview_on: 1 }) });
+    users.clearState(ctx.from.id);
+    return ctx.reply(ctx.t('chp_saved'), { ...HTML, ...kb([[btn(ctx.t('btn_ch_preview'), `c:cp:${ch.id}`)]]) });
+  },
+  'admin',
+);
+
+bot.action(/^c:cpr:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  channels.update(ch.id, { preview_on: 0, preview_type: null, preview_id: null, preview_text: null });
+  return previewScreen(ctx, channels.getChannel(ch.id));
+});
+
+// Color picker: each option is drawn in its own color.
+bot.action(/^c:cpc:(\d+)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  const cur = styleOf(ch);
+  const opt = (style) => styled(btn(`${cur === style ? '✅ ' : ''}${STYLE_ICON[style]} ${ctx.t(`color_${style}`)}`, `c:cps:${ch.id}:${style}`), style);
+  return show(
+    ctx,
+    ctx.t('chp_color_prompt'),
+    kb([[opt('success')], [opt('primary')], [opt('danger')], [opt('none')], [btn(ctx.t('btn_back'), `c:cp:${ch.id}`)]]),
+  );
+});
+
+bot.action(/^c:cps:(\d+):(success|primary|danger|none)$/, (ctx) => {
+  const ch = load(ctx);
+  if (!ch) return;
+  channels.update(ch.id, { preview_style: ctx.match[2] });
+  return previewScreen(ctx, channels.getChannel(ch.id));
+});
+
+// What users see after pressing the button.
+bot.action(/^c:cpv:(\d+)$/, async (ctx) => {
+  const ch = load(ctx);
+  if (!ch || !ch.preview_id) return;
+  await sendMedia(ctx.telegram, ctx.chat.id, {
+    type: ch.preview_type,
+    fileId: ch.preview_id,
+    caption: ch.preview_text || ctx.t('chp_default_caption', { title: esc(ch.title) }),
+    markup: kb([[btn(ctx.t('btn_back_to_offer'), `j:pb:${ch.id}`)]]),
+  }).catch((e) => ctx.reply(ctx.t('preview_failed', { error: esc(e.description || e.message) }), HTML));
 });
 
 // ---------- stats ----------

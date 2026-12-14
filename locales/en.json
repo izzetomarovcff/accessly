@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Your subscription to <b>{title}</b> has ended.\n\nRenew it by <b>{deadline}</b> (within {hours} h) to stay in the channel. Otherwise you will be removed from the channel.",
   "settings_grace_line": "⏳ Time to renew after expiry: <b>{hours} h</b> (then removed)",
   "btn_set_grace": "⏳ Renewal time",
-  "set_grace_hours_prompt": "⏳ How many hours after a subscription ends can the subscriber still renew before being removed from the channel? Send a number from 0 to 168. <code>0</code> = remove right away.\nCurrent: {current}"
+  "set_grace_hours_prompt": "⏳ How many hours after a subscription ends can the subscriber still renew before being removed from the channel? Send a number from 0 to 168. <code>0</code> = remove right away.\nCurrent: {current}",
+  "btn_view_channel": "👀 View channel",
+  "btn_view_group": "👀 View group",
+  "btn_back_to_offer": "⬅️ Back",
+  "chp_default_caption": "👀 A look inside <b>{title}</b>",
+  "btn_ch_preview": "👀 «View channel» button",
+  "chp_screen": "👀 <b>«View channel» button</b> · {title}\n\nUsers get this button under the offer. It shows a photo or video of what's inside; with «Back» they return to the offer and can buy.\n\nButton: {status}\nMedia: {media}\nColor: {color}",
+  "btn_chp_show": "Show the button",
+  "btn_chp_media": "🖼 Photo / video",
+  "btn_chp_color": "Color",
+  "chp_need_media": "First add a photo or video for the preview.",
+  "chp_media_prompt": "🖼 Send a photo, video or GIF that shows what's inside. You can add a caption: users will see it under the media.",
+  "chp_saved": "✅ Saved. The «View channel» button is now shown under the offer.",
+  "chp_color_prompt": "🎨 Choose the button color. Older Telegram apps show the standard color.",
+  "color_success": "Green",
+  "color_primary": "Blue",
+  "color_danger": "Red",
+  "color_none": "Standard"
 }

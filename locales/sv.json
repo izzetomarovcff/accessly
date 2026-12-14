@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Din prenumeration på <b>{title}</b> har löpt ut.\n\nFörnya den senast <b>{deadline}</b> (inom {hours} tim) för att stanna kvar i kanalen. Annars tas du bort från kanalen.",
   "settings_grace_line": "⏳ Tid att förnya efter utgång: <b>{hours} tim</b> (sedan borttagning)",
   "btn_set_grace": "⏳ Förnyelsetid",
-  "set_grace_hours_prompt": "⏳ Hur många timmar efter att en prenumeration har löpt ut kan prenumeranten fortfarande förnya innan hen tas bort från kanalen? Skicka ett tal från 0 till 168. <code>0</code> = ta bort direkt.\nNuvarande: {current}"
+  "set_grace_hours_prompt": "⏳ Hur många timmar efter att en prenumeration har löpt ut kan prenumeranten fortfarande förnya innan hen tas bort från kanalen? Skicka ett tal från 0 till 168. <code>0</code> = ta bort direkt.\nNuvarande: {current}",
+  "btn_view_channel": "👀 Visa kanalen",
+  "btn_view_group": "👀 Visa gruppen",
+  "btn_back_to_offer": "⬅️ Tillbaka",
+  "chp_default_caption": "👀 En titt in i <b>{title}</b>",
+  "btn_ch_preview": "👀 Knappen ”Visa kanalen”",
+  "chp_screen": "👀 <b>Knappen ”Visa kanalen”</b> · {title}\n\nAnvändare får den här knappen under erbjudandet. Den visar ett foto eller en video av innehållet; med ”Tillbaka” återvänder de till erbjudandet och kan köpa.\n\nKnapp: {status}\nMedia: {media}\nFärg: {color}",
+  "btn_chp_show": "Visa knappen",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Färg",
+  "chp_need_media": "Lägg först till ett foto eller en video för förhandsvisningen.",
+  "chp_media_prompt": "🖼 Skicka ett foto, en video eller en GIF som visar vad som finns inuti. Du kan lägga till en bildtext: användarna ser den under mediet.",
+  "chp_saved": "✅ Sparat. Knappen ”Visa kanalen” visas nu under erbjudandet.",
+  "chp_color_prompt": "🎨 Välj knappens färg. Äldre Telegram-appar visar standardfärgen.",
+  "color_success": "Grön",
+  "color_primary": "Blå",
+  "color_danger": "Röd",
+  "color_none": "Standard"
 }

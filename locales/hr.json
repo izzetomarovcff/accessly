@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Vaša pretplata na <b>{title}</b> je istekla.\n\nObnovite je do <b>{deadline}</b> (u roku od {hours} h) kako biste ostali u kanalu. U suprotnom ćete biti uklonjeni iz kanala.",
   "settings_grace_line": "⏳ Rok za obnovu nakon isteka: <b>{hours} h</b> (zatim uklanjanje)",
   "btn_set_grace": "⏳ Rok za obnovu",
-  "set_grace_hours_prompt": "⏳ Koliko sati nakon isteka pretplate pretplatnik još može obnoviti pretplatu prije nego što bude uklonjen iz kanala? Pošaljite broj od 0 do 168. <code>0</code> = ukloni odmah.\nTrenutačno: {current}"
+  "set_grace_hours_prompt": "⏳ Koliko sati nakon isteka pretplate pretplatnik još može obnoviti pretplatu prije nego što bude uklonjen iz kanala? Pošaljite broj od 0 do 168. <code>0</code> = ukloni odmah.\nTrenutačno: {current}",
+  "btn_view_channel": "👀 Pogledajte kanal",
+  "btn_view_group": "👀 Pogledajte grupu",
+  "btn_back_to_offer": "⬅️ Natrag",
+  "chp_default_caption": "👀 Pogled u <b>{title}</b>",
+  "btn_ch_preview": "👀 „Pogledajte kanal“",
+  "chp_screen": "👀 <b>Gumb „Pogledajte kanal“</b> · {title}\n\nKorisnici dobivaju ovaj gumb ispod ponude. Prikazuje fotografiju ili videozapis sadržaja; gumbom „Natrag“ vraćaju se na ponudu i mogu kupiti pristup.\n\nGumb: {status}\nMediji: {media}\nBoja: {color}",
+  "btn_chp_show": "Prikažite gumb",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Boja",
+  "chp_need_media": "Najprije dodajte fotografiju ili videozapis za pregled.",
+  "chp_media_prompt": "🖼 Pošaljite fotografiju, videozapis ili GIF koji pokazuje što je unutra. Možete dodati opis: korisnici će ga vidjeti ispod medija.",
+  "chp_saved": "✅ Spremljeno. Gumb „Pogledajte kanal“ sada se prikazuje ispod ponude.",
+  "chp_color_prompt": "🎨 Odaberite boju gumba. Starije Telegram aplikacije prikazuju standardnu boju.",
+  "color_success": "Zelena",
+  "color_primary": "Plava",
+  "color_danger": "Crvena",
+  "color_none": "Standardna"
 }

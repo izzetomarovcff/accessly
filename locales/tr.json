@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ <b>{title}</b> aboneliğiniz sona erdi.\n\nKanalda kalmak için aboneliğinizi <b>{deadline}</b> tarihine kadar ({hours} sa içinde) yenileyin. Aksi takdirde kanaldan çıkarılacaksınız.",
   "settings_grace_line": "⏳ Bitişten sonra yenileme süresi: <b>{hours} sa</b> (sonra çıkarılır)",
   "btn_set_grace": "⏳ Yenileme süresi",
-  "set_grace_hours_prompt": "⏳ Abonelik sona erdikten sonra abone, kanaldan çıkarılmadan önce kaç saat içinde aboneliğini yenileyebilir? 0 ile 168 arasında bir sayı gönderin. <code>0</code> = hemen çıkar.\nMevcut: {current}"
+  "set_grace_hours_prompt": "⏳ Abonelik sona erdikten sonra abone, kanaldan çıkarılmadan önce kaç saat içinde aboneliğini yenileyebilir? 0 ile 168 arasında bir sayı gönderin. <code>0</code> = hemen çıkar.\nMevcut: {current}",
+  "btn_view_channel": "👀 Kanala bakın",
+  "btn_view_group": "👀 Gruba bakın",
+  "btn_back_to_offer": "⬅️ Geri",
+  "chp_default_caption": "👀 <b>{title}</b> içine bir bakış",
+  "btn_ch_preview": "👀 “Kanala bakın” butonu",
+  "chp_screen": "👀 <b>“Kanala bakın” butonu</b> · {title}\n\nKullanıcılar bu butonu teklifin altında görür. Buton, içeride neler olduğunu gösteren bir fotoğraf veya video açar; “Geri” ile teklife dönüp satın alabilirler.\n\nButon: {status}\nMedya: {media}\nRenk: {color}",
+  "btn_chp_show": "Butonu gösterin",
+  "btn_chp_media": "🖼 Fotoğraf / video",
+  "btn_chp_color": "Renk",
+  "chp_need_media": "Önce önizleme için bir fotoğraf veya video ekleyin.",
+  "chp_media_prompt": "🖼 İçeride neler olduğunu gösteren bir fotoğraf, video veya GIF gönderin. Açıklama ekleyebilirsiniz: kullanıcılar bunu medyanın altında görecek.",
+  "chp_saved": "✅ Kaydedildi. “Kanala bakın” butonu artık teklifin altında gösteriliyor.",
+  "chp_color_prompt": "🎨 Buton rengini seçin. Eski Telegram uygulamaları standart rengi gösterir.",
+  "color_success": "Yeşil",
+  "color_primary": "Mavi",
+  "color_danger": "Kırmızı",
+  "color_none": "Standart"
 }

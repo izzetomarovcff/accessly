@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ <b>{title}</b> obunangiz tugadi.\n\nKanalda qolish uchun uni <b>{deadline}</b> gacha ({hours} soat ichida) yangilang. Aks holda siz kanaldan chiqarilasiz.",
   "settings_grace_line": "⏳ Tugagandan keyin yangilash muddati: <b>{hours} soat</b> (keyin chiqariladi)",
   "btn_set_grace": "⏳ Yangilash muddati",
-  "set_grace_hours_prompt": "⏳ Obuna tugagandan so‘ng obunachi kanaldan chiqarilishidan oldin necha soat ichida uni yangilashi mumkin? 0 dan 168 gacha son yuboring. <code>0</code> = darhol chiqarish.\nJoriy: {current}"
+  "set_grace_hours_prompt": "⏳ Obuna tugagandan so‘ng obunachi kanaldan chiqarilishidan oldin necha soat ichida uni yangilashi mumkin? 0 dan 168 gacha son yuboring. <code>0</code> = darhol chiqarish.\nJoriy: {current}",
+  "btn_view_channel": "👀 Kanalni ko‘rish",
+  "btn_view_group": "👀 Guruhni ko‘rish",
+  "btn_back_to_offer": "⬅️ Orqaga",
+  "chp_default_caption": "👀 <b>{title}</b> ichiga bir nazar",
+  "btn_ch_preview": "👀 «Kanalni ko‘rish»",
+  "chp_screen": "👀 <b>«Kanalni ko‘rish» tugmasi</b> · {title}\n\nFoydalanuvchilar bu tugmani taklif ostida ko‘radi. U ichida nima borligini ko‘rsatuvchi foto yoki videoni ochadi; «Orqaga» tugmasi orqali ular taklifga qaytib, sotib olishlari mumkin.\n\nTugma: {status}\nMedia: {media}\nRang: {color}",
+  "btn_chp_show": "Tugmani ko‘rsatish",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Rang",
+  "chp_need_media": "Avval oldindan ko‘rish uchun foto yoki video qo‘shing.",
+  "chp_media_prompt": "🖼 Ichida nima borligini ko‘rsatuvchi foto, video yoki GIF yuboring. Izoh qo‘shishingiz mumkin: foydalanuvchilar uni media ostida ko‘radi.",
+  "chp_saved": "✅ Saqlandi. «Kanalni ko‘rish» tugmasi endi taklif ostida ko‘rsatiladi.",
+  "chp_color_prompt": "🎨 Tugma rangini tanlang. Telegram’ning eski versiyalari standart rangni ko‘rsatadi.",
+  "color_success": "Yashil",
+  "color_primary": "Ko‘k",
+  "color_danger": "Qizil",
+  "color_none": "Standart"
 }

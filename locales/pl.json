@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Twoja subskrypcja <b>{title}</b> wygasła.\n\nOdnów ją do <b>{deadline}</b> (w ciągu {hours} godz.), aby pozostać na kanale. W przeciwnym razie zostaniesz usunięty z kanału.",
   "settings_grace_line": "⏳ Czas na odnowienie po wygaśnięciu: <b>{hours} godz.</b> (potem usunięcie)",
   "btn_set_grace": "⏳ Czas na odnowienie",
-  "set_grace_hours_prompt": "⏳ Ile godzin po wygaśnięciu subskrypcji subskrybent może ją jeszcze odnowić, zanim zostanie usunięty z kanału? Wyślij liczbę od 0 do 168. <code>0</code> = usuń od razu.\nObecnie: {current}"
+  "set_grace_hours_prompt": "⏳ Ile godzin po wygaśnięciu subskrypcji subskrybent może ją jeszcze odnowić, zanim zostanie usunięty z kanału? Wyślij liczbę od 0 do 168. <code>0</code> = usuń od razu.\nObecnie: {current}",
+  "btn_view_channel": "👀 Zobacz kanał",
+  "btn_view_group": "👀 Zobacz grupę",
+  "btn_back_to_offer": "⬅️ Wstecz",
+  "chp_default_caption": "👀 Zajrzyj do <b>{title}</b>",
+  "btn_ch_preview": "👀 „Zobacz kanał”",
+  "chp_screen": "👀 <b>Przycisk „Zobacz kanał”</b> · {title}\n\nUżytkownicy widzą ten przycisk pod ofertą. Pokazuje on zdjęcie lub wideo z zawartości; przyciskiem „Wstecz” wracają do oferty i mogą kupić dostęp.\n\nPrzycisk: {status}\nMedia: {media}\nKolor: {color}",
+  "btn_chp_show": "Pokazuj przycisk",
+  "btn_chp_media": "🖼 Zdjęcie / wideo",
+  "btn_chp_color": "Kolor",
+  "chp_need_media": "Najpierw dodaj zdjęcie lub wideo do podglądu.",
+  "chp_media_prompt": "🖼 Wyślij zdjęcie, wideo lub GIF pokazujący, co jest w środku. Możesz dodać podpis: użytkownicy zobaczą go pod multimediami.",
+  "chp_saved": "✅ Zapisano. Przycisk „Zobacz kanał” jest teraz wyświetlany pod ofertą.",
+  "chp_color_prompt": "🎨 Wybierz kolor przycisku. Starsze aplikacje Telegram pokazują kolor standardowy.",
+  "color_success": "Zielony",
+  "color_primary": "Niebieski",
+  "color_danger": "Czerwony",
+  "color_none": "Standardowy"
 }

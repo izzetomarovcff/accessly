@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Tu suscripción a <b>{title}</b> ha terminado.\n\nRenuévala antes del <b>{deadline}</b> (en {hours} h) para seguir en el canal. De lo contrario, serás eliminado del canal.",
   "settings_grace_line": "⏳ Plazo para renovar tras el vencimiento: <b>{hours} h</b> (luego expulsión)",
   "btn_set_grace": "⏳ Plazo de renovación",
-  "set_grace_hours_prompt": "⏳ ¿Cuántas horas después de que termine una suscripción puede el suscriptor renovarla antes de ser eliminado del canal? Envía un número del 0 al 168. <code>0</code> = eliminar de inmediato.\nActual: {current}"
+  "set_grace_hours_prompt": "⏳ ¿Cuántas horas después de que termine una suscripción puede el suscriptor renovarla antes de ser eliminado del canal? Envía un número del 0 al 168. <code>0</code> = eliminar de inmediato.\nActual: {current}",
+  "btn_view_channel": "👀 Ver canal",
+  "btn_view_group": "👀 Ver grupo",
+  "btn_back_to_offer": "⬅️ Volver",
+  "chp_default_caption": "👀 Un vistazo a <b>{title}</b>",
+  "btn_ch_preview": "👀 Botón «Ver canal»",
+  "chp_screen": "👀 <b>Botón «Ver canal»</b> · {title}\n\nLos usuarios ven este botón debajo de la oferta. Muestra una foto o un vídeo del contenido; con «Volver» regresan a la oferta y pueden comprar.\n\nBotón: {status}\nMultimedia: {media}\nColor: {color}",
+  "btn_chp_show": "Mostrar el botón",
+  "btn_chp_media": "🖼 Foto / vídeo",
+  "btn_chp_color": "Color",
+  "chp_need_media": "Primero añade una foto o un vídeo para la vista previa.",
+  "chp_media_prompt": "🖼 Envía una foto, un vídeo o un GIF que muestre el contenido. Puedes añadir un pie de foto: los usuarios lo verán debajo del archivo.",
+  "chp_saved": "✅ Guardado. El botón «Ver canal» ahora se muestra debajo de la oferta.",
+  "chp_color_prompt": "🎨 Elige el color del botón. Las versiones antiguas de Telegram muestran el color estándar.",
+  "color_success": "Verde",
+  "color_primary": "Azul",
+  "color_danger": "Rojo",
+  "color_none": "Estándar"
 }

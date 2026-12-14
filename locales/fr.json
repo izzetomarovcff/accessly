@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Votre abonnement à <b>{title}</b> a expiré.\n\nRenouvelez-le avant le <b>{deadline}</b> (sous {hours} h) pour rester dans le canal. Sinon, vous serez retiré du canal.",
   "settings_grace_line": "⏳ Délai de renouvellement après expiration : <b>{hours} h</b> (puis retrait)",
   "btn_set_grace": "⏳ Délai de grâce",
-  "set_grace_hours_prompt": "⏳ Combien d'heures après la fin d'un abonnement l'abonné peut-il encore renouveler avant d'être retiré du canal ? Envoyez un nombre de 0 à 168. <code>0</code> = retirer immédiatement.\nActuel : {current}"
+  "set_grace_hours_prompt": "⏳ Combien d'heures après la fin d'un abonnement l'abonné peut-il encore renouveler avant d'être retiré du canal ? Envoyez un nombre de 0 à 168. <code>0</code> = retirer immédiatement.\nActuel : {current}",
+  "btn_view_channel": "👀 Voir le canal",
+  "btn_view_group": "👀 Voir le groupe",
+  "btn_back_to_offer": "⬅️ Retour",
+  "chp_default_caption": "👀 Un aperçu de <b>{title}</b>",
+  "btn_ch_preview": "👀 « Voir le canal »",
+  "chp_screen": "👀 <b>Bouton « Voir le canal »</b> · {title}\n\nLes utilisateurs voient ce bouton sous l’offre. Il affiche une photo ou une vidéo du contenu ; avec « Retour », ils reviennent à l’offre et peuvent acheter.\n\nBouton : {status}\nMédia : {media}\nCouleur : {color}",
+  "btn_chp_show": "Afficher le bouton",
+  "btn_chp_media": "🖼 Photo / vidéo",
+  "btn_chp_color": "Couleur",
+  "chp_need_media": "Ajoutez d’abord une photo ou une vidéo pour l’aperçu.",
+  "chp_media_prompt": "🖼 Envoyez une photo, une vidéo ou un GIF qui montre le contenu. Vous pouvez ajouter une légende : les utilisateurs la verront sous le média.",
+  "chp_saved": "✅ Enregistré. Le bouton « Voir le canal » s’affiche désormais sous l’offre.",
+  "chp_color_prompt": "🎨 Choisissez la couleur du bouton. Les anciennes applications Telegram affichent la couleur standard.",
+  "color_success": "Vert",
+  "color_primary": "Bleu",
+  "color_danger": "Rouge",
+  "color_none": "Standard"
 }

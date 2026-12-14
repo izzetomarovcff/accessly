@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Abonamentul dvs. la <b>{title}</b> a expirat.\n\nReînnoiți-l până la <b>{deadline}</b> (în {hours} h) pentru a rămâne în canal. În caz contrar, veți fi eliminat din canal.",
   "settings_grace_line": "⏳ Timp de reînnoire după expirare: <b>{hours} h</b> (apoi eliminare)",
   "btn_set_grace": "⏳ Timp de reînnoire",
-  "set_grace_hours_prompt": "⏳ Câte ore după încheierea unui abonament mai poate abonatul să-l reînnoiască înainte de a fi eliminat din canal? Trimiteți un număr între 0 și 168. <code>0</code> = eliminare imediată.\nCurent: {current}"
+  "set_grace_hours_prompt": "⏳ Câte ore după încheierea unui abonament mai poate abonatul să-l reînnoiască înainte de a fi eliminat din canal? Trimiteți un număr între 0 și 168. <code>0</code> = eliminare imediată.\nCurent: {current}",
+  "btn_view_channel": "👀 Vezi canalul",
+  "btn_view_group": "👀 Vezi grupul",
+  "btn_back_to_offer": "⬅️ Înapoi",
+  "chp_default_caption": "👀 O privire în <b>{title}</b>",
+  "btn_ch_preview": "👀 Butonul „Vezi canalul”",
+  "chp_screen": "👀 <b>Butonul „Vezi canalul”</b> · {title}\n\nUtilizatorii văd acest buton sub ofertă. Afișează o fotografie sau un videoclip cu conținutul; cu „Înapoi” revin la ofertă și pot cumpăra.\n\nButon: {status}\nMedia: {media}\nCuloare: {color}",
+  "btn_chp_show": "Afișează butonul",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Culoare",
+  "chp_need_media": "Mai întâi adaugă o fotografie sau un videoclip pentru previzualizare.",
+  "chp_media_prompt": "🖼 Trimite o fotografie, un videoclip sau un GIF care arată ce e înăuntru. Poți adăuga o descriere: utilizatorii o vor vedea sub media.",
+  "chp_saved": "✅ Salvat. Butonul „Vezi canalul” apare acum sub ofertă.",
+  "chp_color_prompt": "🎨 Alege culoarea butonului. Aplicațiile Telegram mai vechi afișează culoarea standard.",
+  "color_success": "Verde",
+  "color_primary": "Albastru",
+  "color_danger": "Roșu",
+  "color_none": "Standard"
 }

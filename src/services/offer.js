@@ -1,7 +1,7 @@
 // The message a user sees when they request to join a channel: media + caption + payment options.
 const { t } = require('../i18n');
 const { esc } = require('../utils');
-const { btn, kb, sendMedia, show } = require('../ui');
+const { btn, styled, kb, sendMedia, show } = require('../ui');
 const channels = require('./channels');
 const crypto = require('./cryptopay');
 
@@ -14,6 +14,8 @@ function methods(ch) {
   };
 }
 
+const hasPreview = (ch) => Boolean(ch.preview_on && ch.preview_id);
+
 function caption(ch, lang) {
   const c = channels.captions(ch);
   return c[lang] || c.default || t(lang, 'offer_default', { title: esc(ch.title) });
@@ -22,6 +24,10 @@ function caption(ch, lang) {
 function build(ch, lang) {
   const m = methods(ch);
   const rows = [];
+  if (hasPreview(ch)) {
+    const label = t(lang, ch.type === 'channel' ? 'btn_view_channel' : 'btn_view_group');
+    rows.push([styled(btn(label, `j:pv:${ch.id}`), ch.preview_style)]);
+  }
   if (m.ref) rows.push([btn(t(lang, 'btn_free', { n: ch.ref_required }), `j:f:${ch.id}`)]);
   if (m.stars) rows.push([btn(t(lang, 'btn_stars'), `j:s:${ch.id}`)]);
   if (m.crypto) rows.push([btn(t(lang, 'btn_crypto'), `j:c:${ch.id}`)]);
@@ -42,4 +48,4 @@ function render(ctx, ch, lang) {
   return show(ctx, text, markup);
 }
 
-module.exports = { methods, caption, build, send, render };
+module.exports = { methods, hasPreview, caption, build, send, render };

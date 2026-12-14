@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Il tuo abbonamento a <b>{title}</b> è scaduto.\n\nRinnovalo entro <b>{deadline}</b> (hai ancora {hours} h) per restare nel canale. Altrimenti verrai rimosso dal canale.",
   "settings_grace_line": "⏳ Tempo per rinnovare dopo la scadenza: <b>{hours} h</b> (poi rimozione)",
   "btn_set_grace": "⏳ Tempo di rinnovo",
-  "set_grace_hours_prompt": "⏳ Quante ore dopo la fine di un abbonamento l'abbonato può ancora rinnovare prima di essere rimosso dal canale? Invia un numero da 0 a 168. <code>0</code> = rimuovi subito.\nAttuale: {current}"
+  "set_grace_hours_prompt": "⏳ Quante ore dopo la fine di un abbonamento l'abbonato può ancora rinnovare prima di essere rimosso dal canale? Invia un numero da 0 a 168. <code>0</code> = rimuovi subito.\nAttuale: {current}",
+  "btn_view_channel": "👀 Vedi canale",
+  "btn_view_group": "👀 Vedi gruppo",
+  "btn_back_to_offer": "⬅️ Indietro",
+  "chp_default_caption": "👀 Uno sguardo dentro <b>{title}</b>",
+  "btn_ch_preview": "👀 Pulsante «Vedi canale»",
+  "chp_screen": "👀 <b>Pulsante «Vedi canale»</b> · {title}\n\nGli utenti vedono questo pulsante sotto l’offerta. Mostra una foto o un video del contenuto; con «Indietro» tornano all’offerta e possono acquistare.\n\nPulsante: {status}\nMedia: {media}\nColore: {color}",
+  "btn_chp_show": "Mostra il pulsante",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Colore",
+  "chp_need_media": "Prima aggiungi una foto o un video per l’anteprima.",
+  "chp_media_prompt": "🖼 Invia una foto, un video o una GIF che mostri cosa c’è dentro. Puoi aggiungere una didascalia: gli utenti la vedranno sotto il media.",
+  "chp_saved": "✅ Salvato. Il pulsante «Vedi canale» ora è mostrato sotto l’offerta.",
+  "chp_color_prompt": "🎨 Scegli il colore del pulsante. Le app Telegram meno recenti mostrano il colore standard.",
+  "color_success": "Verde",
+  "color_primary": "Blu",
+  "color_danger": "Rosso",
+  "color_none": "Standard"
 }

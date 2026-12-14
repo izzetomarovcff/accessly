@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ La teva subscripció a <b>{title}</b> ha finalitzat.\n\nRenova-la abans del <b>{deadline}</b> (en {hours} h) per continuar al canal. Si no, se't traurà del canal.",
   "settings_grace_line": "⏳ Termini per renovar després del venciment: <b>{hours} h</b> (després, expulsió)",
   "btn_set_grace": "⏳ Termini de renovació",
-  "set_grace_hours_prompt": "⏳ Quantes hores després que acabi una subscripció pot el subscriptor renovar-la abans de ser tret del canal? Envia un número del 0 al 168. <code>0</code> = treure immediatament.\nActual: {current}"
+  "set_grace_hours_prompt": "⏳ Quantes hores després que acabi una subscripció pot el subscriptor renovar-la abans de ser tret del canal? Envia un número del 0 al 168. <code>0</code> = treure immediatament.\nActual: {current}",
+  "btn_view_channel": "👀 Veure el canal",
+  "btn_view_group": "👀 Veure el grup",
+  "btn_back_to_offer": "⬅️ Enrere",
+  "chp_default_caption": "👀 Una ullada a <b>{title}</b>",
+  "btn_ch_preview": "👀 Botó «Veure el canal»",
+  "chp_screen": "👀 <b>Botó «Veure el canal»</b> · {title}\n\nEls usuaris veuen aquest botó sota l’oferta. Mostra una foto o un vídeo del contingut; amb «Enrere» tornen a l’oferta i poden comprar.\n\nBotó: {status}\nMultimèdia: {media}\nColor: {color}",
+  "btn_chp_show": "Mostrar el botó",
+  "btn_chp_media": "🖼 Foto / vídeo",
+  "btn_chp_color": "Color",
+  "chp_need_media": "Primer afegeix una foto o un vídeo per a la previsualització.",
+  "chp_media_prompt": "🖼 Envia una foto, un vídeo o un GIF que mostri què hi ha a dins. Pots afegir-hi un peu de foto: els usuaris el veuran sota el fitxer.",
+  "chp_saved": "✅ Desat. El botó «Veure el canal» ara es mostra sota l’oferta.",
+  "chp_color_prompt": "🎨 Tria el color del botó. Les aplicacions de Telegram més antigues mostren el color estàndard.",
+  "color_success": "Verd",
+  "color_primary": "Blau",
+  "color_danger": "Vermell",
+  "color_none": "Estàndard"
 }

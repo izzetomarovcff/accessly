@@ -3,6 +3,9 @@ const { PAGE_SIZE } = require('./config');
 const { run } = require('./db');
 
 const btn = (text, data) => Markup.button.callback(text, data);
+/** Button colors (Bot API 9.4+): 'success' green, 'primary' blue, 'danger' red; anything else = app default. */
+const BUTTON_STYLES = ['success', 'primary', 'danger'];
+const styled = (button, style) => (BUTTON_STYLES.includes(style) ? { ...button, style } : button);
 const url = (text, link) => Markup.button.url(text, link);
 const kb = (rows) => Markup.inlineKeyboard(rows.filter((r) => r && r.length));
 
@@ -78,4 +81,4 @@ function pager(page, total, prefix) {
 
 const onOff = (v) => (v ? '✅' : '❌');
 
-module.exports = { Markup, btn, url, kb, HTML, show, safeSend, sendMedia, markBlocked, pager, onOff, isMediaMessage, PAGE_SIZE };
+module.exports = { Markup, btn, styled, BUTTON_STYLES, url, kb, HTML, show, safeSend, sendMedia, markBlocked, pager, onOff, isMediaMessage, PAGE_SIZE };

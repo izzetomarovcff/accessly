@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Langganan anda untuk <b>{title}</b> telah tamat.\n\nPerbaharui sebelum <b>{deadline}</b> (dalam {hours} jam) untuk kekal dalam saluran. Jika tidak, anda akan dikeluarkan daripada saluran.",
   "settings_grace_line": "⏳ Masa pembaharuan selepas tamat: <b>{hours} jam</b> (kemudian dikeluarkan)",
   "btn_set_grace": "⏳ Masa pembaharuan",
-  "set_grace_hours_prompt": "⏳ Berapa jam selepas langganan tamat pelanggan masih boleh memperbaharuinya sebelum dikeluarkan daripada saluran? Hantar nombor dari 0 hingga 168. <code>0</code> = keluarkan serta-merta.\nSemasa: {current}"
+  "set_grace_hours_prompt": "⏳ Berapa jam selepas langganan tamat pelanggan masih boleh memperbaharuinya sebelum dikeluarkan daripada saluran? Hantar nombor dari 0 hingga 168. <code>0</code> = keluarkan serta-merta.\nSemasa: {current}",
+  "btn_view_channel": "👀 Lihat saluran",
+  "btn_view_group": "👀 Lihat kumpulan",
+  "btn_back_to_offer": "⬅️ Kembali",
+  "chp_default_caption": "👀 Lihat ke dalam <b>{title}</b>",
+  "btn_ch_preview": "👀 Butang “Lihat saluran”",
+  "chp_screen": "👀 <b>Butang “Lihat saluran”</b> · {title}\n\nPengguna mendapat butang ini di bawah tawaran. Ia menunjukkan foto atau video kandungannya; dengan “Kembali” mereka kembali ke tawaran dan boleh membeli.\n\nButang: {status}\nMedia: {media}\nWarna: {color}",
+  "btn_chp_show": "Tunjukkan butang",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Warna",
+  "chp_need_media": "Tambah foto atau video untuk pratonton terlebih dahulu.",
+  "chp_media_prompt": "🖼 Hantar foto, video atau GIF yang menunjukkan kandungannya. Anda boleh menambah kapsyen: pengguna akan melihatnya di bawah media.",
+  "chp_saved": "✅ Disimpan. Butang “Lihat saluran” kini dipaparkan di bawah tawaran.",
+  "chp_color_prompt": "🎨 Pilih warna butang. Aplikasi Telegram versi lama memaparkan warna standard.",
+  "color_success": "Hijau",
+  "color_primary": "Biru",
+  "color_danger": "Merah",
+  "color_none": "Standard"
 }

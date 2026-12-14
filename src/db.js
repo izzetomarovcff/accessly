@@ -249,6 +249,18 @@ CREATE TABLE IF NOT EXISTS access_requests (
 );
 `);
 
+// Columns added after the first release (CREATE TABLE IF NOT EXISTS doesn't change existing tables).
+function addColumn(table, column, ddl) {
+  const cols = db.prepare(`PRAGMA table_info(${table})`).all();
+  if (!cols.some((c) => c.name === column)) db.exec(`ALTER TABLE ${table} ADD COLUMN ${column} ${ddl}`);
+}
+// "View channel" button under the offer: media shown to users before they buy.
+addColumn('channels', 'preview_on', 'INTEGER NOT NULL DEFAULT 0');
+addColumn('channels', 'preview_type', 'TEXT');
+addColumn('channels', 'preview_id', 'TEXT');
+addColumn('channels', 'preview_text', 'TEXT');
+addColumn('channels', 'preview_style', "TEXT NOT NULL DEFAULT 'success'");
+
 const cache = new Map();
 function stmt(sql) {
   let s = cache.get(sql);

@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Vaše predplatné <b>{title}</b> skončilo.\n\nObnovte ho do <b>{deadline}</b> (počas {hours} hod.), aby ste zostali v kanáli. Inak budete z kanála odstránení.",
   "settings_grace_line": "⏳ Čas na obnovenie po vypršaní: <b>{hours} hod.</b> (potom odstránenie)",
   "btn_set_grace": "⏳ Čas na obnovenie",
-  "set_grace_hours_prompt": "⏳ Koľko hodín po skončení predplatného môže odberateľ ešte predplatné obnoviť, kým bude z kanála odstránený? Pošlite číslo od 0 do 168. <code>0</code> = odstrániť hneď.\nAktuálne: {current}"
+  "set_grace_hours_prompt": "⏳ Koľko hodín po skončení predplatného môže odberateľ ešte predplatné obnoviť, kým bude z kanála odstránený? Pošlite číslo od 0 do 168. <code>0</code> = odstrániť hneď.\nAktuálne: {current}",
+  "btn_view_channel": "👀 Zobraziť kanál",
+  "btn_view_group": "👀 Zobraziť skupinu",
+  "btn_back_to_offer": "⬅️ Späť",
+  "chp_default_caption": "👀 Pohľad dovnútra: <b>{title}</b>",
+  "btn_ch_preview": "👀 „Zobraziť kanál“",
+  "chp_screen": "👀 <b>Tlačidlo „Zobraziť kanál“</b> · {title}\n\nPoužívatelia uvidia toto tlačidlo pod ponukou. Zobrazí fotku alebo video z obsahu; tlačidlom „Späť“ sa vrátia k ponuke a môžu si kúpiť prístup.\n\nTlačidlo: {status}\nMédiá: {media}\nFarba: {color}",
+  "btn_chp_show": "Zobrazovať tlačidlo",
+  "btn_chp_media": "🖼 Fotka / video",
+  "btn_chp_color": "Farba",
+  "chp_need_media": "Najprv pridajte fotku alebo video pre náhľad.",
+  "chp_media_prompt": "🖼 Pošlite fotku, video alebo GIF, ktoré ukazuje, čo je vnútri. Môžete pridať popis: používatelia ho uvidia pod médiom.",
+  "chp_saved": "✅ Uložené. Tlačidlo „Zobraziť kanál“ sa teraz zobrazuje pod ponukou.",
+  "chp_color_prompt": "🎨 Vyberte farbu tlačidla. Staršie aplikácie Telegram zobrazia štandardnú farbu.",
+  "color_success": "Zelená",
+  "color_primary": "Modrá",
+  "color_danger": "Červená",
+  "color_none": "Štandardná"
 }

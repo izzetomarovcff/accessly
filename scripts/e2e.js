@@ -15,6 +15,7 @@ const runtime = require('../src/runtime');
 const settings = require('../src/settings');
 const db = require('../src/db');
 const scheduler = require('../src/services/scheduler');
+const channels = require('../src/services/channels');
 
 const OWNER = 9000;
 const ADMIN = 111;
@@ -698,6 +699,50 @@ const mark = () => calls.length;
   await press(ADMIN, 'ad:l:0');
   await send(ADMIN, '/ads');
   assert(calls.some((c) => c.method === 'setMyCommands' && c.payload.commands.some((x) => x.command === 'ads')));
+
+  step('«View channel» button: admin adds a teaser, users look and go back to buy');
+  const offerBtns = (c) => (c.payload.reply_markup?.inline_keyboard || []).flat();
+  await press(ADMIN, `c:cp:${ch.id}`);
+  assert(buttons(lastTextTo(ADMIN)).includes(`c:cpt:${ch.id}`));
+  await press(ADMIN, `c:cpt:${ch.id}`);
+  assert.strictEqual(channels.getChannel(ch.id).preview_on, 0, 'cannot turn on without media');
+  await press(ADMIN, `c:cpm:${ch.id}`);
+  await send(ADMIN, '', { text: undefined, video: { file_id: 'TEASER' }, caption: 'Inside look' });
+  let pch = channels.getChannel(ch.id);
+  assert(pch.preview_on === 1 && pch.preview_type === 'video' && pch.preview_id === 'TEASER' && pch.preview_text === 'Inside look');
+  let ob = offerBtns({ payload: { reply_markup: require('../src/services/offer').build(pch, 'en').markup.reply_markup } });
+  assert.strictEqual(ob[0].callback_data, `j:pv:${ch.id}`, 'preview button first');
+  assert.strictEqual(ob[0].style, 'success', 'green by default');
+  assert(ob.some((b) => b.callback_data === `j:s:${ch.id}`), 'payment buttons stay');
+
+  const offerPhoto = { message_id: 8100, date: 0, chat: privateChat(BUYER), photo: [{ file_id: 'BIGPHOTO' }], caption: 'offer' };
+  await press(BUYER, `j:pv:${ch.id}`, offerPhoto);
+  let em = last('editMessageMedia');
+  assert(em && em.payload.media.type === 'video' && em.payload.media.media === 'TEASER' && em.payload.media.caption === 'Inside look');
+  assert.deepStrictEqual(buttons(em), [`j:pb:${ch.id}`], 'only the Back button');
+  await press(BUYER, `j:pb:${ch.id}`, { ...offerPhoto, photo: undefined, video: { file_id: 'TEASER' } });
+  em = last('editMessageMedia');
+  assert(em.payload.media.type === 'photo' && em.payload.media.media === 'BIGPHOTO', 'offer is back');
+  assert(buttons(em).includes(`j:s:${ch.id}`), 'can buy after going back');
+
+  m0 = mark();
+  await press(BUYER, `j:pv:${ch.id}`, { message_id: 8200, date: 0, chat: privateChat(BUYER), text: 'offer' });
+  assert(calls.slice(m0).some((c) => c.method === 'deleteMessage') && calls.slice(m0).some((c) => c.method === 'sendVideo' && c.payload.video === 'TEASER'), 'text offer is replaced by the media');
+
+  await press(ADMIN, `c:cpc:${ch.id}`);
+  const colorBtns = offerBtns(lastTextTo(ADMIN));
+  assert.deepStrictEqual(colorBtns.slice(0, 3).map((b) => b.style), ['success', 'primary', 'danger'], 'each color option shown in its color');
+  await press(ADMIN, `c:cps:${ch.id}:danger`);
+  pch = channels.getChannel(ch.id);
+  assert.strictEqual(require('../src/services/offer').build(pch, 'en').markup.reply_markup.inline_keyboard[0][0].style, 'danger');
+  await press(ADMIN, `c:cps:${ch.id}:none`);
+  pch = channels.getChannel(ch.id);
+  assert(!('style' in require('../src/services/offer').build(pch, 'en').markup.reply_markup.inline_keyboard[0][0]), 'standard color');
+  await press(ADMIN, `c:cpt:${ch.id}`);
+  pch = channels.getChannel(ch.id);
+  assert(!require('../src/services/offer').build(pch, 'en').markup.reply_markup.inline_keyboard.flat().some((b) => b.callback_data === `j:pv:${ch.id}`), 'turned off');
+  await press(BUYER, `j:pv:${ch.id}`, offerPhoto);
+  assert.strictEqual(last('editMessageMedia'), em, 'disabled preview cannot be opened');
 
   step('owner system status + database check; others have no access');
   require('../src/services/system').recordJob('subs', Date.now() - 5);

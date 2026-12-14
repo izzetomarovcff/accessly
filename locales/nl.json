@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Je abonnement op <b>{title}</b> is verlopen.\n\nVerleng het vóór <b>{deadline}</b> (binnen {hours} u) om in het kanaal te blijven. Anders word je uit het kanaal verwijderd.",
   "settings_grace_line": "⏳ Tijd om te verlengen na afloop: <b>{hours} u</b> (daarna verwijderd)",
   "btn_set_grace": "⏳ Verlengtermijn",
-  "set_grace_hours_prompt": "⏳ Hoeveel uur na het einde van een abonnement kan de abonnee nog verlengen voordat hij uit het kanaal wordt verwijderd? Stuur een getal van 0 tot 168. <code>0</code> = direct verwijderen.\nHuidig: {current}"
+  "set_grace_hours_prompt": "⏳ Hoeveel uur na het einde van een abonnement kan de abonnee nog verlengen voordat hij uit het kanaal wordt verwijderd? Stuur een getal van 0 tot 168. <code>0</code> = direct verwijderen.\nHuidig: {current}",
+  "btn_view_channel": "👀 Kanaal bekijken",
+  "btn_view_group": "👀 Groep bekijken",
+  "btn_back_to_offer": "⬅️ Terug",
+  "chp_default_caption": "👀 Een kijkje in <b>{title}</b>",
+  "btn_ch_preview": "👀 Knop “Kanaal bekijken”",
+  "chp_screen": "👀 <b>Knop “Kanaal bekijken”</b> · {title}\n\nGebruikers zien deze knop onder het aanbod. Die toont een foto of video van wat erin zit; met “Terug” gaan ze terug naar het aanbod en kunnen ze kopen.\n\nKnop: {status}\nMedia: {media}\nKleur: {color}",
+  "btn_chp_show": "Knop tonen",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Kleur",
+  "chp_need_media": "Voeg eerst een foto of video toe voor de preview.",
+  "chp_media_prompt": "🖼 Stuur een foto, video of GIF die laat zien wat erin zit. Je kunt een bijschrift toevoegen: gebruikers zien dat onder de media.",
+  "chp_saved": "✅ Opgeslagen. De knop “Kanaal bekijken” wordt nu onder het aanbod getoond.",
+  "chp_color_prompt": "🎨 Kies de kleur van de knop. Oudere Telegram-apps tonen de standaardkleur.",
+  "color_success": "Groen",
+  "color_primary": "Blauw",
+  "color_danger": "Rood",
+  "color_none": "Standaard"
 }

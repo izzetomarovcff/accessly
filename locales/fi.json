@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Tilauksesi <b>{title}</b> on päättynyt.\n\nUusi se viimeistään <b>{deadline}</b> ({hours} t kuluessa), jotta pysyt kanavalla. Muuten sinut poistetaan kanavalta.",
   "settings_grace_line": "⏳ Uusimisaika päättymisen jälkeen: <b>{hours} t</b> (sitten poisto)",
   "btn_set_grace": "⏳ Uusimisaika",
-  "set_grace_hours_prompt": "⏳ Kuinka monta tuntia tilauksen päättymisen jälkeen tilaaja voi vielä uusia sen ennen kuin hänet poistetaan kanavalta? Lähetä luku väliltä 0–168. <code>0</code> = poista heti.\nNykyinen: {current}"
+  "set_grace_hours_prompt": "⏳ Kuinka monta tuntia tilauksen päättymisen jälkeen tilaaja voi vielä uusia sen ennen kuin hänet poistetaan kanavalta? Lähetä luku väliltä 0–168. <code>0</code> = poista heti.\nNykyinen: {current}",
+  "btn_view_channel": "👀 Katso kanavaa",
+  "btn_view_group": "👀 Katso ryhmää",
+  "btn_back_to_offer": "⬅️ Takaisin",
+  "chp_default_caption": "👀 Kurkistus: <b>{title}</b>",
+  "btn_ch_preview": "👀 ”Katso kanavaa”",
+  "chp_screen": "👀 <b>”Katso kanavaa” -painike</b> · {title}\n\nKäyttäjät näkevät tämän painikkeen tarjouksen alla. Se näyttää kuvan tai videon sisällöstä; ”Takaisin”-painikkeella he palaavat tarjoukseen ja voivat ostaa.\n\nPainike: {status}\nMedia: {media}\nVäri: {color}",
+  "btn_chp_show": "Näytä painike",
+  "btn_chp_media": "🖼 Kuva / video",
+  "btn_chp_color": "Väri",
+  "chp_need_media": "Lisää ensin kuva tai video esikatselua varten.",
+  "chp_media_prompt": "🖼 Lähetä kuva, video tai GIF, joka näyttää, mitä sisällä on. Voit lisätä kuvatekstin: käyttäjät näkevät sen median alla.",
+  "chp_saved": "✅ Tallennettu. ”Katso kanavaa” -painike näkyy nyt tarjouksen alla.",
+  "chp_color_prompt": "🎨 Valitse painikkeen väri. Vanhemmat Telegram-sovellukset näyttävät vakiovärin.",
+  "color_success": "Vihreä",
+  "color_primary": "Sininen",
+  "color_danger": "Punainen",
+  "color_none": "Vakio"
 }

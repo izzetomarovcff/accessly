@@ -3,7 +3,7 @@ const { Composer } = require('telegraf');
 const runtime = require('../runtime');
 const settings = require('../settings');
 const { esc, usd } = require('../utils');
-const { btn, url, kb, show } = require('../ui');
+const { btn, url, kb, show, sendMedia } = require('../ui');
 const channels = require('../services/channels');
 const offer = require('../services/offer');
 const referrals = require('../services/referrals');
@@ -24,6 +24,44 @@ function usableOrAlert(ctx, id) {
 bot.action(/^j:o:(\d+)$/, (ctx) => {
   const ch = usableOrAlert(ctx, Number(ctx.match[1]));
   if (ch) return offer.render(ctx, ch, ctx.lang);
+});
+
+// ---------- channel preview: show the media instead of the offer, "Back" brings the offer back ----------
+const MEDIA_TYPES = ['photo', 'video', 'animation'];
+
+/** Puts media into the pressed message (edits it when possible, otherwise replaces the message). */
+async function swapToMedia(ctx, { type, fileId, caption, markup }) {
+  const m = ctx.callbackQuery?.message;
+  const isMedia = m && (m.photo || m.video || m.animation);
+  if (isMedia && type && fileId && MEDIA_TYPES.includes(type)) {
+    try {
+      return await ctx.editMessageMedia({ type, media: fileId, caption, parse_mode: 'HTML' }, markup);
+    } catch (e) {
+      if (/not modified/i.test(e.description || '')) return null;
+    }
+  }
+  await ctx.deleteMessage().catch(() => {});
+  return sendMedia(ctx.telegram, ctx.chat.id, { type, fileId, caption, markup });
+}
+
+bot.action(/^j:pv:(\d+)$/, (ctx) => {
+  const ch = usableOrAlert(ctx, Number(ctx.match[1]));
+  if (!ch) return;
+  if (!offer.hasPreview(ch)) return ctx.answerCbQuery(ctx.t('method_disabled'), { show_alert: true });
+  const caption = ch.preview_text || ctx.t('chp_default_caption', { title: esc(ch.title) });
+  return swapToMedia(ctx, {
+    type: ch.preview_type,
+    fileId: ch.preview_id,
+    caption,
+    markup: kb([[btn(ctx.t('btn_back_to_offer'), `j:pb:${ch.id}`)]]),
+  });
+});
+
+bot.action(/^j:pb:(\d+)$/, (ctx) => {
+  const ch = usableOrAlert(ctx, Number(ctx.match[1]));
+  if (!ch) return;
+  const { text, markup } = offer.build(ch, ctx.lang);
+  return swapToMedia(ctx, { type: ch.media_type, fileId: ch.media_id, caption: text, markup });
 });
 
 // Renew / open the offer as a new message

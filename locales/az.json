@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ <b>{title}</b> abunəliyiniz başa çatdı.\n\nKanalda qalmaq üçün onu <b>{deadline}</b> tarixinədək ({hours} saat ərzində) yeniləyin. Əks halda kanaldan çıxarılacaqsınız.",
   "settings_grace_line": "⏳ Bitdikdən sonra yeniləmə müddəti: <b>{hours} saat</b> (sonra çıxarılır)",
   "btn_set_grace": "⏳ Yeniləmə müddəti",
-  "set_grace_hours_prompt": "⏳ Abunəlik bitdikdən sonra abunəçi kanaldan çıxarılmazdan əvvəl neçə saat ərzində onu hələ yeniləyə bilər? 0-dan 168-dək rəqəm göndərin. <code>0</code> = dərhal çıxarmaq.\nHazırkı: {current}"
+  "set_grace_hours_prompt": "⏳ Abunəlik bitdikdən sonra abunəçi kanaldan çıxarılmazdan əvvəl neçə saat ərzində onu hələ yeniləyə bilər? 0-dan 168-dək rəqəm göndərin. <code>0</code> = dərhal çıxarmaq.\nHazırkı: {current}",
+  "btn_view_channel": "👀 Kanala baxın",
+  "btn_view_group": "👀 Qrupa baxın",
+  "btn_back_to_offer": "⬅️ Geri",
+  "chp_default_caption": "👀 <b>{title}</b> içərisinə nəzər",
+  "btn_ch_preview": "👀 «Kanala baxın» düyməsi",
+  "chp_screen": "👀 <b>«Kanala baxın» düyməsi</b> · {title}\n\nİstifadəçilər bu düyməni təklifin altında görürlər. O, içəridə nə olduğunu göstərən foto və ya video açır; «Geri» ilə təklifə qayıdıb ala bilərlər.\n\nDüymə: {status}\nMedia: {media}\nRəng: {color}",
+  "btn_chp_show": "Düyməni göstərin",
+  "btn_chp_media": "🖼 Foto / video",
+  "btn_chp_color": "Rəng",
+  "chp_need_media": "Əvvəlcə önizləmə üçün foto və ya video əlavə edin.",
+  "chp_media_prompt": "🖼 İçəridə nə olduğunu göstərən foto, video və ya GIF göndərin. Başlıq əlavə edə bilərsiniz: istifadəçilər onu medianın altında görəcəklər.",
+  "chp_saved": "✅ Yadda saxlanıldı. «Kanala baxın» düyməsi artıq təklifin altında göstərilir.",
+  "chp_color_prompt": "🎨 Düymənin rəngini seçin. Telegram-ın köhnə versiyaları standart rəngi göstərir.",
+  "color_success": "Yaşıl",
+  "color_primary": "Mavi",
+  "color_danger": "Qırmızı",
+  "color_none": "Standart"
 }

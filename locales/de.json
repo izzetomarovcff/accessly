@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ Dein Abo für <b>{title}</b> ist abgelaufen.\n\nVerlängere es bis <b>{deadline}</b> (innerhalb von {hours} Std.), um im Kanal zu bleiben. Andernfalls wirst du aus dem Kanal entfernt.",
   "settings_grace_line": "⏳ Verlängerungsfrist nach Ablauf: <b>{hours} Std.</b> (danach Entfernung)",
   "btn_set_grace": "⏳ Verlängerungsfrist",
-  "set_grace_hours_prompt": "⏳ Wie viele Stunden nach Ablauf eines Abos kann der Abonnent noch verlängern, bevor er aus dem Kanal entfernt wird? Sende eine Zahl von 0 bis 168. <code>0</code> = sofort entfernen.\nAktuell: {current}"
+  "set_grace_hours_prompt": "⏳ Wie viele Stunden nach Ablauf eines Abos kann der Abonnent noch verlängern, bevor er aus dem Kanal entfernt wird? Sende eine Zahl von 0 bis 168. <code>0</code> = sofort entfernen.\nAktuell: {current}",
+  "btn_view_channel": "👀 Kanal ansehen",
+  "btn_view_group": "👀 Gruppe ansehen",
+  "btn_back_to_offer": "⬅️ Zurück",
+  "chp_default_caption": "👀 Ein Blick in <b>{title}</b>",
+  "btn_ch_preview": "👀 Button „Kanal ansehen“",
+  "chp_screen": "👀 <b>Button „Kanal ansehen“</b> · {title}\n\nNutzer sehen diesen Button unter dem Angebot. Er zeigt ein Foto oder Video vom Inhalt; mit „Zurück“ gelangen sie zum Angebot zurück und können kaufen.\n\nButton: {status}\nMedien: {media}\nFarbe: {color}",
+  "btn_chp_show": "Button anzeigen",
+  "btn_chp_media": "🖼 Foto / Video",
+  "btn_chp_color": "Farbe",
+  "chp_need_media": "Füge zuerst ein Foto oder Video für die Vorschau hinzu.",
+  "chp_media_prompt": "🖼 Sende ein Foto, Video oder GIF, das zeigt, was drin ist. Du kannst eine Bildunterschrift hinzufügen: Nutzer sehen sie unter dem Medium.",
+  "chp_saved": "✅ Gespeichert. Der Button „Kanal ansehen“ wird jetzt unter dem Angebot angezeigt.",
+  "chp_color_prompt": "🎨 Wähle die Farbe des Buttons. Ältere Telegram-Apps zeigen die Standardfarbe.",
+  "color_success": "Grün",
+  "color_primary": "Blau",
+  "color_danger": "Rot",
+  "color_none": "Standard"
 }

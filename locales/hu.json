@@ -475,5 +475,22 @@
   "sub_grace": "⌛️ A(z) <b>{title}</b> előfizetésed lejárt.\n\nÚjítsd meg eddig: <b>{deadline}</b> ({hours} órán belül), hogy a csatornában maradhass. Ellenkező esetben eltávolítunk a csatornából.",
   "settings_grace_line": "⏳ Megújítási idő lejárat után: <b>{hours} ó</b> (utána eltávolítás)",
   "btn_set_grace": "⏳ Megújítási idő",
-  "set_grace_hours_prompt": "⏳ Az előfizetés lejárta után hány órán belül újíthatja még meg az előfizető, mielőtt eltávolítjuk a csatornából? Küldj egy számot 0 és 168 között. <code>0</code> = azonnali eltávolítás.\nJelenlegi: {current}"
+  "set_grace_hours_prompt": "⏳ Az előfizetés lejárta után hány órán belül újíthatja még meg az előfizető, mielőtt eltávolítjuk a csatornából? Küldj egy számot 0 és 168 között. <code>0</code> = azonnali eltávolítás.\nJelenlegi: {current}",
+  "btn_view_channel": "👀 Csatorna megnézése",
+  "btn_view_group": "👀 Csoport megnézése",
+  "btn_back_to_offer": "⬅️ Vissza",
+  "chp_default_caption": "👀 Betekintés: <b>{title}</b>",
+  "btn_ch_preview": "👀 „Csatorna megnézése”",
+  "chp_screen": "👀 <b>„Csatorna megnézése” gomb</b> · {title}\n\nA felhasználók az ajánlat alatt látják ezt a gombot. Egy fotót vagy videót mutat a tartalomról; a „Vissza” gombbal visszatérnek az ajánlathoz, és vásárolhatnak.\n\nGomb: {status}\nMédia: {media}\nSzín: {color}",
+  "btn_chp_show": "Gomb megjelenítése",
+  "btn_chp_media": "🖼 Fotó / videó",
+  "btn_chp_color": "Szín",
+  "chp_need_media": "Először adj hozzá egy fotót vagy videót az előnézethez.",
+  "chp_media_prompt": "🖼 Küldj egy fotót, videót vagy GIF-et, amely megmutatja, mi van benne. Képaláírást is adhatsz hozzá: a felhasználók a média alatt látják majd.",
+  "chp_saved": "✅ Mentve. A „Csatorna megnézése” gomb mostantól megjelenik az ajánlat alatt.",
+  "chp_color_prompt": "🎨 Válaszd ki a gomb színét. A régebbi Telegram-alkalmazások az alapértelmezett színt mutatják.",
+  "color_success": "Zöld",
+  "color_primary": "Kék",
+  "color_danger": "Piros",
+  "color_none": "Alapértelmezett"
 }
