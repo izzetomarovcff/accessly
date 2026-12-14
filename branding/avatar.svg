@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F6BFF"/>
+      <stop offset="0.55" stop-color="#6A3DF0"/>
+      <stop offset="1" stop-color="#A62BD9"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.47" r="0.5">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3D4FF2"/>
+      <stop offset="1" stop-color="#7B33E6"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE27A"/>
+      <stop offset="1" stop-color="#FFB020"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#1B0B5A" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="320" cy="300" r="300" fill="url(#glow)"/>
+  <circle cx="320" cy="330" r="232" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="2"/>
+  <circle cx="320" cy="330" r="268" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="2"/>
+
+  <g filter="url(#shadow)">
+    <!-- open shackle: left leg in the body, right leg lifted out -->
+    <path d="M 252 300 V 222 A 68 68 0 0 1 388 222 V 236" fill="none" stroke="#FFFFFF" stroke-width="38" stroke-linecap="round"/>
+    <!-- lock body -->
+    <rect x="190" y="286" width="260" height="212" rx="54" fill="#FFFFFF"/>
+    <!-- keyhole -->
+    <circle cx="320" cy="370" r="31" fill="url(#hole)"/>
+    <path d="M 306 384 L 334 384 L 342 446 Q 343 454 335 454 L 305 454 Q 297 454 298 446 Z" fill="url(#hole)"/>
+  </g>
+
+  <!-- star sparkle (Telegram Stars payments) -->
+  <g transform="translate(452 176)">
+    <path d="M 0 -46 C 6 -14 14 -6 46 0 C 14 6 6 14 0 46 C -6 14 -14 6 -46 0 C -14 -6 -6 -14 0 -46 Z" fill="url(#gold)"/>
+  </g>
+  <g transform="translate(500 250) scale(0.42)">
+    <path d="M 0 -46 C 6 -14 14 -6 46 0 C 14 6 6 14 0 46 C -6 14 -14 6 -46 0 C -14 -6 -6 -14 0 -46 Z" fill="#FFFFFF" fill-opacity="0.9"/>
+  </g>
+</svg>
