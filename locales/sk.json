@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Koľko hodín musí správca čakať medzi dvoma reklamami? Aktuálne: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Koľko hodín medzi dvoma vašimi reklamami? Aktuálne: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimálny rozpočet reklamy správcu v USD. Aktuálne: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimálne dobitie reklamného zostatku v USD. Aktuálne: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimálne dobitie reklamného zostatku v USD. Aktuálne: <b>{current}</b>",
+  "btn_ads_off": "🔕 Vypnúť reklamy",
+  "btn_ads_on": "🔔 Znova zapnúť reklamy",
+  "ads_off_done": "🔕 Reklamy sú vypnuté. Od tohto bota už nebudete dostávať reklamy. Znova ich môžete zapnúť v menu (/start).",
+  "ads_on_done": "🔔 Reklamy sú znova zapnuté.",
+  "btn_ads_state_on": "🔔 Reklamy: zapnuté",
+  "btn_ads_state_off": "🔕 Reklamy: vypnuté",
+  "ads_optout_line": "🔕 Používatelia, ktorí vypli reklamy: <b>{n}</b>"
 }

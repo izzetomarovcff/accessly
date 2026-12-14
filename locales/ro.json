@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Câte ore trebuie să aștepte un admin între două reclame? Actual: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Câte ore între două dintre reclamele tale? Actual: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Bugetul minim pentru reclama unui admin, în USD. Actual: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Alimentarea minimă a soldului pentru reclame, în USD. Actual: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Alimentarea minimă a soldului pentru reclame, în USD. Actual: <b>{current}</b>",
+  "btn_ads_off": "🔕 Dezactivează reclamele",
+  "btn_ads_on": "🔔 Reactivează reclamele",
+  "ads_off_done": "🔕 Reclamele au fost dezactivate. Nu vei mai primi reclame de la acest bot. Le poți reactiva din meniu (/start).",
+  "ads_on_done": "🔔 Reclamele au fost reactivate.",
+  "btn_ads_state_on": "🔔 Reclame: activate",
+  "btn_ads_state_off": "🔕 Reclame: dezactivate",
+  "ads_optout_line": "🔕 Utilizatori care au dezactivat reclamele: <b>{n}</b>"
 }

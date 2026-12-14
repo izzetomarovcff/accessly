@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Hoeveel uur moet een beheerder wachten tussen twee advertenties? Huidig: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Hoeveel uur tussen twee van je eigen advertenties? Huidig: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimaal budget van een beheerdersadvertentie in USD. Huidig: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimale opwaardering van het advertentiesaldo in USD. Huidig: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimale opwaardering van het advertentiesaldo in USD. Huidig: <b>{current}</b>",
+  "btn_ads_off": "🔕 Advertenties uitzetten",
+  "btn_ads_on": "🔔 Advertenties aanzetten",
+  "ads_off_done": "🔕 Advertenties staan uit. Je krijgt geen advertenties meer van deze bot. Je kunt ze weer aanzetten in het menu (/start).",
+  "ads_on_done": "🔔 Advertenties staan weer aan.",
+  "btn_ads_state_on": "🔔 Advertenties: aan",
+  "btn_ads_state_off": "🔕 Advertenties: uit",
+  "ads_optout_line": "🔕 Gebruikers die advertenties hebben uitgezet: <b>{n}</b>"
 }

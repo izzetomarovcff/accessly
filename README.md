@@ -29,6 +29,7 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
   - Pul əvvəlcə reklam balansından, çatmasa satış balansından çıxılır. Reklam balansı ⭐ Stars və ya 💎 Crypto Bot ilə artırılır, çıxarıla bilməz. Çatdırıla bilməyən hissənin pulu geri qaytarılır.
   - Admin reklamları default olaraq ownerin təsdiqindən keçir. Rədd edilsə, pul geri qaytarılır.
   - **Spama qarşı:** bir istifadəçi N saatda ən çox bir reklam alır. Hər müəllif reklamlar arasında gözləməlidir və eyni anda yalnız bir reklamı ola bilər. Reklamlar növbə ilə, saniyədə ~25 mesaj sürəti ilə göndərilir. Botu bloklayanlar avtomatik çıxarılır.
+  - **İstifadəçi reklamı söndürə bilər:** hər reklamın altında "🔕 Reklamı söndür" düyməsi var, əsas menyuda da açıb-bağlama düyməsi var. Reklamı söndürənlərə heç bir reklam getmir və onlar qiymət hesablamasına daxil edilmir.
   - Owner bütün parametrləri ayarlayır: qiymət, istifadəçi başına limit, fasilələr, minimum büdcə, minimum balans artırma, moderasiya, reklamı açıb-bağlama.
 - **Statistika, yayım (broadcast), CSV export, əllə giriş vermə, texniki iş rejimi** və s.
 

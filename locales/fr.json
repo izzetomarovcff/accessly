@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Combien d'heures un admin doit-il attendre entre deux publicités ? Actuel : <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Combien d'heures entre deux de vos publicités ? Actuel : <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Budget minimum d'une publicité d'admin en USD. Actuel : <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Recharge minimale du solde publicitaire en USD. Actuel : <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Recharge minimale du solde publicitaire en USD. Actuel : <b>{current}</b>",
+  "btn_ads_off": "🔕 Désactiver les pubs",
+  "btn_ads_on": "🔔 Réactiver les pubs",
+  "ads_off_done": "🔕 Les publicités sont désactivées. Vous ne recevrez plus de publicités de ce bot. Vous pouvez les réactiver dans le menu (/start).",
+  "ads_on_done": "🔔 Les publicités sont réactivées.",
+  "btn_ads_state_on": "🔔 Publicités : activées",
+  "btn_ads_state_off": "🔕 Publicités : désactivées",
+  "ads_optout_line": "🔕 Utilisateurs ayant désactivé les publicités : <b>{n}</b>"
 }

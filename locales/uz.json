@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Admin ikki reklama orasida necha soat kutishi kerak? Hozirgi: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ O'zingizning ikki reklamangiz orasida necha soat bo'lsin? Hozirgi: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Admin reklamasining USD dagi minimal byudjeti. Hozirgi: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Reklama balansini USD da minimal to'ldirish. Hozirgi: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Reklama balansini USD da minimal to'ldirish. Hozirgi: <b>{current}</b>",
+  "btn_ads_off": "🔕 Reklamani o'chirish",
+  "btn_ads_on": "🔔 Reklamani qayta yoqish",
+  "ads_off_done": "🔕 Reklama o'chirildi. Endi bu botdan reklama olmaysiz. Uni menyuda (/start) qayta yoqishingiz mumkin.",
+  "ads_on_done": "🔔 Reklama qayta yoqildi.",
+  "btn_ads_state_on": "🔔 Reklama: yoqilgan",
+  "btn_ads_state_off": "🔕 Reklama: o'chirilgan",
+  "ads_optout_line": "🔕 Reklamani o'chirgan foydalanuvchilar: <b>{n}</b>"
 }

@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Kolik hodin musí správce čekat mezi dvěma reklamami? Aktuálně: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Kolik hodin mezi dvěma vašimi reklamami? Aktuálně: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimální rozpočet reklamy správce v USD. Aktuálně: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimální dobití reklamního zůstatku v USD. Aktuálně: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimální dobití reklamního zůstatku v USD. Aktuálně: <b>{current}</b>",
+  "btn_ads_off": "🔕 Vypnout reklamy",
+  "btn_ads_on": "🔔 Znovu zapnout reklamy",
+  "ads_off_done": "🔕 Reklamy jsou vypnuté. Od tohoto bota už nebudete dostávat reklamy. Znovu je můžete zapnout v menu (/start).",
+  "ads_on_done": "🔔 Reklamy jsou znovu zapnuté.",
+  "btn_ads_state_on": "🔔 Reklamy: zapnuto",
+  "btn_ads_state_off": "🔕 Reklamy: vypnuto",
+  "ads_optout_line": "🔕 Uživatelé, kteří vypnuli reklamy: <b>{n}</b>"
 }

@@ -224,6 +224,12 @@ CREATE TABLE IF NOT EXISTS ad_ledger (
 );
 CREATE INDEX IF NOT EXISTS idx_ad_ledger_admin ON ad_ledger(admin_id, source);
 
+-- Users who turned ads off.
+CREATE TABLE IF NOT EXISTS ad_optout (
+  user_id    INTEGER PRIMARY KEY,
+  created_at INTEGER NOT NULL
+);
+
 CREATE TABLE IF NOT EXISTS topups (
   id          INTEGER PRIMARY KEY AUTOINCREMENT,
   admin_id    INTEGER NOT NULL,

@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Quantes hores ha d'esperar un administrador entre dos anuncis? Actual: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Quantes hores entre dos dels teus anuncis? Actual: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Pressupost mínim d'un anunci d'administrador en USD. Actual: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Recàrrega mínima del saldo publicitari en USD. Actual: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Recàrrega mínima del saldo publicitari en USD. Actual: <b>{current}</b>",
+  "btn_ads_off": "🔕 Desactiva els anuncis",
+  "btn_ads_on": "🔔 Reactiva els anuncis",
+  "ads_off_done": "🔕 Els anuncis estan desactivats. Ja no rebràs anuncis d'aquest bot. Pots tornar-los a activar al menú (/start).",
+  "ads_on_done": "🔔 Els anuncis s'han tornat a activar.",
+  "btn_ads_state_on": "🔔 Anuncis: activats",
+  "btn_ads_state_off": "🔕 Anuncis: desactivats",
+  "ads_optout_line": "🔕 Usuaris que han desactivat els anuncis: <b>{n}</b>"
 }

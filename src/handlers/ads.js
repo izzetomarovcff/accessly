@@ -43,7 +43,7 @@ function menu(ctx) {
     const s = ads.ownerStats();
     return show(
       ctx,
-      ctx.t('ads_owner_screen', { eligible, total, hours, gap: settings.num('ad_owner_gap_hours'), ...s, sales: usd(s.sales), topups: usd(s.topups) }),
+      `${ctx.t('ads_owner_screen', { eligible, total, hours, gap: settings.num('ad_owner_gap_hours'), ...s, sales: usd(s.sales), topups: usd(s.topups) })}\n${ctx.t('ads_optout_line', { n: s.optout })}`,
       kb([
         [btn(ctx.t('btn_ad_new'), 'ad:new')],
         [btn(ctx.t('btn_ad_list', { n: s.review }), 'ad:l:0')],
@@ -406,6 +406,36 @@ bot.action(
     return card(ctx, ad.id);
   }),
 );
+
+// ---------- turning ads off/on (any user) ----------
+/** Swaps the off/on button on the ad message the user pressed. */
+function swapButton(ctx, off) {
+  const rows = ctx.callbackQuery?.message?.reply_markup?.inline_keyboard;
+  if (!rows) return null;
+  const from = off ? 'ad:off' : 'ad:on';
+  const next = rows.map((r) =>
+    r.map((b) => (b.callback_data === from ? { text: ctx.t(off ? 'btn_ads_on' : 'btn_ads_off'), callback_data: off ? 'ad:on' : 'ad:off' } : b)),
+  );
+  return ctx.editMessageReplyMarkup({ inline_keyboard: next }).catch(() => {});
+}
+
+bot.action('ad:off', async (ctx) => {
+  ads.setOptOut(ctx.from.id, true);
+  await ctx.answerCbQuery(ctx.t('ads_off_done'), { show_alert: true });
+  return swapButton(ctx, true);
+});
+bot.action('ad:on', async (ctx) => {
+  ads.setOptOut(ctx.from.id, false);
+  await ctx.answerCbQuery(ctx.t('ads_on_done'), { show_alert: true });
+  return swapButton(ctx, false);
+});
+// Toggle from the home screen of users and guests.
+bot.action('ad:tg', async (ctx) => {
+  const off = !ads.isOptedOut(ctx.from.id);
+  ads.setOptOut(ctx.from.id, off);
+  await ctx.answerCbQuery(ctx.t(off ? 'ads_off_done' : 'ads_on_done'), { show_alert: true });
+  return require('./common').home(ctx);
+});
 
 // ---------- top-up of the ad balance (admins) ----------
 const TOPUP_PRESETS = [5, 10, 25, 50, 100];

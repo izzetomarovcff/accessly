@@ -13,6 +13,7 @@ const offer = require('../services/offer');
 const referrals = require('../services/referrals');
 const finance = require('../services/finance');
 const commands = require('../services/commands');
+const ads = require('../services/ads');
 
 const bot = new Composer();
 
@@ -21,6 +22,9 @@ function ownerContactUrl() {
   const u = (settings.getSetting('owner_contact') || runtime.ownerUsername || '').replace(/^@/, '').trim();
   return u ? `https://t.me/${u}` : null;
 }
+
+/** Shows whether the user gets ads; pressing it switches. */
+const adsToggle = (ctx) => btn(ctx.t(ads.isOptedOut(ctx.from.id) ? 'btn_ads_state_off' : 'btn_ads_state_on'), 'ad:tg');
 
 async function ownerHome(ctx) {
   const ts = Math.floor(Date.now() / 1000);
@@ -76,6 +80,7 @@ async function userHome(ctx) {
     kb([
       [btn(ctx.t('btn_my_subs'), 'u:subs'), btn(ctx.t('btn_invite'), 'u:inv')],
       [btn(ctx.t('btn_language'), 'l:menu'), btn(ctx.t('btn_help'), 'help')],
+      [adsToggle(ctx)],
     ]),
   );
 }
@@ -90,7 +95,7 @@ async function guestHome(ctx) {
     kb([
       contact ? [url(ctx.t('btn_contact_owner'), contact)] : null,
       [btn(ctx.t('btn_request_access'), 'g:req')],
-      [btn(ctx.t('btn_language'), 'l:menu')],
+      [btn(ctx.t('btn_language'), 'l:menu'), adsToggle(ctx)],
     ]),
   );
 }

@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Admin iki reklam arasında neçə saat gözləməlidir? Cari: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Öz iki reklamınız arasında neçə saat olsun? Cari: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Admin reklamının USD ilə minimum büdcəsi. Cari: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Reklam balansının USD ilə minimum artırılması. Cari: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Reklam balansının USD ilə minimum artırılması. Cari: <b>{current}</b>",
+  "btn_ads_off": "🔕 Reklamı söndür",
+  "btn_ads_on": "🔔 Reklamı yenidən aç",
+  "ads_off_done": "🔕 Reklam söndürüldü. Artıq bu botdan reklam almayacaqsınız. Onu menyuda (/start) yenidən aça bilərsiniz.",
+  "ads_on_done": "🔔 Reklam yenidən açıldı.",
+  "btn_ads_state_on": "🔔 Reklam: açıq",
+  "btn_ads_state_off": "🔕 Reklam: bağlı",
+  "ads_optout_line": "🔕 Reklamı söndürən istifadəçilər: <b>{n}</b>"
 }

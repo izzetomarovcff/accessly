@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ How many hours must an admin wait between two ads? Current: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ How many hours between two of your own ads? Current: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimum budget of an admin ad in USD. Current: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimum top-up of the ad balance in USD. Current: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimum top-up of the ad balance in USD. Current: <b>{current}</b>",
+  "btn_ads_off": "🔕 Turn off ads",
+  "btn_ads_on": "🔔 Turn ads back on",
+  "ads_off_done": "🔕 Ads are turned off. You won't get ads from this bot anymore. You can turn them back on in the menu (/start).",
+  "ads_on_done": "🔔 Ads are turned on again.",
+  "btn_ads_state_on": "🔔 Ads: on",
+  "btn_ads_state_off": "🔕 Ads: off",
+  "ads_optout_line": "🔕 Users who turned ads off: <b>{n}</b>"
 }

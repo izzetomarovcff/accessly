@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Wie viele Stunden muss ein Admin zwischen zwei Anzeigen warten? Aktuell: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Wie viele Stunden zwischen zwei deiner eigenen Anzeigen? Aktuell: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Mindestbudget einer Admin-Anzeige in USD. Aktuell: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Mindestaufladung des Werbeguthabens in USD. Aktuell: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Mindestaufladung des Werbeguthabens in USD. Aktuell: <b>{current}</b>",
+  "btn_ads_off": "🔕 Werbung ausschalten",
+  "btn_ads_on": "🔔 Werbung einschalten",
+  "ads_off_done": "🔕 Werbung ist ausgeschaltet. Du bekommst von diesem Bot keine Werbung mehr. Im Menü (/start) kannst du sie wieder einschalten.",
+  "ads_on_done": "🔔 Werbung ist wieder eingeschaltet.",
+  "btn_ads_state_on": "🔔 Werbung: an",
+  "btn_ads_state_off": "🔕 Werbung: aus",
+  "ads_optout_line": "🔕 Nutzer, die Werbung ausgeschaltet haben: <b>{n}</b>"
 }

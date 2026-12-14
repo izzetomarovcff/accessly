@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Bir yönetici iki reklam arasında kaç saat beklemeli? Mevcut: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Kendi iki reklamınız arasında kaç saat olsun? Mevcut: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Yönetici reklamı için USD cinsinden en düşük bütçe. Mevcut: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Reklam bakiyesine USD cinsinden en düşük yükleme. Mevcut: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Reklam bakiyesine USD cinsinden en düşük yükleme. Mevcut: <b>{current}</b>",
+  "btn_ads_off": "🔕 Reklamları kapat",
+  "btn_ads_on": "🔔 Reklamları tekrar aç",
+  "ads_off_done": "🔕 Reklamlar kapatıldı. Artık bu bottan reklam almayacaksınız. Menüden (/start) tekrar açabilirsiniz.",
+  "ads_on_done": "🔔 Reklamlar tekrar açıldı.",
+  "btn_ads_state_on": "🔔 Reklamlar: açık",
+  "btn_ads_state_off": "🔕 Reklamlar: kapalı",
+  "ads_optout_line": "🔕 Reklamları kapatan kullanıcılar: <b>{n}</b>"
 }

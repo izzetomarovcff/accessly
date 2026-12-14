@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Hány órát kell várnia egy adminnak két hirdetés között? Jelenlegi: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Hány óra teljen el két saját hirdetésed között? Jelenlegi: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Egy admin hirdetés minimális kerete USD-ben. Jelenlegi: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 A hirdetési egyenleg minimális feltöltése USD-ben. Jelenlegi: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 A hirdetési egyenleg minimális feltöltése USD-ben. Jelenlegi: <b>{current}</b>",
+  "btn_ads_off": "🔕 Hirdetések kikapcsolása",
+  "btn_ads_on": "🔔 Hirdetések bekapcsolása",
+  "ads_off_done": "🔕 A hirdetések ki vannak kapcsolva. Ettől a bottól többé nem kapsz hirdetéseket. A menüben (/start) újra bekapcsolhatod őket.",
+  "ads_on_done": "🔔 A hirdetések újra be vannak kapcsolva.",
+  "btn_ads_state_on": "🔔 Hirdetések: be",
+  "btn_ads_state_off": "🔕 Hirdetések: ki",
+  "ads_optout_line": "🔕 Hirdetéseket kikapcsoló felhasználók: <b>{n}</b>"
 }

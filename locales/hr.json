@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Koliko sati administrator mora čekati između dva oglasa? Trenutačno: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Koliko sati između dva vaša oglasa? Trenutačno: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimalni budžet oglasa administratora u USD. Trenutačno: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimalna uplata na stanje za oglase u USD. Trenutačno: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimalna uplata na stanje za oglase u USD. Trenutačno: <b>{current}</b>",
+  "btn_ads_off": "🔕 Isključi oglase",
+  "btn_ads_on": "🔔 Ponovno uključi oglase",
+  "ads_off_done": "🔕 Oglasi su isključeni. Od ovog bota više nećete primati oglase. Možete ih ponovno uključiti u izborniku (/start).",
+  "ads_on_done": "🔔 Oglasi su ponovno uključeni.",
+  "btn_ads_state_on": "🔔 Oglasi: uključeni",
+  "btn_ads_state_off": "🔕 Oglasi: isključeni",
+  "ads_optout_line": "🔕 Korisnici koji su isključili oglase: <b>{n}</b>"
 }

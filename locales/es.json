@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ ¿Cuántas horas debe esperar un admin entre dos anuncios? Actual: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ ¿Cuántas horas entre dos de tus propios anuncios? Actual: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Presupuesto mínimo de un anuncio de admin en USD. Actual: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Recarga mínima del saldo publicitario en USD. Actual: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Recarga mínima del saldo publicitario en USD. Actual: <b>{current}</b>",
+  "btn_ads_off": "🔕 Desactivar anuncios",
+  "btn_ads_on": "🔔 Reactivar anuncios",
+  "ads_off_done": "🔕 Los anuncios están desactivados. Ya no recibirás anuncios de este bot. Puedes volver a activarlos en el menú (/start).",
+  "ads_on_done": "🔔 Los anuncios se han vuelto a activar.",
+  "btn_ads_state_on": "🔔 Anuncios: activados",
+  "btn_ads_state_off": "🔕 Anuncios: desactivados",
+  "ads_optout_line": "🔕 Usuarios que desactivaron los anuncios: <b>{n}</b>"
 }

@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Hvor mange timer må en administrator vente mellom to annonser? Nå: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Hvor mange timer mellom to av dine egne annonser? Nå: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minste budsjett for en administratorannonse i USD. Nå: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minste påfylling av annonsesaldoen i USD. Nå: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minste påfylling av annonsesaldoen i USD. Nå: <b>{current}</b>",
+  "btn_ads_off": "🔕 Slå av annonser",
+  "btn_ads_on": "🔔 Slå på annonser igjen",
+  "ads_off_done": "🔕 Annonser er slått av. Du får ikke flere annonser fra denne boten. Du kan slå dem på igjen i menyen (/start).",
+  "ads_on_done": "🔔 Annonser er slått på igjen.",
+  "btn_ads_state_on": "🔔 Annonser: på",
+  "btn_ads_state_off": "🔕 Annonser: av",
+  "ads_optout_line": "🔕 Brukere som har slått av annonser: <b>{n}</b>"
 }

@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Ile godzin administrator musi odczekać między dwiema reklamami? Obecnie: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Ile godzin między dwiema Twoimi reklamami? Obecnie: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Minimalny budżet reklamy administratora w USD. Obecnie: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Minimalne doładowanie salda reklamowego w USD. Obecnie: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Minimalne doładowanie salda reklamowego w USD. Obecnie: <b>{current}</b>",
+  "btn_ads_off": "🔕 Wyłącz reklamy",
+  "btn_ads_on": "🔔 Włącz reklamy ponownie",
+  "ads_off_done": "🔕 Reklamy zostały wyłączone. Nie będziesz już otrzymywać reklam od tego bota. Możesz je ponownie włączyć w menu (/start).",
+  "ads_on_done": "🔔 Reklamy zostały ponownie włączone.",
+  "btn_ads_state_on": "🔔 Reklamy: wł.",
+  "btn_ads_state_off": "🔕 Reklamy: wył.",
+  "ads_optout_line": "🔕 Użytkownicy, którzy wyłączyli reklamy: <b>{n}</b>"
 }

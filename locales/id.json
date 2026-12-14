@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Berapa jam admin harus menunggu di antara dua iklan? Saat ini: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Berapa jam jeda di antara dua iklan Anda sendiri? Saat ini: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Anggaran minimum iklan admin dalam USD. Saat ini: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Isi ulang minimum saldo iklan dalam USD. Saat ini: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Isi ulang minimum saldo iklan dalam USD. Saat ini: <b>{current}</b>",
+  "btn_ads_off": "🔕 Matikan iklan",
+  "btn_ads_on": "🔔 Nyalakan iklan lagi",
+  "ads_off_done": "🔕 Iklan dimatikan. Anda tidak akan menerima iklan dari bot ini lagi. Anda bisa menyalakannya kembali di menu (/start).",
+  "ads_on_done": "🔔 Iklan dinyalakan kembali.",
+  "btn_ads_state_on": "🔔 Iklan: aktif",
+  "btn_ads_state_off": "🔕 Iklan: nonaktif",
+  "ads_optout_line": "🔕 Pengguna yang mematikan iklan: <b>{n}</b>"
 }

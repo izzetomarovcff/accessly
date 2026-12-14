@@ -458,5 +458,12 @@
   "ad_set_ad_gap_hours": "⏳ Montako tuntia ylläpitäjän on odotettava kahden mainoksen välillä? Nyt: <b>{current}</b>",
   "ad_set_ad_owner_gap_hours": "⏳ Montako tuntia kahden oman mainoksesi välillä? Nyt: <b>{current}</b>",
   "ad_set_ad_min_budget": "💸 Ylläpitäjän mainoksen vähimmäisbudjetti USD:nä. Nyt: <b>{current}</b>",
-  "ad_set_ad_min_topup": "💳 Mainossaldon vähimmäislataus USD:nä. Nyt: <b>{current}</b>"
+  "ad_set_ad_min_topup": "💳 Mainossaldon vähimmäislataus USD:nä. Nyt: <b>{current}</b>",
+  "btn_ads_off": "🔕 Laita mainokset pois",
+  "btn_ads_on": "🔔 Laita mainokset päälle",
+  "ads_off_done": "🔕 Mainokset on poistettu käytöstä. Et saa enää mainoksia tältä botilta. Voit ottaa ne takaisin käyttöön valikosta (/start).",
+  "ads_on_done": "🔔 Mainokset ovat taas käytössä.",
+  "btn_ads_state_on": "🔔 Mainokset: päällä",
+  "btn_ads_state_off": "🔕 Mainokset: pois",
+  "ads_optout_line": "🔕 Mainokset pois kytkeneet käyttäjät: <b>{n}</b>"
 }

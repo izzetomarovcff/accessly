@@ -5,7 +5,7 @@ const settings = require('../settings');
 const { OWNER_ID } = require('../config');
 const { now, round2, sleep, usd, mention } = require('../utils');
 const { t } = require('../i18n');
-const { url, kb, sendMedia, markBlocked, safeSend } = require('../ui');
+const { btn, url, kb, sendMedia, markBlocked, safeSend } = require('../ui');
 const users = require('./users');
 const finance = require('./finance');
 const notify = require('./notify');
@@ -52,14 +52,24 @@ function parseButtons(raw) {
   return rows;
 }
 
-const markup = (ad) => {
-  const rows = JSON.parse(ad.buttons || '[]');
-  return rows.length ? kb(rows.map((r) => r.map((b) => url(b.text, b.url)))) : {};
+/** The ad's URL buttons plus a "turn off ads" button in the recipient's language. */
+const markup = (ad, lang) => {
+  const rows = JSON.parse(ad.buttons || '[]').map((r) => r.map((b) => url(b.text, b.url)));
+  rows.push([btn(t(lang, 'btn_ads_off'), 'ad:off')]);
+  return kb(rows);
 };
 
 /** Sends the ad itself (media + caption + URL buttons) to one chat. */
 const deliver = (telegram, chatId, ad) =>
-  sendMedia(telegram, chatId, { type: ad.media_type, fileId: ad.media_id, caption: ad.text, markup: markup(ad) });
+  sendMedia(telegram, chatId, { type: ad.media_type, fileId: ad.media_id, caption: ad.text, markup: markup(ad, users.langOf(chatId)) });
+
+// ---------- opt-out ----------
+const isOptedOut = (userId) => Boolean(get('SELECT 1 AS x FROM ad_optout WHERE user_id = ?', userId));
+function setOptOut(userId, off) {
+  if (off) run('INSERT OR IGNORE INTO ad_optout(user_id, created_at) VALUES(?, ?)', userId, now());
+  else run('DELETE FROM ad_optout WHERE user_id = ?', userId);
+}
+const optOutCount = () => val('SELECT COUNT(*) AS c FROM ad_optout') || 0;
 
 // ---------- drafts ----------
 function createDraft(authorId, { mediaType = null, mediaId = null, text = '' }) {
@@ -81,6 +91,7 @@ const setButtons = (id, rows) => run(`UPDATE ads SET buttons = ? WHERE id = ? AN
 // ---------- audience ----------
 function audienceSql(ad) {
   return `FROM users u WHERE u.blocked_bot = 0 AND u.banned = 0 AND u.id != ? AND u.id != ?
+    AND NOT EXISTS (SELECT 1 FROM ad_optout o WHERE o.user_id = u.id)
     AND NOT EXISTS (SELECT 1 FROM ad_deliveries d WHERE d.user_id = u.id AND (d.sent_at > ? OR d.ad_id = ?))`;
 }
 const audienceParams = (authorId, adId = 0) => [authorId, OWNER_ID, now() - settings.num('ad_user_hours') * HOUR, adId];
@@ -88,7 +99,12 @@ const audienceParams = (authorId, adId = 0) => [authorId, OWNER_ID, now() - sett
 /** Users who can receive an ad right now (not in the per-user cooldown). */
 const eligibleCount = (authorId, adId = 0) => val(`SELECT COUNT(*) AS c ${audienceSql()}`, ...audienceParams(authorId, adId)) || 0;
 const reachableTotal = (authorId) =>
-  val('SELECT COUNT(*) AS c FROM users WHERE blocked_bot = 0 AND banned = 0 AND id != ? AND id != ?', authorId, OWNER_ID) || 0;
+  val(
+    `SELECT COUNT(*) AS c FROM users u WHERE blocked_bot = 0 AND banned = 0 AND id != ? AND id != ?
+       AND NOT EXISTS (SELECT 1 FROM ad_optout o WHERE o.user_id = u.id)`,
+    authorId,
+    OWNER_ID,
+  ) || 0;
 
 function nextBatch(ad, limit) {
   return all(`SELECT u.id ${audienceSql()} ORDER BY u.last_seen DESC LIMIT ?`, ...audienceParams(ad.author_id, ad.id), limit).map((r) => r.id);
@@ -322,6 +338,7 @@ function ownerStats() {
     review: q(`SELECT COUNT(*) AS c FROM ads WHERE status = 'review'`),
     running: q(`SELECT COUNT(*) AS c FROM ads WHERE status IN ('queued', 'sending')`),
     delivered: q(`SELECT COALESCE(SUM(sent), 0) AS s FROM ads`),
+    optout: optOutCount(),
   };
 }
 
@@ -340,6 +357,8 @@ module.exports = {
   parseButtons,
   markup,
   deliver,
+  isOptedOut,
+  setOptOut,
   createDraft,
   setButtons,
   eligibleCount,
