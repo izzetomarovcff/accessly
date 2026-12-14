@@ -328,12 +328,12 @@ bot.action(/^o:ub:(\d+)$/, (ctx) => {
 });
 
 // ---------- settings ----------
-const SETTING_KEYS = ['commission', 'stars_rate', 'min_withdraw', 'hold_days', 'reminder_days', 'owner_contact', 'crypto_token', 'crypto_assets'];
+const SETTING_KEYS = ['commission', 'stars_rate', 'min_withdraw', 'hold_days', 'reminder_days', 'grace_hours', 'owner_contact', 'crypto_token', 'crypto_assets'];
 
 function settingsScreen(ctx) {
   users.clearState(ctx.from.id);
   const s = settings.getSetting;
-  const text = ctx.t('settings_screen', {
+  const text = `${ctx.t('settings_screen', {
     lang: langLabel(defaultLang()),
     langs: enabledLangs().length,
     commission: s('commission'),
@@ -345,7 +345,7 @@ function settingsScreen(ctx) {
     crypto: crypto.isConfigured() ? '✅' : '❌',
     notify: onOff(require('../services/notify').enabled(OWNER_ID, 'sales_all')),
     maintenance: onOff(settings.bool('maintenance')),
-  });
+  })}\n${ctx.t('settings_grace_line', { hours: settings.num('grace_hours') })}`;
   return show(
     ctx,
     text,
@@ -353,7 +353,8 @@ function settingsScreen(ctx) {
       [btn(ctx.t('btn_languages'), 'o:lang')],
       [btn(ctx.t('btn_set_commission'), 'o:s:commission'), btn(ctx.t('btn_set_rate'), 'o:s:stars_rate')],
       [btn(ctx.t('btn_set_min'), 'o:s:min_withdraw'), btn(ctx.t('btn_set_hold'), 'o:s:hold_days')],
-      [btn(ctx.t('btn_set_reminders'), 'o:s:reminder_days'), btn(ctx.t('btn_set_contact'), 'o:s:owner_contact')],
+      [btn(ctx.t('btn_set_reminders'), 'o:s:reminder_days'), btn(ctx.t('btn_set_grace'), 'o:s:grace_hours')],
+      [btn(ctx.t('btn_set_contact'), 'o:s:owner_contact')],
       [btn(ctx.t('btn_cryptobot'), 'o:cb'), btn(ctx.t('btn_sales_text'), 'o:sales')],
       [btn(ctx.t('btn_notifications'), 'n:menu'), btn(`${onOff(settings.bool('maintenance'))} ${ctx.t('btn_maintenance')}`, 'o:mt')],
       [btn(ctx.t('btn_back'), 'home')],
@@ -399,6 +400,9 @@ states.register(
         break;
       case 'hold_days':
         if (Number.isInteger(n) && n >= 0 && n <= 90) value = String(n);
+        break;
+      case 'grace_hours':
+        if (Number.isInteger(n) && n >= 0 && n <= 168) value = String(n);
         break;
       case 'reminder_days': {
         if (raw === '0' || raw === '-') value = '';

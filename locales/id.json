@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Periksa database",
   "system_screen": "🖥 <b>Status sistem</b>\n\n<b>Bot</b>\n📦 Versi: <code>{version}</code>\n🟢 Berjalan selama: <b>{uptime}</b> (sejak {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Pembaruan diproses: {updates} · rata-rata {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Uptime server: {server_uptime}\n🧠 Memori bot: {rss} (heap {heap})\n🧠 Memori server: {sys_mem}\n🔥 CPU × beban (1/5/15 mnt): {cpu}\n💾 Disk kosong: {disk}\n\n<b>Database</b>\n🗄 Ukuran: {db}\n📊 {rows}\n🛟 Cadangan: {backups}\n\n<b>Koneksi</b>\n✈️ Telegram API: {tg}\n📥 Pembaruan tertunda: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tugas latar belakang</b> (eksekusi terakhir)\n<code>{jobs}</code>\n\n<b>Antrean</b>\n📣 Iklan dalam antrean: {ads_queue} · menunggu peninjauan: {ads_review}\n💎 Tagihan kripto belum dibayar: {crypto_pending}\n📥 Permintaan bergabung tertunda: {join_pending}\n\n<b>Kesalahan sejak mulai</b>: {errors}\n⚠️ Terakhir: {last_error}",
   "sys_db_ok": "🧪 Pemeriksaan database: ✅ tidak ada masalah ({ms} ms)",
-  "sys_db_bad": "🧪 Pemeriksaan database: ❌ <code>{result}</code> ({ms} ms). Pulihkan cadangan terbaru (lihat DEPLOY.md)."
+  "sys_db_bad": "🧪 Pemeriksaan database: ❌ <code>{result}</code> ({ms} ms). Pulihkan cadangan terbaru (lihat DEPLOY.md).",
+  "sub_grace": "⌛️ Langganan Anda untuk <b>{title}</b> telah berakhir.\n\nPerpanjang sebelum <b>{deadline}</b> (dalam {hours} jam) agar tetap berada di kanal. Jika tidak, Anda akan dikeluarkan dari kanal.",
+  "settings_grace_line": "⏳ Waktu perpanjangan setelah berakhir: <b>{hours} jam</b> (lalu dikeluarkan)",
+  "btn_set_grace": "⏳ Waktu perpanjangan",
+  "set_grace_hours_prompt": "⏳ Berapa jam setelah langganan berakhir pelanggan masih dapat memperpanjang sebelum dikeluarkan dari kanal? Kirim angka dari 0 hingga 168. <code>0</code> = keluarkan segera.\nSaat ini: {current}"
 }

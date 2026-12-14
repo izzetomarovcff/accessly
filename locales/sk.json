@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Kontrola databázy",
   "system_screen": "🖥 <b>Stav systému</b>\n\n<b>Bot</b>\n📦 Verzia: <code>{version}</code>\n🟢 Beží: <b>{uptime}</b> (od {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Spracované aktualizácie: {updates} · priemerne {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Doba behu servera: {server_uptime}\n🧠 Pamäť bota: {rss} (heap {heap})\n🧠 Pamäť servera: {sys_mem}\n🔥 CPU × záťaž (1/5/15 min): {cpu}\n💾 Voľné miesto na disku: {disk}\n\n<b>Databáza</b>\n🗄 Veľkosť: {db}\n📊 {rows}\n🛟 Zálohy: {backups}\n\n<b>Pripojenia</b>\n✈️ Telegram API: {tg}\n📥 Čakajúce aktualizácie: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Úlohy na pozadí</b> (posledný beh)\n<code>{jobs}</code>\n\n<b>Fronty</b>\n📣 Reklamy vo fronte: {ads_queue} · čakajú na kontrolu: {ads_review}\n💎 Nezaplatené kryptofaktúry: {crypto_pending}\n📥 Čakajúce žiadosti o pripojenie: {join_pending}\n\n<b>Chyby od spustenia</b>: {errors}\n⚠️ Posledná: {last_error}",
   "sys_db_ok": "🧪 Kontrola databázy: ✅ žiadne problémy ({ms} ms)",
-  "sys_db_bad": "🧪 Kontrola databázy: ❌ <code>{result}</code> ({ms} ms). Obnovte najnovšiu zálohu (pozri DEPLOY.md)."
+  "sys_db_bad": "🧪 Kontrola databázy: ❌ <code>{result}</code> ({ms} ms). Obnovte najnovšiu zálohu (pozri DEPLOY.md).",
+  "sub_grace": "⌛️ Vaše predplatné <b>{title}</b> skončilo.\n\nObnovte ho do <b>{deadline}</b> (počas {hours} hod.), aby ste zostali v kanáli. Inak budete z kanála odstránení.",
+  "settings_grace_line": "⏳ Čas na obnovenie po vypršaní: <b>{hours} hod.</b> (potom odstránenie)",
+  "btn_set_grace": "⏳ Čas na obnovenie",
+  "set_grace_hours_prompt": "⏳ Koľko hodín po skončení predplatného môže odberateľ ešte predplatné obnoviť, kým bude z kanála odstránený? Pošlite číslo od 0 do 168. <code>0</code> = odstrániť hneď.\nAktuálne: {current}"
 }

@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Provjera baze",
   "system_screen": "🖥 <b>Stanje sustava</b>\n\n<b>Bot</b>\n📦 Verzija: <code>{version}</code>\n🟢 Radi: <b>{uptime}</b> (od {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Obrađena ažuriranja: {updates} · prosječno {avg}\n\n<b>Poslužitelj</b>\n💻 {platform}\n⏱ Vrijeme rada poslužitelja: {server_uptime}\n🧠 Memorija bota: {rss} (heap {heap})\n🧠 Memorija poslužitelja: {sys_mem}\n🔥 CPU × opterećenje (1/5/15 min): {cpu}\n💾 Slobodno na disku: {disk}\n\n<b>Baza podataka</b>\n🗄 Veličina: {db}\n📊 {rows}\n🛟 Sigurnosne kopije: {backups}\n\n<b>Veze</b>\n✈️ Telegram API: {tg}\n📥 Ažuriranja na čekanju: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Pozadinski zadaci</b> (zadnje pokretanje)\n<code>{jobs}</code>\n\n<b>Redovi čekanja</b>\n📣 Oglasi u redu: {ads_queue} · čekaju pregled: {ads_review}\n💎 Neplaćeni kripto računi: {crypto_pending}\n📥 Zahtjevi za pridruživanje na čekanju: {join_pending}\n\n<b>Pogreške od pokretanja</b>: {errors}\n⚠️ Zadnja: {last_error}",
   "sys_db_ok": "🧪 Provjera baze podataka: ✅ nema problema ({ms} ms)",
-  "sys_db_bad": "🧪 Provjera baze podataka: ❌ <code>{result}</code> ({ms} ms). Vratite najnoviju sigurnosnu kopiju (pogledajte DEPLOY.md)."
+  "sys_db_bad": "🧪 Provjera baze podataka: ❌ <code>{result}</code> ({ms} ms). Vratite najnoviju sigurnosnu kopiju (pogledajte DEPLOY.md).",
+  "sub_grace": "⌛️ Vaša pretplata na <b>{title}</b> je istekla.\n\nObnovite je do <b>{deadline}</b> (u roku od {hours} h) kako biste ostali u kanalu. U suprotnom ćete biti uklonjeni iz kanala.",
+  "settings_grace_line": "⏳ Rok za obnovu nakon isteka: <b>{hours} h</b> (zatim uklanjanje)",
+  "btn_set_grace": "⏳ Rok za obnovu",
+  "set_grace_hours_prompt": "⏳ Koliko sati nakon isteka pretplate pretplatnik još može obnoviti pretplatu prije nego što bude uklonjen iz kanala? Pošaljite broj od 0 do 168. <code>0</code> = ukloni odmah.\nTrenutačno: {current}"
 }

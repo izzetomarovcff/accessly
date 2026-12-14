@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Tarkista tietokanta",
   "system_screen": "🖥 <b>Järjestelmän tila</b>\n\n<b>Botti</b>\n📦 Versio: <code>{version}</code>\n🟢 Käynnissä: <b>{uptime}</b> (käynnistetty: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Käsitellyt päivitykset: {updates} · keskim. {avg}\n\n<b>Palvelin</b>\n💻 {platform}\n⏱ Palvelimen käyntiaika: {server_uptime}\n🧠 Botin muisti: {rss} (heap {heap})\n🧠 Palvelimen muisti: {sys_mem}\n🔥 CPU × kuorma (1/5/15 min): {cpu}\n💾 Vapaa levytila: {disk}\n\n<b>Tietokanta</b>\n🗄 Koko: {db}\n📊 {rows}\n🛟 Varmuuskopiot: {backups}\n\n<b>Yhteydet</b>\n✈️ Telegram API: {tg}\n📥 Odottavat päivitykset: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Taustatehtävät</b> (viimeisin ajo)\n<code>{jobs}</code>\n\n<b>Jonot</b>\n📣 Mainoksia jonossa: {ads_queue} · odottaa tarkistusta: {ads_review}\n💎 Maksamattomat kryptolaskut: {crypto_pending}\n📥 Odottavat liittymispyynnöt: {join_pending}\n\n<b>Virheet käynnistyksen jälkeen</b>: {errors}\n⚠️ Viimeisin: {last_error}",
   "sys_db_ok": "🧪 Tietokannan tarkistus: ✅ ei ongelmia ({ms} ms)",
-  "sys_db_bad": "🧪 Tietokannan tarkistus: ❌ <code>{result}</code> ({ms} ms). Palauta uusin varmuuskopio (katso DEPLOY.md)."
+  "sys_db_bad": "🧪 Tietokannan tarkistus: ❌ <code>{result}</code> ({ms} ms). Palauta uusin varmuuskopio (katso DEPLOY.md).",
+  "sub_grace": "⌛️ Tilauksesi <b>{title}</b> on päättynyt.\n\nUusi se viimeistään <b>{deadline}</b> ({hours} t kuluessa), jotta pysyt kanavalla. Muuten sinut poistetaan kanavalta.",
+  "settings_grace_line": "⏳ Uusimisaika päättymisen jälkeen: <b>{hours} t</b> (sitten poisto)",
+  "btn_set_grace": "⏳ Uusimisaika",
+  "set_grace_hours_prompt": "⏳ Kuinka monta tuntia tilauksen päättymisen jälkeen tilaaja voi vielä uusia sen ennen kuin hänet poistetaan kanavalta? Lähetä luku väliltä 0–168. <code>0</code> = poista heti.\nNykyinen: {current}"
 }

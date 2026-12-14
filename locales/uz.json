@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Bazani tekshirish",
   "system_screen": "🖥 <b>Tizim holati</b>\n\n<b>Bot</b>\n📦 Versiya: <code>{version}</code>\n🟢 Ishlash vaqti: <b>{uptime}</b> (ishga tushgan: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Qayta ishlangan yangilanishlar: {updates} · o'rtacha {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server ishlash vaqti: {server_uptime}\n🧠 Bot xotirasi: {rss} (heap {heap})\n🧠 Server xotirasi: {sys_mem}\n🔥 CPU × yuklama (1/5/15 daq): {cpu}\n💾 Bo'sh disk: {disk}\n\n<b>Ma'lumotlar bazasi</b>\n🗄 Hajmi: {db}\n📊 {rows}\n🛟 Zaxira nusxalar: {backups}\n\n<b>Ulanishlar</b>\n✈️ Telegram API: {tg}\n📥 Kutilayotgan yangilanishlar: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Fon vazifalari</b> (oxirgi ishga tushish)\n<code>{jobs}</code>\n\n<b>Navbatlar</b>\n📣 Navbatdagi reklamalar: {ads_queue} · tekshiruv kutmoqda: {ads_review}\n💎 To'lanmagan kripto hisoblar: {crypto_pending}\n📥 Kutilayotgan qo'shilish so'rovlari: {join_pending}\n\n<b>Ishga tushgandan beri xatolar</b>: {errors}\n⚠️ Oxirgisi: {last_error}",
   "sys_db_ok": "🧪 Bazani tekshirish: ✅ muammo yo'q ({ms} ms)",
-  "sys_db_bad": "🧪 Bazani tekshirish: ❌ <code>{result}</code> ({ms} ms). Eng so'nggi zaxira nusxani tiklang (DEPLOY.md ga qarang)."
+  "sys_db_bad": "🧪 Bazani tekshirish: ❌ <code>{result}</code> ({ms} ms). Eng so'nggi zaxira nusxani tiklang (DEPLOY.md ga qarang).",
+  "sub_grace": "⌛️ <b>{title}</b> obunangiz tugadi.\n\nKanalda qolish uchun uni <b>{deadline}</b> gacha ({hours} soat ichida) yangilang. Aks holda siz kanaldan chiqarilasiz.",
+  "settings_grace_line": "⏳ Tugagandan keyin yangilash muddati: <b>{hours} soat</b> (keyin chiqariladi)",
+  "btn_set_grace": "⏳ Yangilash muddati",
+  "set_grace_hours_prompt": "⏳ Obuna tugagandan so‘ng obunachi kanaldan chiqarilishidan oldin necha soat ichida uni yangilashi mumkin? 0 dan 168 gacha son yuboring. <code>0</code> = darhol chiqarish.\nJoriy: {current}"
 }

@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Database controleren",
   "system_screen": "🖥 <b>Systeemstatus</b>\n\n<b>Bot</b>\n📦 Versie: <code>{version}</code>\n🟢 Actief: <b>{uptime}</b> (sinds {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Verwerkte updates: {updates} · gem. {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server-uptime: {server_uptime}\n🧠 Botgeheugen: {rss} (heap {heap})\n🧠 Servergeheugen: {sys_mem}\n🔥 CPU × belasting (1/5/15 min): {cpu}\n💾 Vrije schijfruimte: {disk}\n\n<b>Database</b>\n🗄 Grootte: {db}\n📊 {rows}\n🛟 Back-ups: {backups}\n\n<b>Verbindingen</b>\n✈️ Telegram API: {tg}\n📥 Wachtende updates: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Achtergrondtaken</b> (laatste uitvoering)\n<code>{jobs}</code>\n\n<b>Wachtrijen</b>\n📣 Advertenties in wachtrij: {ads_queue} · wachten op beoordeling: {ads_review}\n💎 Onbetaalde crypto-facturen: {crypto_pending}\n📥 Openstaande deelnameverzoeken: {join_pending}\n\n<b>Fouten sinds start</b>: {errors}\n⚠️ Laatste: {last_error}",
   "sys_db_ok": "🧪 Databasecontrole: ✅ geen problemen ({ms} ms)",
-  "sys_db_bad": "🧪 Databasecontrole: ❌ <code>{result}</code> ({ms} ms). Zet de nieuwste back-up terug (zie DEPLOY.md)."
+  "sys_db_bad": "🧪 Databasecontrole: ❌ <code>{result}</code> ({ms} ms). Zet de nieuwste back-up terug (zie DEPLOY.md).",
+  "sub_grace": "⌛️ Je abonnement op <b>{title}</b> is verlopen.\n\nVerleng het vóór <b>{deadline}</b> (binnen {hours} u) om in het kanaal te blijven. Anders word je uit het kanaal verwijderd.",
+  "settings_grace_line": "⏳ Tijd om te verlengen na afloop: <b>{hours} u</b> (daarna verwijderd)",
+  "btn_set_grace": "⏳ Verlengtermijn",
+  "set_grace_hours_prompt": "⏳ Hoeveel uur na het einde van een abonnement kan de abonnee nog verlengen voordat hij uit het kanaal wordt verwijderd? Stuur een getal van 0 tot 168. <code>0</code> = direct verwijderen.\nHuidig: {current}"
 }

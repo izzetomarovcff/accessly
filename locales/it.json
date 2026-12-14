@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Controlla database",
   "system_screen": "🖥 <b>Stato del sistema</b>\n\n<b>Bot</b>\n📦 Versione: <code>{version}</code>\n🟢 Attivo da: <b>{uptime}</b> (avvio: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Aggiornamenti gestiti: {updates} · media {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Uptime del server: {server_uptime}\n🧠 Memoria del bot: {rss} (heap {heap})\n🧠 Memoria del server: {sys_mem}\n🔥 CPU × carico (1/5/15 min): {cpu}\n💾 Spazio libero su disco: {disk}\n\n<b>Database</b>\n🗄 Dimensione: {db}\n📊 {rows}\n🛟 Backup: {backups}\n\n<b>Connessioni</b>\n✈️ Telegram API: {tg}\n📥 Aggiornamenti in attesa: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Attività in background</b> (ultima esecuzione)\n<code>{jobs}</code>\n\n<b>Code</b>\n📣 Annunci in coda: {ads_queue} · in attesa di revisione: {ads_review}\n💎 Fatture crypto non pagate: {crypto_pending}\n📥 Richieste di adesione in sospeso: {join_pending}\n\n<b>Errori dall'avvio</b>: {errors}\n⚠️ Ultimo: {last_error}",
   "sys_db_ok": "🧪 Controllo del database: ✅ nessun problema ({ms} ms)",
-  "sys_db_bad": "🧪 Controllo del database: ❌ <code>{result}</code> ({ms} ms). Ripristina il backup più recente (vedi DEPLOY.md)."
+  "sys_db_bad": "🧪 Controllo del database: ❌ <code>{result}</code> ({ms} ms). Ripristina il backup più recente (vedi DEPLOY.md).",
+  "sub_grace": "⌛️ Il tuo abbonamento a <b>{title}</b> è scaduto.\n\nRinnovalo entro <b>{deadline}</b> (hai ancora {hours} h) per restare nel canale. Altrimenti verrai rimosso dal canale.",
+  "settings_grace_line": "⏳ Tempo per rinnovare dopo la scadenza: <b>{hours} h</b> (poi rimozione)",
+  "btn_set_grace": "⏳ Tempo di rinnovo",
+  "set_grace_hours_prompt": "⏳ Quante ore dopo la fine di un abbonamento l'abbonato può ancora rinnovare prima di essere rimosso dal canale? Invia un numero da 0 a 168. <code>0</code> = rimuovi subito.\nAttuale: {current}"
 }

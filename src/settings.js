@@ -9,7 +9,8 @@ const DEFAULTS = {
   stars_rate: '0.013', // USD value of one Telegram Star
   min_withdraw: '10', // USD
   hold_days: '0', // days before an earning becomes withdrawable
-  reminder_days: '3,1', // remind subscribers N days before expiry
+  reminder_days: '1', // remind subscribers N days before expiry
+  grace_hours: '24', // after expiry the subscriber stays this long and can renew; then removed (0 = remove at once)
   crypto_token: '',
   crypto_testnet: '0',
   crypto_assets: 'USDT,TON,BTC,ETH,LTC,BNB,TRX,USDC',

@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Check database",
   "system_screen": "🖥 <b>System status</b>\n\n<b>Bot</b>\n📦 Version: <code>{version}</code>\n🟢 Running for: <b>{uptime}</b> (since {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Updates handled: {updates} · avg {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Server uptime: {server_uptime}\n🧠 Bot memory: {rss} (heap {heap})\n🧠 Server memory: {sys_mem}\n🔥 CPU × load (1/5/15 min): {cpu}\n💾 Free disk: {disk}\n\n<b>Database</b>\n🗄 Size: {db}\n📊 {rows}\n🛟 Backups: {backups}\n\n<b>Connections</b>\n✈️ Telegram API: {tg}\n📥 Updates waiting: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Background jobs</b> (last run)\n<code>{jobs}</code>\n\n<b>Queues</b>\n📣 Ads queued: {ads_queue} · waiting for review: {ads_review}\n💎 Unpaid crypto invoices: {crypto_pending}\n📥 Pending join requests: {join_pending}\n\n<b>Errors since start</b>: {errors}\n⚠️ Last: {last_error}",
   "sys_db_ok": "🧪 Database check: ✅ no problems ({ms} ms)",
-  "sys_db_bad": "🧪 Database check: ❌ <code>{result}</code> ({ms} ms). Restore the latest backup (see DEPLOY.md)."
+  "sys_db_bad": "🧪 Database check: ❌ <code>{result}</code> ({ms} ms). Restore the latest backup (see DEPLOY.md).",
+  "sub_grace": "⌛️ Your subscription to <b>{title}</b> has ended.\n\nRenew it by <b>{deadline}</b> (within {hours} h) to stay in the channel. Otherwise you will be removed from the channel.",
+  "settings_grace_line": "⏳ Time to renew after expiry: <b>{hours} h</b> (then removed)",
+  "btn_set_grace": "⏳ Renewal time",
+  "set_grace_hours_prompt": "⏳ How many hours after a subscription ends can the subscriber still renew before being removed from the channel? Send a number from 0 to 168. <code>0</code> = remove right away.\nCurrent: {current}"
 }

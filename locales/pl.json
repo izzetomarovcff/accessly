@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Sprawdź bazę",
   "system_screen": "🖥 <b>Stan systemu</b>\n\n<b>Bot</b>\n📦 Wersja: <code>{version}</code>\n🟢 Działa: <b>{uptime}</b> (od {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Obsłużone aktualizacje: {updates} · średnio {avg}\n\n<b>Serwer</b>\n💻 {platform}\n⏱ Czas pracy serwera: {server_uptime}\n🧠 Pamięć bota: {rss} (heap {heap})\n🧠 Pamięć serwera: {sys_mem}\n🔥 CPU × obciążenie (1/5/15 min): {cpu}\n💾 Wolne miejsce na dysku: {disk}\n\n<b>Baza danych</b>\n🗄 Rozmiar: {db}\n📊 {rows}\n🛟 Kopie zapasowe: {backups}\n\n<b>Połączenia</b>\n✈️ Telegram API: {tg}\n📥 Oczekujące aktualizacje: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Zadania w tle</b> (ostatnie uruchomienie)\n<code>{jobs}</code>\n\n<b>Kolejki</b>\n📣 Reklamy w kolejce: {ads_queue} · czekają na moderację: {ads_review}\n💎 Nieopłacone faktury krypto: {crypto_pending}\n📥 Oczekujące prośby o dołączenie: {join_pending}\n\n<b>Błędy od startu</b>: {errors}\n⚠️ Ostatni: {last_error}",
   "sys_db_ok": "🧪 Sprawdzenie bazy danych: ✅ brak problemów ({ms} ms)",
-  "sys_db_bad": "🧪 Sprawdzenie bazy danych: ❌ <code>{result}</code> ({ms} ms). Przywróć najnowszą kopię zapasową (zob. DEPLOY.md)."
+  "sys_db_bad": "🧪 Sprawdzenie bazy danych: ❌ <code>{result}</code> ({ms} ms). Przywróć najnowszą kopię zapasową (zob. DEPLOY.md).",
+  "sub_grace": "⌛️ Twoja subskrypcja <b>{title}</b> wygasła.\n\nOdnów ją do <b>{deadline}</b> (w ciągu {hours} godz.), aby pozostać na kanale. W przeciwnym razie zostaniesz usunięty z kanału.",
+  "settings_grace_line": "⏳ Czas na odnowienie po wygaśnięciu: <b>{hours} godz.</b> (potem usunięcie)",
+  "btn_set_grace": "⏳ Czas na odnowienie",
+  "set_grace_hours_prompt": "⏳ Ile godzin po wygaśnięciu subskrypcji subskrybent może ją jeszcze odnowić, zanim zostanie usunięty z kanału? Wyślij liczbę od 0 do 168. <code>0</code> = usuń od razu.\nObecnie: {current}"
 }

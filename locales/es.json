@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Revisar base de datos",
   "system_screen": "🖥 <b>Estado del sistema</b>\n\n<b>Bot</b>\n📦 Versión: <code>{version}</code>\n🟢 En marcha: <b>{uptime}</b> (desde {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Actualizaciones procesadas: {updates} · media {avg}\n\n<b>Servidor</b>\n💻 {platform}\n⏱ Tiempo activo del servidor: {server_uptime}\n🧠 Memoria del bot: {rss} (heap {heap})\n🧠 Memoria del servidor: {sys_mem}\n🔥 CPU × carga (1/5/15 min): {cpu}\n💾 Disco libre: {disk}\n\n<b>Base de datos</b>\n🗄 Tamaño: {db}\n📊 {rows}\n🛟 Copias de seguridad: {backups}\n\n<b>Conexiones</b>\n✈️ Telegram API: {tg}\n📥 Actualizaciones en espera: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tareas en segundo plano</b> (última ejecución)\n<code>{jobs}</code>\n\n<b>Colas</b>\n📣 Anuncios en cola: {ads_queue} · pendientes de revisión: {ads_review}\n💎 Facturas cripto sin pagar: {crypto_pending}\n📥 Solicitudes de unión pendientes: {join_pending}\n\n<b>Errores desde el inicio</b>: {errors}\n⚠️ Último: {last_error}",
   "sys_db_ok": "🧪 Revisión de la base de datos: ✅ sin problemas ({ms} ms)",
-  "sys_db_bad": "🧪 Revisión de la base de datos: ❌ <code>{result}</code> ({ms} ms). Restaura la copia de seguridad más reciente (consulta DEPLOY.md)."
+  "sys_db_bad": "🧪 Revisión de la base de datos: ❌ <code>{result}</code> ({ms} ms). Restaura la copia de seguridad más reciente (consulta DEPLOY.md).",
+  "sub_grace": "⌛️ Tu suscripción a <b>{title}</b> ha terminado.\n\nRenuévala antes del <b>{deadline}</b> (en {hours} h) para seguir en el canal. De lo contrario, serás eliminado del canal.",
+  "settings_grace_line": "⏳ Plazo para renovar tras el vencimiento: <b>{hours} h</b> (luego expulsión)",
+  "btn_set_grace": "⏳ Plazo de renovación",
+  "set_grace_hours_prompt": "⏳ ¿Cuántas horas después de que termine una suscripción puede el suscriptor renovarla antes de ser eliminado del canal? Envía un número del 0 al 168. <code>0</code> = eliminar de inmediato.\nActual: {current}"
 }

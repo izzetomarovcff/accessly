@@ -10,7 +10,11 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
   - 💎 **Crypto Bot** (Crypto Pay: USDT, TON, BTC və s.) ilə ödəniş
 - Kanal qoşulan kimi adminə kanalın **«qoşulma sorğusu» tipli linki** və "Paylaş" düyməsi göndərilir.
 - Ödənişdən və ya dəvət sayı tamamlandıqdan sonra istək **avtomatik təsdiqlənir**. İstək yoxdursa, istifadəçiyə **yalnız onun üçün birdəfəlik link** verilir (24 saat etibarlı). Link başqası tərəfindən istifadə olunsa, həmin şəxs kanaldan çıxarılır və əsl istifadəçiyə yeni link göndərilir.
-- **Müddətli abunəlik:** bitməsinə bir neçə gün qalmış xatırlatma göndərilir. Müddət bitəndə istifadəçi kanaldan çıxarılır və ona "Yenilə" düyməsi göndərilir.
+- **Müddətli abunəlik:**
+  - Bitməsinə 1 gün qalmış "Yenilə" düyməsi ilə xatırlatma göndərilir. Neçə gün qalmış xatırladılacağı owner ayarlarında dəyişdirilir.
+  - Müddət bitəndə istifadəçi dərhal çıxarılmır. Ona "X tarixinə qədər yeniləyin, yoxsa kanaldan çıxarılacaqsınız" mesajı gedir. Bu möhlət default 24 saatdır və owner onu dəyişə bilər; 0 dəyəri dərhal çıxarmaq deməkdir.
+  - Möhlət müddətində yeniləyən kanalda qalır. Yeni müddət köhnə bitmə tarixindən sayılır, yəni möhlət pulsuz verilmir.
+  - Yeniləməyən istifadəçi möhlət bitəndə kanaldan çıxarılır və ona yenidən "Yenilə" düyməsi göndərilir.
 - **Çox adminli sistem:**
   - Owner (super admin) bot almış adamları admin edir.
   - Adminlər öz kanallarını qoşur və planlarını, qiymətlərini, mətnlərini özləri idarə edir.

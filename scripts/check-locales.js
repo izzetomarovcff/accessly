@@ -44,7 +44,7 @@ Object.values(COMMANDS).flat().forEach((c) => used.add(`cmd_${c}`));
 ['commission', 'stars_rate', 'min_withdraw', 'hold_days', 'reminder_days', 'owner_contact', 'crypto_token', 'crypto_assets'].forEach((k) =>
   used.add(`set_${k}_prompt`),
 );
-const ignore = new Set(['r', 'review', 'ad_owner_gap_hours', 'channel', 'ref_required', 'commission', 'default', 'stars', 'crypto', 'usd', 'days', 'mine', 'all', 'paid', 'rejected', 'pending', 'expired', 'active', 'manual', 'referral']);
+const ignore = new Set(['r', 'grace_hours', 'review', 'ad_owner_gap_hours', 'channel', 'ref_required', 'commission', 'default', 'stars', 'crypto', 'usd', 'days', 'mine', 'all', 'paid', 'rejected', 'pending', 'expired', 'active', 'manual', 'referral']);
 for (const k of used) if (!(k in en) && !ignore.has(k)) report(`en.json: missing key used in code: ${k}`);
 
 // 2) translations

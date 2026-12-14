@@ -12,17 +12,31 @@ const activeSub = (userId, channelId) =>
     now(),
   );
 
+/** Ended subscription still in its grace period (the user is still in the channel and may renew). */
+const graceSub = (userId, channelId) =>
+  get(`SELECT * FROM subscriptions WHERE user_id = ? AND channel_id = ? AND status = 'grace' ORDER BY id DESC LIMIT 1`, userId, channelId);
+
 /**
  * Starts or extends a subscription. days = 0 means lifetime.
- * Extending an active one adds the days to its current expiry.
+ * Extending an active one adds the days to its current expiry. Renewing during the grace period
+ * continues from the old expiry, so the grace time isn't free.
  */
 function activate({ userId, channelId, days, source, planId = null }) {
   const ts = now();
-  const cur = activeSub(userId, channelId);
+  const cur = activeSub(userId, channelId) || graceSub(userId, channelId);
   if (cur) {
     if (cur.expires_at === null) return cur;
-    const expires = days > 0 ? Math.max(cur.expires_at, ts) + days * DAY : null;
-    run('UPDATE subscriptions SET expires_at = ?, reminded = 0, source = ?, plan_id = ?, updated_at = ? WHERE id = ?', expires, source, planId, ts, cur.id);
+    const base = cur.status === 'grace' ? cur.expires_at : Math.max(cur.expires_at, ts);
+    let expires = days > 0 ? base + days * DAY : null;
+    if (expires !== null && expires <= ts) expires = ts + days * DAY;
+    run(
+      `UPDATE subscriptions SET status = 'active', expires_at = ?, reminded = 0, source = ?, plan_id = ?, updated_at = ? WHERE id = ?`,
+      expires,
+      source,
+      planId,
+      ts,
+      cur.id,
+    );
     return get('SELECT * FROM subscriptions WHERE id = ?', cur.id);
   }
   const expires = days > 0 ? ts + days * DAY : null;
@@ -57,4 +71,4 @@ function durText(lang, days) {
   return t(lang, 'dur_days', { n: days });
 }
 
-module.exports = { activeSub, activate, userSubs, getSub, durText };
+module.exports = { activeSub, graceSub, activate, userSubs, getSub, durText };

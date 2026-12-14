@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Revisar base de dades",
   "system_screen": "🖥 <b>Estat del sistema</b>\n\n<b>Bot</b>\n📦 Versió: <code>{version}</code>\n🟢 En marxa: <b>{uptime}</b> (des de {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Actualitzacions processades: {updates} · mitjana {avg}\n\n<b>Servidor</b>\n💻 {platform}\n⏱ Temps actiu del servidor: {server_uptime}\n🧠 Memòria del bot: {rss} (heap {heap})\n🧠 Memòria del servidor: {sys_mem}\n🔥 CPU × càrrega (1/5/15 min): {cpu}\n💾 Disc lliure: {disk}\n\n<b>Base de dades</b>\n🗄 Mida: {db}\n📊 {rows}\n🛟 Còpies de seguretat: {backups}\n\n<b>Connexions</b>\n✈️ Telegram API: {tg}\n📥 Actualitzacions en espera: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tasques en segon pla</b> (darrera execució)\n<code>{jobs}</code>\n\n<b>Cues</b>\n📣 Anuncis a la cua: {ads_queue} · pendents de revisió: {ads_review}\n💎 Factures cripto sense pagar: {crypto_pending}\n📥 Sol·licituds d'unió pendents: {join_pending}\n\n<b>Errors des de l'inici</b>: {errors}\n⚠️ Darrer: {last_error}",
   "sys_db_ok": "🧪 Revisió de la base de dades: ✅ cap problema ({ms} ms)",
-  "sys_db_bad": "🧪 Revisió de la base de dades: ❌ <code>{result}</code> ({ms} ms). Restaura la còpia de seguretat més recent (consulta DEPLOY.md)."
+  "sys_db_bad": "🧪 Revisió de la base de dades: ❌ <code>{result}</code> ({ms} ms). Restaura la còpia de seguretat més recent (consulta DEPLOY.md).",
+  "sub_grace": "⌛️ La teva subscripció a <b>{title}</b> ha finalitzat.\n\nRenova-la abans del <b>{deadline}</b> (en {hours} h) per continuar al canal. Si no, se't traurà del canal.",
+  "settings_grace_line": "⏳ Termini per renovar després del venciment: <b>{hours} h</b> (després, expulsió)",
+  "btn_set_grace": "⏳ Termini de renovació",
+  "set_grace_hours_prompt": "⏳ Quantes hores després que acabi una subscripció pot el subscriptor renovar-la abans de ser tret del canal? Envia un número del 0 al 168. <code>0</code> = treure immediatament.\nActual: {current}"
 }

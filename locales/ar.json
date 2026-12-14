@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 فحص قاعدة البيانات",
   "system_screen": "🖥 <b>حالة النظام</b>\n\n<b>البوت</b>\n📦 الإصدار: <code>{version}</code>\n🟢 مدة التشغيل: <b>{uptime}</b> (منذ {started})\n⚙️ Node.js {node} · PID {pid}\n📨 التحديثات المعالجة: {updates} · المتوسط {avg}\n\n<b>الخادم</b>\n💻 {platform}\n⏱ مدة تشغيل الخادم: {server_uptime}\n🧠 ذاكرة البوت: {rss} (heap {heap})\n🧠 ذاكرة الخادم: {sys_mem}\n🔥 CPU × الحمل (1/5/15 دقيقة): {cpu}\n💾 المساحة الحرة على القرص: {disk}\n\n<b>قاعدة البيانات</b>\n🗄 الحجم: {db}\n📊 {rows}\n🛟 النسخ الاحتياطية: {backups}\n\n<b>الاتصالات</b>\n✈️ Telegram API: {tg}\n📥 تحديثات قيد الانتظار: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>المهام الخلفية</b> (آخر تشغيل)\n<code>{jobs}</code>\n\n<b>قوائم الانتظار</b>\n📣 إعلانات في قائمة الانتظار: {ads_queue} · بانتظار المراجعة: {ads_review}\n💎 فواتير عملات مشفرة غير مدفوعة: {crypto_pending}\n📥 طلبات انضمام معلقة: {join_pending}\n\n<b>الأخطاء منذ البدء</b>: {errors}\n⚠️ آخر خطأ: {last_error}",
   "sys_db_ok": "🧪 فحص قاعدة البيانات: ✅ لا توجد مشاكل ({ms} ms)",
-  "sys_db_bad": "🧪 فحص قاعدة البيانات: ❌ <code>{result}</code> ({ms} ms). استعد أحدث نسخة احتياطية (راجع DEPLOY.md)."
+  "sys_db_bad": "🧪 فحص قاعدة البيانات: ❌ <code>{result}</code> ({ms} ms). استعد أحدث نسخة احتياطية (راجع DEPLOY.md).",
+  "sub_grace": "⌛️ انتهى اشتراكك في <b>{title}</b>.\n\nجدّده قبل <b>{deadline}</b> (خلال {hours} س) للبقاء في القناة. وإلا فستتم إزالتك من القناة.",
+  "settings_grace_line": "⏳ مهلة التجديد بعد الانتهاء: <b>{hours} س</b> (ثم الإزالة)",
+  "btn_set_grace": "⏳ مهلة التجديد",
+  "set_grace_hours_prompt": "⏳ كم ساعة بعد انتهاء الاشتراك يمكن للمشترك تجديده قبل إزالته من القناة؟ أرسل رقمًا من 0 إلى 168. <code>0</code> = الإزالة فورًا.\nالحالي: {current}"
 }

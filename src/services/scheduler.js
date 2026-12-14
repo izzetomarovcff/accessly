@@ -14,14 +14,40 @@ const runtime = require('../runtime');
 const system = require('./system');
 const { mention } = require('../utils');
 
+/**
+ * Subscription end, in two steps:
+ * 1. expiry: the subscriber is told to renew by a deadline and stays in the channel (grace period);
+ * 2. deadline passed without renewal: removed from the channel.
+ * With grace_hours = 0 both happen at once.
+ */
 async function expireSubs(telegram) {
+  const grace = settings.num('grace_hours') * 3600;
+  const ts = now();
   const due = all(
     `SELECT s.*, c.title, c.chat_id, c.removed FROM subscriptions s JOIN channels c ON c.id = s.channel_id
-     WHERE s.status = 'active' AND s.expires_at IS NOT NULL AND s.expires_at <= ? LIMIT 200`,
-    now(),
+     WHERE (s.status = 'active' AND s.expires_at IS NOT NULL AND s.expires_at <= ?)
+        OR (s.status = 'grace' AND s.expires_at + ? <= ?) LIMIT 200`,
+    ts,
+    grace,
+    ts,
   );
   for (const s of due) {
-    run(`UPDATE subscriptions SET status = 'expired', updated_at = ? WHERE id = ?`, now(), s.id);
+    if (s.status === 'active' && grace > 0 && s.expires_at + grace > ts && !s.removed) {
+      // Only if nothing changed meanwhile (e.g. renewed a moment ago).
+      const r = run(`UPDATE subscriptions SET status = 'grace', updated_at = ? WHERE id = ? AND status = 'active' AND expires_at = ?`, ts, s.id, s.expires_at);
+      if (!r.changes) continue;
+      const lang = users.langOf(s.user_id);
+      const left = s.expires_at + grace - ts;
+      await safeSend(
+        telegram,
+        s.user_id,
+        t(lang, 'sub_grace', { title: esc(s.title), deadline: fmtDate(s.expires_at + grace), hours: Math.max(1, Math.round(left / 3600)) }),
+        kb([[btn(t(lang, 'btn_renew'), `j:r:${s.channel_id}`)]]),
+      );
+      continue;
+    }
+    const r = run(`UPDATE subscriptions SET status = 'expired', updated_at = ? WHERE id = ? AND status = ? AND expires_at = ?`, ts, s.id, s.status, s.expires_at);
+    if (!r.changes) continue;
     if (s.removed) continue;
     const ch = channels.getChannel(s.channel_id);
     const removed = await access.kick(telegram, ch, s.user_id);

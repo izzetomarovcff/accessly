@@ -375,7 +375,25 @@ const mark = () => calls.length;
   db.run('UPDATE subscriptions SET expires_at = ? WHERE id = ?', Math.floor(Date.now() / 1000) + 3600, sub.id);
   await scheduler.remind(bot.telegram);
   assert(buttons(last('sendMessage', BUYER)).includes(`j:r:${ch.id}`));
-  db.run('UPDATE subscriptions SET expires_at = ? WHERE id = ?', Math.floor(Date.now() / 1000) - 1, sub.id);
+  assert.strictEqual(settings.getSetting('reminder_days'), '1', 'reminder one day before by default');
+  const oldExp = Math.floor(Date.now() / 1000) - 1;
+  db.run('UPDATE subscriptions SET expires_at = ? WHERE id = ?', oldExp, sub.id);
+  m0 = mark();
+  await scheduler.expireSubs(bot.telegram);
+  assert.strictEqual(db.get('SELECT status FROM subscriptions WHERE id = ?', sub.id).status, 'grace', 'expired → grace period first');
+  assert(!calls.slice(m0).some((c) => c.method === 'banChatMember' && c.payload.user_id === BUYER), 'not removed during the grace period');
+  assert(buttons(last('sendMessage', BUYER)).includes(`j:r:${ch.id}`), 'told to renew by a deadline');
+  await scheduler.expireSubs(bot.telegram);
+  assert.strictEqual(db.get('SELECT status FROM subscriptions WHERE id = ?', sub.id).status, 'grace', 'still within the grace period');
+
+  step('renewing during the grace period keeps the member, counted from the old expiry');
+  const renewed = require('../src/services/subs').activate({ userId: BUYER, channelId: ch.id, days: 30, source: 'stars', planId: plan.id });
+  assert.strictEqual(renewed.id, sub.id);
+  assert.strictEqual(renewed.status, 'active');
+  assert.strictEqual(renewed.expires_at, oldExp + 30 * 86400);
+
+  step('grace period over without renewal → removed');
+  db.run(`UPDATE subscriptions SET status = 'grace', expires_at = ? WHERE id = ?`, Math.floor(Date.now() / 1000) - 25 * 3600, sub.id);
   m0 = mark();
   await scheduler.expireSubs(bot.telegram);
   assert(sentSince(m0, ADMIN, '⌛️').some((c) => c.payload.text.includes('✅')), 'admin notified: subscription ended, user removed');

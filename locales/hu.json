@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Adatbázis ellenőrzése",
   "system_screen": "🖥 <b>Rendszerállapot</b>\n\n<b>Bot</b>\n📦 Verzió: <code>{version}</code>\n🟢 Üzemidő: <b>{uptime}</b> (indítás: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Feldolgozott frissítések: {updates} · átlag {avg}\n\n<b>Szerver</b>\n💻 {platform}\n⏱ Szerver üzemideje: {server_uptime}\n🧠 Bot memóriája: {rss} (heap {heap})\n🧠 Szerver memóriája: {sys_mem}\n🔥 CPU × terhelés (1/5/15 perc): {cpu}\n💾 Szabad lemezterület: {disk}\n\n<b>Adatbázis</b>\n🗄 Méret: {db}\n📊 {rows}\n🛟 Biztonsági mentések: {backups}\n\n<b>Kapcsolatok</b>\n✈️ Telegram API: {tg}\n📥 Várakozó frissítések: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Háttérfeladatok</b> (utolsó futás)\n<code>{jobs}</code>\n\n<b>Várólisták</b>\n📣 Sorban álló hirdetések: {ads_queue} · ellenőrzésre vár: {ads_review}\n💎 Kifizetetlen kriptoszámlák: {crypto_pending}\n📥 Függő csatlakozási kérelmek: {join_pending}\n\n<b>Hibák indítás óta</b>: {errors}\n⚠️ Utolsó: {last_error}",
   "sys_db_ok": "🧪 Adatbázis-ellenőrzés: ✅ nincs probléma ({ms} ms)",
-  "sys_db_bad": "🧪 Adatbázis-ellenőrzés: ❌ <code>{result}</code> ({ms} ms). Állítsd vissza a legutóbbi biztonsági mentést (lásd DEPLOY.md)."
+  "sys_db_bad": "🧪 Adatbázis-ellenőrzés: ❌ <code>{result}</code> ({ms} ms). Állítsd vissza a legutóbbi biztonsági mentést (lásd DEPLOY.md).",
+  "sub_grace": "⌛️ A(z) <b>{title}</b> előfizetésed lejárt.\n\nÚjítsd meg eddig: <b>{deadline}</b> ({hours} órán belül), hogy a csatornában maradhass. Ellenkező esetben eltávolítunk a csatornából.",
+  "settings_grace_line": "⏳ Megújítási idő lejárat után: <b>{hours} ó</b> (utána eltávolítás)",
+  "btn_set_grace": "⏳ Megújítási idő",
+  "set_grace_hours_prompt": "⏳ Az előfizetés lejárta után hány órán belül újíthatja még meg az előfizető, mielőtt eltávolítjuk a csatornából? Küldj egy számot 0 és 168 között. <code>0</code> = azonnali eltávolítás.\nJelenlegi: {current}"
 }

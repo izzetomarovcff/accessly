@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Semak pangkalan data",
   "system_screen": "🖥 <b>Status sistem</b>\n\n<b>Bot</b>\n📦 Versi: <code>{version}</code>\n🟢 Berjalan selama: <b>{uptime}</b> (sejak {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Kemas kini diproses: {updates} · purata {avg}\n\n<b>Pelayan</b>\n💻 {platform}\n⏱ Masa aktif pelayan: {server_uptime}\n🧠 Memori bot: {rss} (heap {heap})\n🧠 Memori pelayan: {sys_mem}\n🔥 CPU × beban (1/5/15 min): {cpu}\n💾 Ruang cakera kosong: {disk}\n\n<b>Pangkalan data</b>\n🗄 Saiz: {db}\n📊 {rows}\n🛟 Sandaran: {backups}\n\n<b>Sambungan</b>\n✈️ Telegram API: {tg}\n📥 Kemas kini menunggu: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tugas latar belakang</b> (larian terakhir)\n<code>{jobs}</code>\n\n<b>Baris gilir</b>\n📣 Iklan dalam baris gilir: {ads_queue} · menunggu semakan: {ads_review}\n💎 Invois kripto belum dibayar: {crypto_pending}\n📥 Permintaan sertai belum selesai: {join_pending}\n\n<b>Ralat sejak mula</b>: {errors}\n⚠️ Terakhir: {last_error}",
   "sys_db_ok": "🧪 Semakan pangkalan data: ✅ tiada masalah ({ms} ms)",
-  "sys_db_bad": "🧪 Semakan pangkalan data: ❌ <code>{result}</code> ({ms} ms). Pulihkan sandaran terkini (lihat DEPLOY.md)."
+  "sys_db_bad": "🧪 Semakan pangkalan data: ❌ <code>{result}</code> ({ms} ms). Pulihkan sandaran terkini (lihat DEPLOY.md).",
+  "sub_grace": "⌛️ Langganan anda untuk <b>{title}</b> telah tamat.\n\nPerbaharui sebelum <b>{deadline}</b> (dalam {hours} jam) untuk kekal dalam saluran. Jika tidak, anda akan dikeluarkan daripada saluran.",
+  "settings_grace_line": "⏳ Masa pembaharuan selepas tamat: <b>{hours} jam</b> (kemudian dikeluarkan)",
+  "btn_set_grace": "⏳ Masa pembaharuan",
+  "set_grace_hours_prompt": "⏳ Berapa jam selepas langganan tamat pelanggan masih boleh memperbaharuinya sebelum dikeluarkan daripada saluran? Hantar nombor dari 0 hingga 168. <code>0</code> = keluarkan serta-merta.\nSemasa: {current}"
 }

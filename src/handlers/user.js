@@ -16,7 +16,7 @@ function subsScreen(ctx) {
   const lines = list.map((s) => {
     const active = s.status === 'active' && (!s.expires_at || s.expires_at > ts);
     const until = s.expires_at ? fmtDate(s.expires_at) : ctx.t('dur_forever');
-    return `${active ? '🟢' : '⚪️'} <b>${esc(s.title)}</b>\n   ${ctx.t(active ? 'sub_until' : 'sub_ended', { date: until })}`;
+    return `${active ? '🟢' : s.status === 'grace' ? '🟡' : '⚪️'} <b>${esc(s.title)}</b>\n   ${ctx.t(active ? 'sub_until' : 'sub_ended', { date: until })}`;
   });
   const rows = list.map((s) => [btn(`${s.title}`, `u:s:${s.id}`)]);
   rows.push([btn(ctx.t('btn_back'), 'home')]);

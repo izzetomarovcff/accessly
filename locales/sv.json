@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Kontrollera databas",
   "system_screen": "🖥 <b>Systemstatus</b>\n\n<b>Bot</b>\n📦 Version: <code>{version}</code>\n🟢 Drifttid: <b>{uptime}</b> (sedan {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Hanterade uppdateringar: {updates} · snitt {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Serverns drifttid: {server_uptime}\n🧠 Botens minne: {rss} (heap {heap})\n🧠 Serverns minne: {sys_mem}\n🔥 CPU × belastning (1/5/15 min): {cpu}\n💾 Ledigt diskutrymme: {disk}\n\n<b>Databas</b>\n🗄 Storlek: {db}\n📊 {rows}\n🛟 Säkerhetskopior: {backups}\n\n<b>Anslutningar</b>\n✈️ Telegram API: {tg}\n📥 Väntande uppdateringar: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Bakgrundsjobb</b> (senaste körning)\n<code>{jobs}</code>\n\n<b>Köer</b>\n📣 Annonser i kö: {ads_queue} · väntar på granskning: {ads_review}\n💎 Obetalda kryptofakturor: {crypto_pending}\n📥 Väntande anslutningsförfrågningar: {join_pending}\n\n<b>Fel sedan start</b>: {errors}\n⚠️ Senaste: {last_error}",
   "sys_db_ok": "🧪 Databaskontroll: ✅ inga problem ({ms} ms)",
-  "sys_db_bad": "🧪 Databaskontroll: ❌ <code>{result}</code> ({ms} ms). Återställ den senaste säkerhetskopian (se DEPLOY.md)."
+  "sys_db_bad": "🧪 Databaskontroll: ❌ <code>{result}</code> ({ms} ms). Återställ den senaste säkerhetskopian (se DEPLOY.md).",
+  "sub_grace": "⌛️ Din prenumeration på <b>{title}</b> har löpt ut.\n\nFörnya den senast <b>{deadline}</b> (inom {hours} tim) för att stanna kvar i kanalen. Annars tas du bort från kanalen.",
+  "settings_grace_line": "⏳ Tid att förnya efter utgång: <b>{hours} tim</b> (sedan borttagning)",
+  "btn_set_grace": "⏳ Förnyelsetid",
+  "set_grace_hours_prompt": "⏳ Hur många timmar efter att en prenumeration har löpt ut kan prenumeranten fortfarande förnya innan hen tas bort från kanalen? Skicka ett tal från 0 till 168. <code>0</code> = ta bort direkt.\nNuvarande: {current}"
 }

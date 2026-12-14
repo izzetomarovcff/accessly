@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Verifică baza de date",
   "system_screen": "🖥 <b>Starea sistemului</b>\n\n<b>Bot</b>\n📦 Versiune: <code>{version}</code>\n🟢 Funcționează de: <b>{uptime}</b> (pornit: {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Actualizări procesate: {updates} · medie {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Timp de funcționare server: {server_uptime}\n🧠 Memoria botului: {rss} (heap {heap})\n🧠 Memoria serverului: {sys_mem}\n🔥 CPU × încărcare (1/5/15 min): {cpu}\n💾 Spațiu liber pe disc: {disk}\n\n<b>Baza de date</b>\n🗄 Dimensiune: {db}\n📊 {rows}\n🛟 Copii de rezervă: {backups}\n\n<b>Conexiuni</b>\n✈️ Telegram API: {tg}\n📥 Actualizări în așteptare: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Sarcini în fundal</b> (ultima rulare)\n<code>{jobs}</code>\n\n<b>Cozi</b>\n📣 Reclame în coadă: {ads_queue} · așteaptă verificare: {ads_review}\n💎 Facturi cripto neplătite: {crypto_pending}\n📥 Cereri de aderare în așteptare: {join_pending}\n\n<b>Erori de la pornire</b>: {errors}\n⚠️ Ultima: {last_error}",
   "sys_db_ok": "🧪 Verificarea bazei de date: ✅ nicio problemă ({ms} ms)",
-  "sys_db_bad": "🧪 Verificarea bazei de date: ❌ <code>{result}</code> ({ms} ms). Restaurează cea mai recentă copie de rezervă (vezi DEPLOY.md)."
+  "sys_db_bad": "🧪 Verificarea bazei de date: ❌ <code>{result}</code> ({ms} ms). Restaurează cea mai recentă copie de rezervă (vezi DEPLOY.md).",
+  "sub_grace": "⌛️ Abonamentul dvs. la <b>{title}</b> a expirat.\n\nReînnoiți-l până la <b>{deadline}</b> (în {hours} h) pentru a rămâne în canal. În caz contrar, veți fi eliminat din canal.",
+  "settings_grace_line": "⏳ Timp de reînnoire după expirare: <b>{hours} h</b> (apoi eliminare)",
+  "btn_set_grace": "⏳ Timp de reînnoire",
+  "set_grace_hours_prompt": "⏳ Câte ore după încheierea unui abonament mai poate abonatul să-l reînnoiască înainte de a fi eliminat din canal? Trimiteți un număr între 0 și 168. <code>0</code> = eliminare imediată.\nCurent: {current}"
 }

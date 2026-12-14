@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Sjekk databasen",
   "system_screen": "🖥 <b>Systemstatus</b>\n\n<b>Bot</b>\n📦 Versjon: <code>{version}</code>\n🟢 Oppetid: <b>{uptime}</b> (siden {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Behandlede oppdateringer: {updates} · snitt {avg}\n\n<b>Server</b>\n💻 {platform}\n⏱ Serverens oppetid: {server_uptime}\n🧠 Botens minne: {rss} (heap {heap})\n🧠 Serverens minne: {sys_mem}\n🔥 CPU × belastning (1/5/15 min): {cpu}\n💾 Ledig diskplass: {disk}\n\n<b>Database</b>\n🗄 Størrelse: {db}\n📊 {rows}\n🛟 Sikkerhetskopier: {backups}\n\n<b>Tilkoblinger</b>\n✈️ Telegram API: {tg}\n📥 Ventende oppdateringer: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Bakgrunnsjobber</b> (siste kjøring)\n<code>{jobs}</code>\n\n<b>Køer</b>\n📣 Annonser i kø: {ads_queue} · venter på gjennomgang: {ads_review}\n💎 Ubetalte kryptofakturaer: {crypto_pending}\n📥 Ventende forespørsler om å bli med: {join_pending}\n\n<b>Feil siden start</b>: {errors}\n⚠️ Siste: {last_error}",
   "sys_db_ok": "🧪 Databasesjekk: ✅ ingen problemer ({ms} ms)",
-  "sys_db_bad": "🧪 Databasesjekk: ❌ <code>{result}</code> ({ms} ms). Gjenopprett den nyeste sikkerhetskopien (se DEPLOY.md)."
+  "sys_db_bad": "🧪 Databasesjekk: ❌ <code>{result}</code> ({ms} ms). Gjenopprett den nyeste sikkerhetskopien (se DEPLOY.md).",
+  "sub_grace": "⌛️ Abonnementet ditt på <b>{title}</b> er utløpt.\n\nForny det innen <b>{deadline}</b> (i løpet av {hours} t) for å bli værende i kanalen. Ellers blir du fjernet fra kanalen.",
+  "settings_grace_line": "⏳ Tid til fornyelse etter utløp: <b>{hours} t</b> (deretter fjernet)",
+  "btn_set_grace": "⏳ Fornyelsestid",
+  "set_grace_hours_prompt": "⏳ Hvor mange timer etter at et abonnement er utløpt kan abonnenten fortsatt fornye før vedkommende fjernes fra kanalen? Send et tall fra 0 til 168. <code>0</code> = fjern med en gang.\nNå: {current}"
 }

@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Vérifier la base",
   "system_screen": "🖥 <b>État du système</b>\n\n<b>Bot</b>\n📦 Version : <code>{version}</code>\n🟢 En marche depuis : <b>{uptime}</b> (démarrage : {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Mises à jour traitées : {updates} · moy. {avg}\n\n<b>Serveur</b>\n💻 {platform}\n⏱ Uptime du serveur : {server_uptime}\n🧠 Mémoire du bot : {rss} (heap {heap})\n🧠 Mémoire du serveur : {sys_mem}\n🔥 CPU × charge (1/5/15 min) : {cpu}\n💾 Espace disque libre : {disk}\n\n<b>Base de données</b>\n🗄 Taille : {db}\n📊 {rows}\n🛟 Sauvegardes : {backups}\n\n<b>Connexions</b>\n✈️ Telegram API : {tg}\n📥 Mises à jour en attente : {pending}\n💎 Crypto Pay : {crypto}\n\n<b>Tâches de fond</b> (dernière exécution)\n<code>{jobs}</code>\n\n<b>Files d'attente</b>\n📣 Annonces en file : {ads_queue} · en attente de modération : {ads_review}\n💎 Factures crypto impayées : {crypto_pending}\n📥 Demandes d'adhésion en attente : {join_pending}\n\n<b>Erreurs depuis le démarrage</b> : {errors}\n⚠️ Dernière : {last_error}",
   "sys_db_ok": "🧪 Vérification de la base de données : ✅ aucun problème ({ms} ms)",
-  "sys_db_bad": "🧪 Vérification de la base de données : ❌ <code>{result}</code> ({ms} ms). Restaurez la dernière sauvegarde (voir DEPLOY.md)."
+  "sys_db_bad": "🧪 Vérification de la base de données : ❌ <code>{result}</code> ({ms} ms). Restaurez la dernière sauvegarde (voir DEPLOY.md).",
+  "sub_grace": "⌛️ Votre abonnement à <b>{title}</b> a expiré.\n\nRenouvelez-le avant le <b>{deadline}</b> (sous {hours} h) pour rester dans le canal. Sinon, vous serez retiré du canal.",
+  "settings_grace_line": "⏳ Délai de renouvellement après expiration : <b>{hours} h</b> (puis retrait)",
+  "btn_set_grace": "⏳ Délai de grâce",
+  "set_grace_hours_prompt": "⏳ Combien d'heures après la fin d'un abonnement l'abonné peut-il encore renouveler avant d'être retiré du canal ? Envoyez un nombre de 0 à 168. <code>0</code> = retirer immédiatement.\nActuel : {current}"
 }

@@ -471,5 +471,9 @@
   "btn_db_check": "🧪 Verificar banco",
   "system_screen": "🖥 <b>Status do sistema</b>\n\n<b>Bot</b>\n📦 Versão: <code>{version}</code>\n🟢 Em execução há: <b>{uptime}</b> (desde {started})\n⚙️ Node.js {node} · PID {pid}\n📨 Atualizações processadas: {updates} · média {avg}\n\n<b>Servidor</b>\n💻 {platform}\n⏱ Tempo ativo do servidor: {server_uptime}\n🧠 Memória do bot: {rss} (heap {heap})\n🧠 Memória do servidor: {sys_mem}\n🔥 CPU × carga (1/5/15 min): {cpu}\n💾 Disco livre: {disk}\n\n<b>Banco de dados</b>\n🗄 Tamanho: {db}\n📊 {rows}\n🛟 Backups: {backups}\n\n<b>Conexões</b>\n✈️ Telegram API: {tg}\n📥 Atualizações pendentes: {pending}\n💎 Crypto Pay: {crypto}\n\n<b>Tarefas em segundo plano</b> (última execução)\n<code>{jobs}</code>\n\n<b>Filas</b>\n📣 Anúncios na fila: {ads_queue} · aguardando revisão: {ads_review}\n💎 Faturas cripto não pagas: {crypto_pending}\n📥 Pedidos de entrada pendentes: {join_pending}\n\n<b>Erros desde o início</b>: {errors}\n⚠️ Último: {last_error}",
   "sys_db_ok": "🧪 Verificação do banco de dados: ✅ nenhum problema ({ms} ms)",
-  "sys_db_bad": "🧪 Verificação do banco de dados: ❌ <code>{result}</code> ({ms} ms). Restaure o backup mais recente (veja DEPLOY.md)."
+  "sys_db_bad": "🧪 Verificação do banco de dados: ❌ <code>{result}</code> ({ms} ms). Restaure o backup mais recente (veja DEPLOY.md).",
+  "sub_grace": "⌛️ Sua assinatura de <b>{title}</b> terminou.\n\nRenove até <b>{deadline}</b> (em até {hours} h) para continuar no canal. Caso contrário, você será removido do canal.",
+  "settings_grace_line": "⏳ Prazo para renovar após o vencimento: <b>{hours} h</b> (depois remoção)",
+  "btn_set_grace": "⏳ Prazo de renovação",
+  "set_grace_hours_prompt": "⏳ Quantas horas após o fim de uma assinatura o assinante ainda pode renovar antes de ser removido do canal? Envie um número de 0 a 168. <code>0</code> = remover imediatamente.\nAtual: {current}"
 }
