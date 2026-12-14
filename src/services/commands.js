@@ -5,8 +5,8 @@ const { all } = require('../db');
 const users = require('./users');
 
 const COMMANDS = {
-  owner: ['start', 'panel', 'stats', 'admins', 'channels', 'withdrawals', 'users', 'settings', 'broadcast', 'language', 'help'],
-  admin: ['start', 'panel', 'channels', 'addchannel', 'stats', 'balance', 'withdraw', 'broadcast', 'language', 'help'],
+  owner: ['start', 'panel', 'stats', 'admins', 'channels', 'withdrawals', 'users', 'settings', 'notifications', 'broadcast', 'language', 'help'],
+  admin: ['start', 'panel', 'channels', 'addchannel', 'stats', 'balance', 'withdraw', 'notifications', 'broadcast', 'language', 'help'],
   user: ['start', 'subscriptions', 'invite', 'language', 'help'],
 };
 

@@ -319,7 +319,7 @@ function settingsScreen(ctx) {
     reminders: s('reminder_days') || '—',
     contact: s('owner_contact') ? esc(s('owner_contact')) : '—',
     crypto: crypto.isConfigured() ? '✅' : '❌',
-    notify: onOff(settings.bool('notify_sales')),
+    notify: onOff(require('../services/notify').enabled(OWNER_ID, 'sales_all')),
     maintenance: onOff(settings.bool('maintenance')),
   });
   return show(
@@ -331,7 +331,7 @@ function settingsScreen(ctx) {
       [btn(ctx.t('btn_set_min'), 'o:s:min_withdraw'), btn(ctx.t('btn_set_hold'), 'o:s:hold_days')],
       [btn(ctx.t('btn_set_reminders'), 'o:s:reminder_days'), btn(ctx.t('btn_set_contact'), 'o:s:owner_contact')],
       [btn(ctx.t('btn_cryptobot'), 'o:cb'), btn(ctx.t('btn_sales_text'), 'o:sales')],
-      [btn(`${onOff(settings.bool('notify_sales'))} ${ctx.t('btn_notify_sales')}`, 'o:ns'), btn(`${onOff(settings.bool('maintenance'))} ${ctx.t('btn_maintenance')}`, 'o:mt')],
+      [btn(ctx.t('btn_notifications'), 'n:menu'), btn(`${onOff(settings.bool('maintenance'))} ${ctx.t('btn_maintenance')}`, 'o:mt')],
       [btn(ctx.t('btn_back'), 'home')],
     ]),
   );

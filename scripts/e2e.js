@@ -122,6 +122,10 @@ const lastTextTo = (chatId) =>
   [...calls].reverse().find((c) => ['sendMessage', 'editMessageText', 'editMessageCaption', 'sendPhoto'].includes(c.method) && (c.payload.chat_id === chatId || c.payload.chat_id === undefined));
 const buttons = (c) => (c?.payload?.reply_markup?.inline_keyboard || []).flat().map((b) => b.callback_data || b.url);
 const step = (name) => console.log(`• ${name}`);
+// Messages sent to chatId after the calls index `from` whose text includes `needle`.
+const sentSince = (from, chatId, needle) =>
+  calls.slice(from).filter((c) => c.method === 'sendMessage' && c.payload.chat_id === chatId && String(c.payload.text || '').includes(needle));
+const mark = () => calls.length;
 
 (async () => {
   // 1. Owner start
@@ -136,6 +140,9 @@ const step = (name) => console.log(`• ${name}`);
   step('stranger writes anything → sales offer again');
   await send(ADMIN, 'hello');
   assert(buttons(last('sendMessage', ADMIN)).includes('g:req'));
+
+  step('owner is notified about every new bot user');
+  assert(sentSince(0, OWNER, '🆕').length >= 1, 'owner got new-user notification');
 
   step('stranger requests access → owner notified');
   await press(ADMIN, 'g:req');
@@ -166,6 +173,7 @@ const step = (name) => console.log(`• ${name}`);
 
   // 4. Admin connects channel
   step('admin adds bot to channel → registered + checklist');
+  let m0 = mark();
   await bot.handleUpdate({
     update_id: updateId++,
     my_chat_member: {
@@ -181,7 +189,25 @@ const step = (name) => console.log(`• ${name}`);
   const report = last('sendMessage', ADMIN);
   assert(report.payload.text.includes(ch.invite_link), 'admin receives the join link');
   assert(buttons(report).some((b) => b.startsWith('https://t.me/share/url')), 'share button');
+  assert(report.payload.text.includes('⚠️'), 'link message warns to share only this link');
+  const statusMsg = calls.filter((c) => c.method === 'sendMessage' && c.payload.chat_id === ADMIN).slice(-2)[0];
+  assert(buttons(statusMsg).includes(`c:v:${ch.id}`), 'status message with settings button sent first');
   assert(calls.some((c) => c.method === 'createChatInviteLink' && c.payload.creates_join_request === true), 'join-request type link');
+  assert(sentSince(m0, OWNER, 'Premium Signals').some((c) => c.payload.text.includes('📢')), 'owner notified about new channel');
+
+  step('notification settings: admin sees channel events only, owner also platform events');
+  await press(ADMIN, 'n:menu');
+  let nb = buttons(lastTextTo(ADMIN));
+  assert(nb.includes('n:t:join_request') && nb.includes('n:t:sale') && !nb.includes('n:t:new_user'));
+  await press(OWNER, 'n:menu');
+  nb = buttons(lastTextTo(OWNER));
+  assert(nb.includes('n:t:new_user') && nb.includes('n:t:sales_all') && nb.includes('n:t:sale'));
+  await press(ADMIN, 'n:t:new_user'); // not allowed for admins
+  assert(!db.get(`SELECT 1 FROM notify_prefs WHERE user_id = ? AND event = 'new_user'`, ADMIN));
+  await press(ADMIN, 'n:t:left'); // off by default → on
+  assert.strictEqual(db.get(`SELECT enabled FROM notify_prefs WHERE user_id = ? AND event = 'left'`, ADMIN).enabled, 1);
+  await send(ADMIN, '/notifications');
+  assert(buttons(last('sendMessage', ADMIN)).includes('n:t:expired'));
 
   // 5. Plans
   step('admin creates plan 30d / 100⭐ / $2.50');
@@ -207,6 +233,7 @@ const step = (name) => console.log(`• ${name}`);
 
   // 6. Join request
   step('join request → offer with media + buttons (in Russian)');
+  m0 = mark();
   await bot.handleUpdate({
     update_id: updateId++,
     chat_join_request: { chat: { id: CHAT, type: 'channel', title: 'Premium Signals' }, from: user(BUYER), user_chat_id: BUYER, date: 0 },
@@ -215,6 +242,8 @@ const step = (name) => console.log(`• ${name}`);
   assert(offerMsg, 'offer sent as photo');
   assert(buttons(offerMsg).includes(`j:f:${ch.id}`) && buttons(offerMsg).includes(`j:s:${ch.id}`));
   assert(!buttons(offerMsg).includes(`j:c:${ch.id}`), 'crypto hidden when not configured');
+  assert(sentSince(m0, ADMIN, '📥').length === 1, 'admin notified about join request');
+  assert(sentSince(m0, OWNER, '📥').length === 0, 'owner join_all is off by default');
 
   step('buyer picks Stars → invoice link');
   const photoMsg = { message_id: 5000, date: 0, chat: privateChat(BUYER), photo: [{ file_id: 'BIGPHOTO' }], caption: 'x' };
@@ -239,7 +268,13 @@ const step = (name) => console.log(`• ${name}`);
   const earn = db.get('SELECT * FROM earnings WHERE payment_id = ?', pay.id);
   assert.strictEqual(earn.gross, 1.3);
   assert.strictEqual(earn.net, 1.17);
-  assert(last('sendMessage', ADMIN).payload.text.includes('1.17'));
+  assert(sentSince(0, ADMIN, '1.17').length === 1, 'admin sale notification');
+  assert(sentSince(0, OWNER, 'Premium Signals').some((c) => c.payload.text.includes('💰')), 'owner sees platform sale');
+
+  step('admin switches off sale notifications → no message on the next sale');
+  await press(ADMIN, 'n:t:sale');
+  assert.strictEqual(require('../src/services/notify').enabled(ADMIN, 'sale'), false);
+  await press(ADMIN, 'n:t:sale');
 
   step('duplicate successful_payment is ignored');
   const before = db.val('SELECT COUNT(*) AS c FROM earnings');
@@ -334,7 +369,9 @@ const step = (name) => console.log(`• ${name}`);
   await scheduler.remind(bot.telegram);
   assert(buttons(last('sendMessage', BUYER)).includes(`j:r:${ch.id}`));
   db.run('UPDATE subscriptions SET expires_at = ? WHERE id = ?', Math.floor(Date.now() / 1000) - 1, sub.id);
+  m0 = mark();
   await scheduler.expireSubs(bot.telegram);
+  assert(sentSince(m0, ADMIN, '⌛️').some((c) => c.payload.text.includes('✅')), 'admin notified: subscription ended, user removed');
   assert(calls.some((c) => c.method === 'banChatMember' && c.payload.user_id === BUYER));
   assert(calls.some((c) => c.method === 'unbanChatMember' && c.payload.user_id === BUYER));
   assert.strictEqual(db.get('SELECT status FROM subscriptions WHERE id = ?', sub.id).status, 'expired');
@@ -363,7 +400,9 @@ const step = (name) => console.log(`• ${name}`);
       },
     });
   members[`${CHAT}:888`] = 'member';
+  m0 = mark();
   await chatMember(888, personal.link);
+  assert(sentSince(m0, ADMIN, '👋').length === 0, 'intruder is not announced as a new member');
   assert.strictEqual(db.get('SELECT status FROM invite_links WHERE link = ?', personal.link).status, 'abused');
   assert(calls.some((c) => c.method === 'banChatMember' && c.payload.user_id === 888), 'intruder removed');
   const fresh = db.get(`SELECT * FROM invite_links WHERE user_id = ? AND status = 'active'`, BUYER);
@@ -371,7 +410,37 @@ const step = (name) => console.log(`• ${name}`);
   assert(last('sendMessage', BUYER).payload.text.includes('⚠️'));
 
   step('rightful user joins with the new link → marked used');
+  m0 = mark();
   await chatMember(BUYER, fresh.link);
+  assert(sentSince(m0, ADMIN, '👋').length === 1, 'admin notified about new member');
+
+  step('member leaves by themselves → admin notified (switched on earlier)');
+  m0 = mark();
+  await bot.handleUpdate({
+    update_id: updateId++,
+    chat_member: {
+      chat: { id: CHAT, type: 'channel', title: 'Premium Signals' },
+      from: user(BUYER),
+      date: 0,
+      old_chat_member: { status: 'member', user: user(BUYER) },
+      new_chat_member: { status: 'left', user: user(BUYER) },
+    },
+  });
+  assert(sentSince(m0, ADMIN, '🚪').length === 1);
+
+  step('someone joins via a non-bot link → admin warned');
+  m0 = mark();
+  await bot.handleUpdate({
+    update_id: updateId++,
+    chat_member: {
+      chat: { id: CHAT, type: 'channel', title: 'Premium Signals' },
+      from: user(999),
+      date: 0,
+      old_chat_member: { status: 'left', user: user(999) },
+      new_chat_member: { status: 'member', user: user(999) },
+    },
+  });
+  assert(sentSince(m0, ADMIN, '👋').some((c) => c.payload.text.includes('⚠️')));
   assert.strictEqual(db.get('SELECT status FROM invite_links WHERE link = ?', fresh.link).status, 'used');
 
   step('crypto: owner connects Crypto Pay, user pays via CryptoBot, check button grants access');
@@ -419,7 +488,8 @@ const step = (name) => console.log(`• ${name}`);
   assert(last('sendMessage', ADMIN).payload.text.includes('🛠'));
   settings.setSetting('maintenance', '0');
 
-  step('bot removed from channel → admin notified');
+  step('bot removed from channel → admin notified, owner alerted');
+  m0 = mark();
   await bot.handleUpdate({
     update_id: updateId++,
     my_chat_member: {
@@ -431,6 +501,7 @@ const step = (name) => console.log(`• ${name}`);
     },
   });
   assert.strictEqual(db.get('SELECT bot_ok FROM channels WHERE id = ?', ch.id).bot_ok, 0);
+  assert(sentSince(m0, OWNER, 'Premium Signals').length === 1, 'owner alerted about lost channel');
 
   if (problems.length) {
     console.log('\n❌ Output problems:');

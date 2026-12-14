@@ -8,6 +8,8 @@ const users = require('./users');
 const channels = require('./channels');
 const access = require('./access');
 const payments = require('./payments');
+const notify = require('./notify');
+const { mention } = require('../utils');
 
 async function expireSubs(telegram) {
   const due = all(
@@ -19,7 +21,12 @@ async function expireSubs(telegram) {
     run(`UPDATE subscriptions SET status = 'expired', updated_at = ? WHERE id = ?`, now(), s.id);
     if (s.removed) continue;
     const ch = channels.getChannel(s.channel_id);
-    await access.kick(telegram, ch, s.user_id);
+    const removed = await access.kick(telegram, ch, s.user_id);
+    await notify.channelEvent(telegram, ch, {
+      adminEvent: 'expired',
+      key: 'n_expired',
+      params: { user: mention(users.getUser(s.user_id) || { id: s.user_id }), title: esc(s.title), removed: removed ? '✅' : '—' },
+    });
     const lang = users.langOf(s.user_id);
     await safeSend(telegram, s.user_id, t(lang, 'sub_expired', { title: esc(s.title) }), kb([[btn(t(lang, 'btn_renew'), `j:r:${s.channel_id}`)]]));
   }

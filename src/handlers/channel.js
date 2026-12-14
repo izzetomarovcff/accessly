@@ -35,6 +35,7 @@ function checklist(lang, ch) {
   const lines = [
     `${ch.bot_ok ? '✅' : '❌'} ${t(lang, 'chk_admin')}`,
     `${ch.can_ban ? '✅' : '⚠️'} ${t(lang, 'chk_ban')}`,
+    `${ch.username ? '⚠️' : '✅'} ${t(lang, 'chk_private')}`,
     `${plans.length ? '✅' : '⚠️'} ${t(lang, 'chk_plans', { n: plans.length })}`,
     `${methods ? '✅' : '⚠️'} ${t(lang, 'chk_methods', { list: methods || '—' })}`,
     `${ch.active ? '🟢' : '⏸'} ${t(lang, ch.active ? 'chk_active' : 'chk_paused')}`,
@@ -51,18 +52,19 @@ const shareUrl = (link) => `https://t.me/share/url?url=${encodeURIComponent(link
 function connectionReport(lang, ch, isNew = false) {
   const head = t(lang, isNew ? 'channel_connected' : 'channel_rechecked', { title: esc(ch.title) });
   let text = `${head}\n\n${checklist(lang, ch)}`;
-  const rows = [];
-  if (ch.bot_ok && ch.invite_link) {
-    text += `\n\n${t(lang, 'channel_share_link', {
-      link: esc(ch.invite_link),
-      botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
-    })}`;
-    rows.push([url(t(lang, 'btn_share_link'), shareUrl(ch.invite_link))]);
-  } else {
-    text += `\n\n${t(lang, 'recheck_bad')}`;
-  }
-  rows.push([btn(t(lang, 'btn_open_settings'), `c:v:${ch.id}`)]);
-  return { text, markup: kb(rows) };
+  if (!(ch.bot_ok && ch.invite_link)) text += `\n\n${t(lang, 'recheck_bad')}`;
+  return { text, markup: kb([[btn(t(lang, 'btn_open_settings'), `c:v:${ch.id}`)]]) };
+}
+
+/** The dedicated "share ONLY this link" message (null while the bot can't create links). */
+function linkMessage(lang, ch) {
+  if (!ch.bot_ok || !ch.invite_link) return null;
+  let text = `${t(lang, 'channel_share_link', {
+    link: esc(ch.invite_link),
+    botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
+  })}\n\n${t(lang, 'share_only_this')}`;
+  if (ch.username) text += `\n\n${t(lang, 'channel_public_warning', { username: esc(ch.username) })}`;
+  return { text, markup: kb([[url(t(lang, 'btn_share_link'), shareUrl(ch.invite_link))]]) };
 }
 
 const activeSubsCount = (cid) =>
@@ -559,13 +561,16 @@ states.register(
 
 // ---------- links ----------
 function linksScreen(ctx, ch) {
+  let text = ctx.t('links_screen', {
+    title: esc(ch.title),
+    link: ch.invite_link ? esc(ch.invite_link) : ctx.t('link_missing'),
+    botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
+  });
+  text += `\n\n${ctx.t('share_only_this')}`;
+  if (ch.username) text += `\n\n${ctx.t('channel_public_warning', { username: esc(ch.username) })}`;
   return show(
     ctx,
-    ctx.t('links_screen', {
-      title: esc(ch.title),
-      link: ch.invite_link ? esc(ch.invite_link) : ctx.t('link_missing'),
-      botlink: esc(`https://t.me/${runtime.botUsername}?start=c${ch.id}`),
-    }),
+    text,
     kb([
       ch.invite_link ? [url(ctx.t('btn_share_link'), shareUrl(ch.invite_link))] : null,
       [btn(ctx.t('btn_regenerate'), `c:lr:${ch.id}`)],
@@ -595,7 +600,9 @@ bot.action(/^c:rc:(\d+)$/, async (ctx) => {
   if (!ch) return;
   const { channel } = await channels.recheck(ctx.telegram, ch);
   ctx.answerCbQuery(ctx.t(channel.bot_ok ? 'recheck_ok' : 'recheck_bad'), { show_alert: !channel.bot_ok });
-  return view(ctx, channel);
+  await view(ctx, channel);
+  const link = linkMessage(ctx.lang, channel);
+  if (link) await ctx.reply(link.text, { ...HTML, ...link.markup });
 });
 bot.action(/^c:tg:(\d+)$/, (ctx) => {
   const ch = load(ctx);
@@ -622,4 +629,4 @@ bot.action(/^c:dl:(\d+)$/, async (ctx) => {
   return show(ctx, ctx.t('channel_removed'), kb([[btn(ctx.t('btn_back'), backTarget(ctx, ch))]]));
 });
 
-module.exports = { composer: bot, checklist, connectionReport, view, openView };
+module.exports = { composer: bot, checklist, connectionReport, linkMessage, view, openView };

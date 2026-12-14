@@ -3,13 +3,13 @@ const settings = require('../settings');
 const { now, esc, usd, round2, mention, fmtDate } = require('../utils');
 const { t } = require('../i18n');
 const { OWNER_ID } = require('../config');
-const { safeSend } = require('../ui');
 const users = require('./users');
 const channels = require('./channels');
 const subs = require('./subs');
 const finance = require('./finance');
 const access = require('./access');
 const crypto = require('./cryptopay');
+const notify = require('./notify');
 
 const getPayment = (id) => get('SELECT * FROM payments WHERE id = ?', id);
 
@@ -98,31 +98,21 @@ async function fulfil(telegram, payment, { ctx = null } = {}) {
   const prefix = t(lang, 'pay_success', { title: esc(ch.title), until });
   await access.deliver(telegram, payment.user_id, ch, lang, { ctx, prefix });
 
-  const adminLang = users.langOf(ch.owner_id);
-  await safeSend(
-    telegram,
-    ch.owner_id,
-    t(adminLang, 'notify_sale', {
+  await notify.send(telegram, ch.owner_id, 'sale', 'notify_sale', (lang) => ({
+    user: mention(buyer),
+    title: esc(ch.title),
+    amount: amountText,
+    dur: subs.durText(lang, payment.days),
+    net: usd(share.net),
+  }));
+  if (ch.owner_id !== OWNER_ID) {
+    await notify.toOwner(telegram, 'sales_all', 'notify_sale_owner', {
       user: mention(buyer),
+      admin: mention(users.getUser(ch.owner_id) || { id: ch.owner_id }),
       title: esc(ch.title),
       amount: amountText,
-      dur: subs.durText(adminLang, payment.days),
-      net: usd(share.net),
-    }),
-  );
-  if (ch.owner_id !== OWNER_ID && settings.bool('notify_sales')) {
-    const ol = users.langOf(OWNER_ID);
-    await safeSend(
-      telegram,
-      OWNER_ID,
-      t(ol, 'notify_sale_owner', {
-        user: mention(buyer),
-        admin: mention(users.getUser(ch.owner_id) || { id: ch.owner_id }),
-        title: esc(ch.title),
-        amount: amountText,
-        commission: usd(share.commission),
-      }),
-    );
+      commission: usd(share.commission),
+    });
   }
 }
 

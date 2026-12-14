@@ -67,6 +67,19 @@ async function ensureInviteLink(telegram, ch, force = false) {
   return link.invite_link;
 }
 
+/** Creates the join-request link, retrying once (rights can take a moment to apply); logs failures. */
+async function ensureLinkLogged(telegram, ch) {
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      return await ensureInviteLink(telegram, ch);
+    } catch (e) {
+      console.error(`[channel ${ch.chat_id}] join link attempt ${attempt} failed:`, e.description || e.message);
+      if (attempt === 1) await new Promise((r) => setTimeout(r, 2000));
+    }
+  }
+  return null;
+}
+
 /**
  * Registers a chat for an admin (or re-checks an existing one).
  * Returns { channel, rights, created, foreign } — foreign = owned by another admin.
@@ -101,7 +114,7 @@ async function registerChat(telegram, chat, ownerId) {
     bot_ok: rights.isAdmin && rights.canInvite ? 1 : 0,
     can_ban: rights.canBan ? 1 : 0,
   });
-  if (rights.canInvite) await ensureInviteLink(telegram, byChat(chat.id)).catch(() => {});
+  if (rights.canInvite) await ensureLinkLogged(telegram, byChat(chat.id));
   return { channel: byChat(chat.id), rights, created, foreign: false };
 }
 
@@ -114,7 +127,7 @@ async function recheck(telegram, ch) {
     bot_ok: rights.isAdmin && rights.canInvite ? 1 : 0,
     can_ban: rights.canBan ? 1 : 0,
   });
-  if (rights.canInvite) await ensureInviteLink(telegram, getChannel(ch.id)).catch(() => {});
+  if (rights.canInvite) await ensureLinkLogged(telegram, getChannel(ch.id));
   return { channel: getChannel(ch.id), rights };
 }
 
@@ -137,6 +150,7 @@ module.exports = {
   canManage,
   checkRights,
   ensureInviteLink,
+  ensureLinkLogged,
   registerChat,
   recheck,
   publicLink,

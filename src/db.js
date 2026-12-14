@@ -172,6 +172,13 @@ CREATE TABLE IF NOT EXISTS invite_links (
 );
 CREATE INDEX IF NOT EXISTS idx_invite_links_user ON invite_links(channel_id, user_id, status);
 
+CREATE TABLE IF NOT EXISTS notify_prefs (
+  user_id INTEGER NOT NULL,
+  event   TEXT NOT NULL,
+  enabled INTEGER NOT NULL,
+  PRIMARY KEY (user_id, event)
+);
+
 CREATE TABLE IF NOT EXISTS access_requests (
   user_id    INTEGER PRIMARY KEY,
   created_at INTEGER NOT NULL

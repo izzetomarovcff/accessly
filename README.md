@@ -19,6 +19,9 @@ Telegram kanal və qruplarına **pullu abunəlik** satmaq üçün bot (Telegraf 
 - **Dəvət olunmamış istifadəçi:** botu açan və ya yazan hər kəsə botu almaq təklif olunur. Orada "Owner ilə əlaqə" və "Müraciət göndər" düymələri var. Müraciət ownerə gəlir və bir düymə ilə həmin adamı admin etmək olur.
 - **32 dil:** bütün rəsmi Telegram interfeys dilləri, üstəlik az və hi. İstifadəçi ilk dəfə yazanda dil Telegram interfeysinə görə seçilir. O dil aktiv deyilsə, default dil götürülür. Owner dilləri açıb-bağlaya və default dili dəyişə bilər.
 - **Rola görə menyu komandaları:** komandaların adı ingiliscədir, açıqlamaları isə istifadəçinin dilindədir. Owner, admin və abunəçi hər biri yalnız öz komandalarını görür.
+- **Bildirişlər** (🔔 düyməsi və ya `/notifications`, hər biri ayrıca açılıb-bağlanır):
+  - Admin öz kanalları üzrə xəbər alır: qoşulma sorğusu, yeni üzv, satış, dəvətlə pulsuz giriş, abunəsi bitən və kanaldan çıxarılan üzv, kanalı özü tərk edən üzv (bu sonuncu default olaraq bağlıdır). Kimsə botun linki olmadan, başqa linklə qoşulsa, bu xəbərdarlıqla gəlir.
+  - Owner bunlardan əlavə bütün platforma üzrə xəbər alır: yeni bot istifadəçisi (haradan gəldiyi ilə), yeni qoşulan kanal, bütün satışlar, botun hüququnu itirdiyi kanallar, istəsə bütün kanallardakı qoşulma sorğuları.
 - **Statistika, yayım (broadcast), CSV export, əllə giriş vermə, texniki iş rejimi** və s.
 
 ## Quraşdırma

@@ -16,6 +16,7 @@ function createBot(token = BOT_TOKEN) {
   bot.use(require('./handlers/channel').composer);
   bot.use(require('./handlers/admin').composer);
   bot.use(require('./handlers/broadcast').composer);
+  bot.use(require('./handlers/notifications').composer);
   bot.use(require('./handlers/owner').composer);
   bot.use(states.router);
   // Anything else written in private: the role's home screen (strangers get the "buy access" offer).
